@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>閩南八日旅行繪本｜2027.02.24 — 03.03（臺中・金門・廈門・泉州・南靖）</title>
-  <meta name="description" content="閩南八天七夜四人旅行繪本網頁版：保留原手繪水彩繪本風格，支援手機、iPad、電腦自動排版，內建高德地圖一鍵導航與滴滴叫車簡體地點複製。" />
+  <meta name="description" content="閩南八天七夜四人旅行繪本網頁版：保留原手繪水彩繪本風格，支援手機、iPad、電腦自動排版，內建高德地圖與 Google 地圖雙導航及滴滴叫車簡體地點複製。" />
   <meta name="theme-color" content="#FFF7EB" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -32,7 +32,7 @@
         <div class="nav-group-label">繪本總覽與行前</div>
         <button class="nav-item active" data-view="overview"><span>🏠</span> 封面與行程總覽</button>
         <button class="nav-item" data-view="prep"><span>📋</span> 行前清單・機票・換宿</button>
-        <button class="nav-item" data-view="didi"><span>🚕</span> 滴滴叫車＆高德總表 <span class="nav-badge">速查</span></button>
+        <button class="nav-item" data-view="didi"><span>🚕</span> 滴滴叫車＆雙地圖總表 <span class="nav-badge">速查</span></button>
         <button class="nav-item" data-view="food"><span>🍜</span> 美食・茶飲・伴手禮</button>
         <button class="nav-item" data-view="budget"><span>💰</span> 四人預算總表</button>
 
@@ -51,6 +51,14 @@
       </nav>
 
       <div class="sidebar-footer">
+        <div style="margin-bottom:8px;">
+          <div style="font-size:11px; color:var(--ink-muted); margin-bottom:4px; font-weight:600;">🗺️ 地圖按鈕顯示偏好</div>
+          <div class="map-pref-group" id="sidebarMapPref" role="group" aria-label="地圖顯示偏好">
+            <button type="button" class="map-pref-btn active" data-map-pref="both">雙地圖</button>
+            <button type="button" class="map-pref-btn" data-map-pref="amap">僅高德</button>
+            <button type="button" class="map-pref-btn" data-map-pref="google">僅Google</button>
+          </div>
+        </div>
         <div class="device-badge" id="deviceBadge">💻 電腦寬螢幕版</div>
       </div>
     </aside>
@@ -65,8 +73,13 @@
           <span class="topbar-title" id="topbarTitle">閩南八日旅行繪本</span>
         </div>
         <div class="topbar-actions">
+          <div class="map-pref-group hide-mobile" id="topbarMapPref" role="group" aria-label="地圖顯示偏好">
+            <button type="button" class="map-pref-btn active" data-map-pref="both">雙地圖</button>
+            <button type="button" class="map-pref-btn" data-map-pref="amap">高德</button>
+            <button type="button" class="map-pref-btn" data-map-pref="google">Google</button>
+          </div>
           <span class="device-badge hide-mobile" id="topbarDeviceBadge">💻 電腦版</span>
-          <button type="button" class="pill-btn primary" id="quickDidiBtn">🚕 滴滴速查</button>
+          <button type="button" class="pill-btn primary" id="quickDidiBtn">🚕 滴滴導航</button>
           <button type="button" class="pill-btn" id="quickSearchBtn">🔍 搜尋</button>
         </div>
       </header>

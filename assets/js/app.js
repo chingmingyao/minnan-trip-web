@@ -17,6 +17,7 @@
     searchQuery: '',
     didiFilter: 'all',
     slideFilter: 'all',
+    mapPref: loadMapPref(),
     checklist: loadChecklist(),
   };
 
@@ -40,6 +41,21 @@
     modalActions: document.getElementById('modalActions'),
     modalClose: document.getElementById('modalClose'),
   };
+
+  function loadMapPref() {
+    try {
+      const v = localStorage.getItem('minnan_trip_mappref_v1');
+      return ['both', 'amap', 'google'].includes(v) ? v : 'both';
+    } catch {
+      return 'both';
+    }
+  }
+
+  function saveMapPref() {
+    try {
+      localStorage.setItem('minnan_trip_mappref_v1', state.mapPref);
+    } catch {}
+  }
 
   function loadChecklist() {
     try {
@@ -106,10 +122,48 @@
     return `https://uri.amap.com/search?keyword=${encodeURIComponent(query)}&city=${encodeURIComponent(city)}&view=map&src=minnan-travel&callnative=1`;
   }
 
-  function renderActionButtons({ amapUrl, didiQuery, extraLinks = [], showDidiLabel = '複製滴滴地點' }) {
+  function makeGoogleMapUrl(query, amapUrl = '') {
+    // Convert Amap directions URL into Google Maps Directions URL automatically
+    if (amapUrl && amapUrl.includes('amap.com/dir')) {
+      try {
+        const u = new URL(amapUrl);
+        const from = u.searchParams.get('from[name]');
+        const to = u.searchParams.get('to[name]');
+        const type = u.searchParams.get('type') === 'car' ? 'driving' : 'walking';
+        if (from && to) {
+          return `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=${type}`;
+        }
+      } catch {}
+    }
+
+    let q = (query || '').trim();
+    if (!q && amapUrl) {
+      try {
+        const u = new URL(amapUrl);
+        q = u.searchParams.get('keyword') || u.searchParams.get('to[name]') || '';
+        const city = u.searchParams.get('city') || '';
+        if (q && city && !q.includes(city)) q = `${city} ${q}`;
+      } catch {}
+    }
+    if (!q) return '';
+    // Ensure city context for better Google Maps matching
+    if (!/(厦门|廈門|泉州|漳州|南靖|金门|金門|台中|臺中)/.test(q)) {
+      q = `厦门 ${q}`;
+    }
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+  }
+
+  function renderActionButtons({ amapUrl, didiQuery, googleUrl = '', extraLinks = [], showDidiLabel = '複製滴滴地點' }) {
     const parts = [];
-    if (amapUrl) {
-      parts.push(`<a class="act-btn amap" href="${esc(amapUrl)}" target="_blank" rel="noopener">🗺️ 開啟高德</a>`);
+    const showAmap = state.mapPref === 'both' || state.mapPref === 'amap';
+    const showGoogle = state.mapPref === 'both' || state.mapPref === 'google';
+    const gUrl = googleUrl || makeGoogleMapUrl(didiQuery, amapUrl);
+
+    if (amapUrl && showAmap) {
+      parts.push(`<a class="act-btn amap" href="${esc(amapUrl)}" target="_blank" rel="noopener">🗺️ 高德地圖</a>`);
+    }
+    if (gUrl && showGoogle) {
+      parts.push(`<a class="act-btn gmap" href="${esc(gUrl)}" target="_blank" rel="noopener">🌍 Google地圖</a>`);
     }
     if (didiQuery) {
       parts.push(`<button type="button" class="act-btn didi" data-copy="${esc(didiQuery)}">🚕 ${esc(showDidiLabel)}</button>`);
@@ -118,7 +172,13 @@
       if (lk.kind === 'phone' || (lk.url && lk.url.startsWith('tel:'))) {
         parts.push(`<a class="act-btn phone" href="${esc(lk.url)}">📞 ${esc(lk.label)}</a>`);
       } else if (lk.kind === 'amap') {
-        parts.push(`<a class="act-btn amap" href="${esc(lk.url)}" target="_blank" rel="noopener">📍 ${esc(lk.label)}</a>`);
+        if (showAmap) {
+          parts.push(`<a class="act-btn amap" href="${esc(lk.url)}" target="_blank" rel="noopener">📍 ${esc(lk.label)}（高德）</a>`);
+        }
+        const extraG = makeGoogleMapUrl(lk.label, lk.url);
+        if (showGoogle && extraG) {
+          parts.push(`<a class="act-btn gmap" href="${esc(extraG)}" target="_blank" rel="noopener">🌍 ${esc(lk.label)}（Google）</a>`);
+        }
       } else {
         const icon = lk.label && lk.label.includes('美團') ? '🎟️' : '🔗';
         parts.push(`<a class="act-btn ticket" href="${esc(lk.url)}" target="_blank" rel="noopener">${icon} ${esc(lk.label)}</a>`);
@@ -173,11 +233,18 @@
       </div>
     `).join('');
 
+    const showAmap = state.mapPref === 'both' || state.mapPref === 'amap';
+    const showGoogle = state.mapPref === 'both' || state.mapPref === 'google';
     const routesHtml = (mapObj.routes || []).length ? `
       <div class="map-routes-bar">
-        ${mapObj.routes.map((r) => `
-          <a class="act-btn amap" href="${esc(r.url)}" target="_blank" rel="noopener">🧭 ${esc(r.label)}</a>
-        `).join('')}
+        ${mapObj.routes.map((r) => {
+          const gRoute = makeGoogleMapUrl(r.didiQuery || r.label, r.url);
+          const cleanLbl = r.label.replace(/｜開高德查距離與時間/g, '');
+          return `
+            ${showAmap ? `<a class="act-btn amap" href="${esc(r.url)}" target="_blank" rel="noopener">🧭 ${esc(cleanLbl)}（高德）</a>` : ''}
+            ${showGoogle && gRoute ? `<a class="act-btn gmap" href="${esc(gRoute)}" target="_blank" rel="noopener">🌍 ${esc(cleanLbl)}（Google）</a>` : ''}
+          `;
+        }).join('')}
       </div>
     ` : '';
 
@@ -225,7 +292,8 @@
                 data-zoom-didi="${esc(it.didiQuery)}" />
               <div class="qr-title">${it.isDidi ? '🚕 ' : ''}${esc(it.label)}</div>
               <div class="action-row" style="width:100%; justify-content:center;">
-                ${it.url ? `<a class="act-btn amap" href="${esc(it.url)}" target="_blank" rel="noopener">高德</a>` : ''}
+                ${it.url && (state.mapPref !== 'google') ? `<a class="act-btn amap" href="${esc(it.url)}" target="_blank" rel="noopener">高德</a>` : ''}
+                ${(it.didiQuery || it.url) && (state.mapPref !== 'amap') ? `<a class="act-btn gmap" href="${esc(makeGoogleMapUrl(it.didiQuery, it.url))}" target="_blank" rel="noopener">Google</a>` : ''}
                 ${it.didiQuery ? `<button type="button" class="act-btn didi" data-copy="${esc(it.didiQuery)}">複製</button>` : ''}
               </div>
             </div>
@@ -308,9 +376,13 @@
           ${tcm.notes.map((n) => `<li>${esc(n)}</li>`).join('')}
         </ul>
         <div class="action-row">
-          ${tcm.links.map((lk) => `
-            <a class="act-btn amap" href="${esc(lk.url)}" target="_blank" rel="noopener">🗺️ ${esc(lk.label)}</a>
-          `).join('')}
+          ${tcm.links.map((lk) => {
+            const gUrl = makeGoogleMapUrl(lk.didiQuery || lk.label, lk.url);
+            return `
+              ${state.mapPref !== 'google' ? `<a class="act-btn amap" href="${esc(lk.url)}" target="_blank" rel="noopener">🗺️ ${esc(lk.label)}（高德）</a>` : ''}
+              ${state.mapPref !== 'amap' && gUrl ? `<a class="act-btn gmap" href="${esc(gUrl)}" target="_blank" rel="noopener">🌍 ${esc(lk.label)}（Google）</a>` : ''}
+            `;
+          }).join('')}
         </div>
       </div>
     `;
@@ -321,7 +393,7 @@
   // =========================================================================
   function renderPrep() {
     const checkItems = [
-      { id: 'c1', title: '船班與航班', desc: '依 2027 年 2、3 月公告核對船班與船位。去程 2/24 立榮 B7-8955*（08:00 臺中→09:05 金門）；3/3 回程華信 AE768 15:20 金門起飛。' },
+      { id: 'c1', title: '船班與航班', desc: '依 2027 年 2、3 月公告核對船班與船位。去程 2/24 立榮 B7-8955*（07:50 臺中→09:05 金門）；3/3 回程華信 AE768 15:20 金門起飛。' },
       { id: 'c2', title: '兩段住宿與寄放確認', desc: '2/24 輕居輪渡碼頭店（大中路 57 號）1 晚；2/25–3/3 蔦島海景潮宿（鷺江道 52-1 號）6 晚。出發前確認 2/25 早到寄放行李事宜。' },
       { id: 'c3', title: '攜程 2/28 南靖一日團', desc: '確認同一方案含雲水謠與田螺坑，並問清飯店接送點（蔦島或和平碼頭）、門票、景區車、午餐及四人含費報價。' },
       { id: 'c4', title: '景點參觀預約＆證件正本', desc: '南普陀寺用官方小程序；廈大用「廈門大學訪客預約系統」微信公眾號。四人帶齊護照、台胞證、身分證／健保卡／戶口名簿。' },
@@ -362,7 +434,7 @@
             </div>
           </div>
           <ul class="info-list">
-            <li><strong>臺中 ↔ 金門機票：</strong>2/24 立榮 B7-8955* 08:00–09:05；3/3 華信 AE768 15:20–16:20（一般×2、敬老×1、兒童×1）。</li>
+            <li><strong>臺中 ↔ 金門機票：</strong>2/24 立榮 B7-8955* 07:50–09:05；3/3 華信 AE768 15:20–16:20（一般×2、敬老×1、兒童×1）。</li>
             <li><strong>水頭 ↔ 五通船票：</strong>2/24 水頭 12:30（備選 13:30）；3/3 五通 10:30（全票×2、敬老×1、兒童×1）。</li>
             <li><strong>金門計程車：</strong>2/24 約 09:40 尚義機場接；3/3 約 11:50–12:10 水頭碼頭接（先告知 4 人、行李與 6 歲兒童）。</li>
           </ul>
@@ -394,7 +466,7 @@
 
       <div class="info-card" style="margin-bottom:22px;">
         <h3 class="info-card-title" style="margin-bottom:6px;">✈️ 去程立榮、回程華信・四人機票暫估</h3>
-        <p class="info-card-sub" style="margin-bottom:12px;">2/24（三）B7-8955* 08:00 臺中→09:05 金門｜3/3（三）AE768 15:20 金門→16:20 臺中</p>
+        <p class="info-card-sub" style="margin-bottom:12px;">2/24（三）B7-8955* 07:50 臺中→09:05 金門｜3/3（三）AE768 15:20 金門→16:20 臺中</p>
         <div class="table-wrap">
           <table class="storybook-table">
             <thead>
@@ -456,7 +528,14 @@
           <li><strong>08:35–09:15：</strong>08:45 前叫滴滴出發去南普陀（車程估 15–25 分），09:15 開始參觀。</li>
         </ul>
         <div class="action-row">
-          ${DATA.didiMaster.hotelRoutes.map((r) => `<a class="act-btn amap" href="${esc(r.url)}" target="_blank" rel="noopener">🚗 ${esc(r.label)}</a>`).join('')}
+          ${DATA.didiMaster.hotelRoutes.map((r) => {
+            const gUrl = makeGoogleMapUrl('', r.url);
+            const lbl = r.label.replace('・高德駕車路線', '');
+            return `
+              ${state.mapPref !== 'google' ? `<a class="act-btn amap" href="${esc(r.url)}" target="_blank" rel="noopener">🚗 ${esc(lbl)}（高德）</a>` : ''}
+              ${state.mapPref !== 'amap' && gUrl ? `<a class="act-btn gmap" href="${esc(gUrl)}" target="_blank" rel="noopener">🌍 ${esc(lbl)}（Google）</a>` : ''}
+            `;
+          }).join('')}
           <button type="button" class="act-btn didi" data-copy="厦门 大中路 思明西路 路口">🚕 複製輕居備用候車點</button>
         </div>
       </div>
@@ -738,7 +817,7 @@
 
       <div class="day-budget-strip" id="day-stops">
         <span>💰 ${esc(sched.budget)}</span>
-        <span style="font-size:12.5px; color:var(--ink-soft);">點「開啟高德」導航，點「複製滴滴地點」貼入滴滴叫車</span>
+        <span style="font-size:12.5px; color:var(--ink-soft);">支援高德地圖／Google 地圖雙導航，及一鍵複製滴滴地點</span>
       </div>
 
       <div class="stops-grid">
@@ -788,24 +867,39 @@
 
     return `
       ${renderBanner({
-        kicker: 'DIDI & AMAP TOOLKIT',
-        title: '滴滴叫車一鍵複製＆高德導航總表',
-        desc: '彙整 8 天所有飯店接送、上下車候選點、高德步行／駕車路線與離線 QR Code，專為手機單手操作設計。',
+        kicker: 'DIDI, AMAP & GOOGLE MAPS',
+        title: '滴滴叫車一鍵複製＆雙地圖導航總表',
+        desc: '支援高德地圖與 Google 地圖自由切換或同時顯示，彙整 8 天飯店接送、上下車候選點與離線 QR Code。',
         wash: 'assets/img/img_1da52d2978.webp',
         stamp: 'assets/img/img_a8355398a7.webp'
       })}
 
       <div class="info-card" style="margin-bottom:20px; background:linear-gradient(135deg, #F3F8FB 0%, #FFFDF8 100%); border-color:rgba(37,91,130,0.28);">
-        <h3 class="info-card-title" style="color:var(--harbor); margin-bottom:8px;">🚕 滴滴叫車快速操作步驟（給手機閱讀）</h3>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;">
+          <h3 class="info-card-title" style="color:var(--harbor); margin:0;">🚕 滴滴叫車＆雙地圖操作說明</h3>
+          <div class="map-pref-group" role="group" aria-label="切換顯示地圖">
+            <button type="button" class="map-pref-btn ${state.mapPref === 'both' ? 'active' : ''}" data-map-pref="both">雙地圖顯示</button>
+            <button type="button" class="map-pref-btn ${state.mapPref === 'amap' ? 'active' : ''}" data-map-pref="amap">僅顯示高德</button>
+            <button type="button" class="map-pref-btn ${state.mapPref === 'google' ? 'active' : ''}" data-map-pref="google">僅顯示Google</button>
+          </div>
+        </div>
         <ol style="margin:0 0 12px; padding-left:20px; font-size:13.5px; color:var(--ink);">
-          <li>點下方任一地點的<strong>「🚕 複製滴滴地點」</strong>，即自動複製精準的簡體中文 POI 名稱與門牌。</li>
-          <li>開啟 <strong>滴滴出行 App</strong>、<strong>微信「滴滴出行」小程序</strong> 或 <strong>高德地圖「打車」</strong>，直接貼上即可精準叫車！</li>
-          <li><strong>四人＋行李提醒：</strong>2/24 五通→輕居、2/25 輕居→蔦島、3/3 蔦島→五通，叫車時請選「快車／優享／六座商務」並與司機核對<strong>同側候車位置</strong>。</li>
+          <li>每個景點皆提供<strong>「🗺️ 高德地圖」</strong>與<strong>「🌍 Google地圖」</strong>兩種導航連結，可依習慣點選（中國大陸實地步行建議以高德定位最準，Google 地圖方便行前瀏覽與台灣端習慣操作）。</li>
+          <li>點<strong>「🚕 複製滴滴地點」</strong>即複製精準簡體 POI 與門牌，直接貼入 <strong>滴滴出行 App</strong> 或 <strong>微信滴滴小程序</strong>即可叫車。</li>
+          <li><strong>四人＋行李提醒：</strong>2/24 五通→輕居、2/25 輕居→蔦島、3/3 蔦島→五通，請確認車型並與司機核對<strong>同側候車位置</strong>。</li>
         </ol>
         <div class="action-row">
-          <a class="act-btn amap" href="https://uri.amap.com/nearby?src=minnan-travel&callnative=1" target="_blank" rel="noopener">🗺️ 直接啟動高德地圖</a>
-          <a class="act-btn didi" href="https://common.diditaxi.com.cn/general/webEntry" target="_blank" rel="noopener">🚕 開啟滴滴出行網頁入口</a>
-          ${DATA.didiMaster.hotelRoutes.map((r) => `<a class="act-btn amap" href="${esc(r.url)}" target="_blank" rel="noopener">🚗 ${esc(r.label)}</a>`).join('')}
+          <a class="act-btn amap" href="https://uri.amap.com/nearby?src=minnan-travel&callnative=1" target="_blank" rel="noopener">🗺️ 啟動高德地圖</a>
+          <a class="act-btn gmap" href="https://www.google.com/maps/search/?api=1&query=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF" target="_blank" rel="noopener">🌍 啟動 Google 地圖</a>
+          <a class="act-btn didi" href="https://common.diditaxi.com.cn/general/webEntry" target="_blank" rel="noopener">🚕 開啟滴滴網頁入口</a>
+          ${DATA.didiMaster.hotelRoutes.map((r) => {
+            const gUrl = makeGoogleMapUrl('', r.url);
+            const lbl = r.label.replace('・高德駕車路線', '');
+            return `
+              ${state.mapPref !== 'google' ? `<a class="act-btn amap" href="${esc(r.url)}" target="_blank" rel="noopener">🚗 ${esc(lbl)}（高德）</a>` : ''}
+              ${state.mapPref !== 'amap' && gUrl ? `<a class="act-btn gmap" href="${esc(gUrl)}" target="_blank" rel="noopener">🌍 ${esc(lbl)}（Google）</a>` : ''}
+            `;
+          }).join('')}
         </div>
       </div>
 
@@ -912,8 +1006,10 @@
         <div class="action-row">
           <a class="act-btn ticket" href="https://meishi.meituan.com/i/" target="_blank" rel="noopener">🎟️ 美團｜到店美食入口</a>
           <a class="act-btn ticket" href="https://m.dianping.com/mylist/xiamen" target="_blank" rel="noopener">⭐ 大眾點評｜廈門必吃榜</a>
-          <a class="act-btn amap" href="${esc(makeAmapUrl('乌糖沙茶面 民族路店', '厦门'))}" target="_blank" rel="noopener">🗺️ 烏糖沙茶麵</a>
-          <a class="act-btn amap" href="${esc(makeAmapUrl('临家闽南菜 环岛路店', '厦门'))}" target="_blank" rel="noopener">🗺️ 臨家閩南菜</a>
+          ${state.mapPref !== 'google' ? `<a class="act-btn amap" href="${esc(makeAmapUrl('乌糖沙茶面 民族路店', '厦门'))}" target="_blank" rel="noopener">🗺️ 烏糖沙茶麵（高德）</a>` : ''}
+          ${state.mapPref !== 'amap' ? `<a class="act-btn gmap" href="${esc(makeGoogleMapUrl('厦门 乌糖沙茶面 民族路店'))}" target="_blank" rel="noopener">🌍 烏糖沙茶麵（Google）</a>` : ''}
+          ${state.mapPref !== 'google' ? `<a class="act-btn amap" href="${esc(makeAmapUrl('临家闽南菜 环岛路店', '厦门'))}" target="_blank" rel="noopener">🗺️ 臨家閩南菜（高德）</a>` : ''}
+          ${state.mapPref !== 'amap' ? `<a class="act-btn gmap" href="${esc(makeGoogleMapUrl('厦门 临家闽南菜 环岛路店'))}" target="_blank" rel="noopener">🌍 臨家閩南菜（Google）</a>` : ''}
         </div>
       </div>
 
@@ -1108,9 +1204,13 @@
               <div style="font-size:13px; color:var(--ink-soft); max-height:220px; overflow-y:auto; padding-right:4px;">${textBlocks}</div>
               ${amapLinks.length ? `
                 <div class="action-row">
-                  ${amapLinks.slice(0, 3).map((lk) => `
-                    <a class="act-btn amap" href="${esc(lk.url)}" target="_blank" rel="noopener">🗺️ ${esc((lk.label || '高德').slice(0, 14))}</a>
-                  `).join('')}
+                  ${amapLinks.slice(0, 2).map((lk) => {
+                    const gUrl = makeGoogleMapUrl(lk.didiQuery || lk.label, lk.url);
+                    return `
+                      ${state.mapPref !== 'google' ? `<a class="act-btn amap" href="${esc(lk.url)}" target="_blank" rel="noopener">🗺️ ${esc((lk.label || '高德').slice(0, 12))}</a>` : ''}
+                      ${state.mapPref !== 'amap' && gUrl ? `<a class="act-btn gmap" href="${esc(gUrl)}" target="_blank" rel="noopener">🌍 ${esc((lk.label || 'Google').slice(0, 12))}</a>` : ''}
+                    `;
+                  }).join('')}
                   ${amapLinks[0] && amapLinks[0].didiQuery ? `<button type="button" class="act-btn didi" data-copy="${esc(amapLinks[0].didiQuery)}">🚕 複製定位</button>` : ''}
                 </div>
               ` : ''}
@@ -1246,6 +1346,9 @@
         (b === 'prep' && (state.view === 'prep' || state.view === 'slides'));
       btn.classList.toggle('active', isActive);
     });
+    document.querySelectorAll('.map-pref-btn[data-map-pref]').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.mapPref === state.mapPref);
+    });
   }
 
   function navigate(view) {
@@ -1275,9 +1378,11 @@
     els.modalTitle.textContent = title || '放大檢視';
     els.modalImg.src = img;
     els.modalImg.alt = title || '';
-    els.modalCaption.textContent = didi ? `滴滴／高德定位詞：${didi}` : '';
+    els.modalCaption.textContent = didi ? `滴滴／地圖定位詞：${didi}` : '';
     const acts = [];
-    if (url) acts.push(`<a class="act-btn amap" href="${esc(url)}" target="_blank" rel="noopener">🗺️ 開啟高德地圖</a>`);
+    if (url && state.mapPref !== 'google') acts.push(`<a class="act-btn amap" href="${esc(url)}" target="_blank" rel="noopener">🗺️ 高德地圖</a>`);
+    const gUrl = makeGoogleMapUrl(didi, url);
+    if (gUrl && state.mapPref !== 'amap') acts.push(`<a class="act-btn gmap" href="${esc(gUrl)}" target="_blank" rel="noopener">🌍 Google地圖</a>`);
     if (didi) acts.push(`<button type="button" class="act-btn didi" data-copy="${esc(didi)}">🚕 複製滴滴地點</button>`);
     els.modalActions.innerHTML = acts.join('');
     els.modal.classList.add('open');
@@ -1353,6 +1458,16 @@
     const didiFilterBtn = e.target.closest('[data-didi-filter]');
     if (didiFilterBtn) {
       state.didiFilter = didiFilterBtn.dataset.didiFilter;
+      render();
+      return;
+    }
+
+    const mapPrefBtn = e.target.closest('[data-map-pref]');
+    if (mapPrefBtn) {
+      state.mapPref = mapPrefBtn.dataset.mapPref;
+      saveMapPref();
+      const labelMap = { both: '雙地圖（高德＋Google）', amap: '僅顯示高德地圖', google: '僅顯示 Google 地圖' };
+      showToast(`🗺️ 已切換：${labelMap[state.mapPref] || state.mapPref}`);
       render();
       return;
     }

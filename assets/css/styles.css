@@ -786,6 +786,44 @@ button {
   color: #FFF7EB;
 }
 
+.act-btn.gmap {
+  background: rgba(30, 126, 74, 0.10);
+  color: #1B6B40;
+  border-color: rgba(30, 126, 74, 0.28);
+}
+
+.act-btn.gmap:hover {
+  background: #1B6B40;
+  color: #FFF7EB;
+}
+
+.map-pref-group {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-paper);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  padding: 2px;
+  gap: 2px;
+}
+
+.map-pref-btn {
+  border: none;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.map-pref-btn.active {
+  background: var(--pine);
+  color: #FFF7EB;
+}
+
 .act-btn.didi {
   background: var(--harbor-bg);
   color: var(--harbor);
