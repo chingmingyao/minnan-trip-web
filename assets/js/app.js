@@ -18,6 +18,7 @@
     didiFilter: 'all',
     slideFilter: 'all',
     mapPref: loadMapPref(),
+    largeText: loadLargeText(),
     checklist: loadChecklist(),
   };
 
@@ -55,6 +56,47 @@
     try {
       localStorage.setItem('minnan_trip_mappref_v1', state.mapPref);
     } catch {}
+  }
+
+  function loadLargeText() {
+    try {
+      return localStorage.getItem('minnan_trip_largetext_v1') === '1';
+    } catch {
+      return false;
+    }
+  }
+
+  function applyLargeText() {
+    document.body.classList.toggle('large-text', state.largeText);
+    const btn = document.getElementById('fontToggleBtn');
+    if (btn) {
+      btn.textContent = state.largeText ? 'A- 標準字' : 'A+ 大字';
+      btn.classList.toggle('brick', state.largeText);
+    }
+  }
+
+  function renderSceneCard(imgSrc, title, sub = '') {
+    if (!imgSrc) return '';
+    return `
+      <figure class="scene-card" style="margin:0 0 22px;">
+        <div class="scene-card-img-wrap">
+          <img src="${esc(imgSrc)}" alt="${esc(title)}" loading="lazy"
+            data-zoom-img="${esc(imgSrc)}" data-zoom-title="${esc(title)}" />
+        </div>
+        <figcaption class="scene-card-caption">
+          <span class="scene-card-title">🎨 ${esc(title)}</span>
+          ${sub ? `<span class="scene-card-sub">${esc(sub)}</span>` : ''}
+        </figcaption>
+      </figure>
+    `;
+  }
+
+  function getStopCategoryClass(st) {
+    const t = `${st.title || ''} ${st.detail || ''}`;
+    if (/鷺江夜遊/.test(t)) return 'cat-night';
+    if (/立榮|華信|小三通|滴滴|團車|碼頭|機場|返程|報到|出發|退房/.test(t)) return 'cat-transport';
+    if (/麵|菜|火鍋|鯨宴|小吃|麻糍|四果冰|仙草|早餐|午餐|晚餐|茶檔|一樹一葉|盒馬|糖巢|Olé|阿吉仔/.test(t)) return 'cat-food';
+    return 'cat-spot';
   }
 
   function loadChecklist() {
@@ -309,11 +351,18 @@
   function renderOverview() {
     const c = DATA.cover;
     const tcm = DATA.threeCityMap;
+    const scenes = DATA.scenes || {};
     return `
       <section class="storybook-hero">
-        <div class="hero-eyebrow">📖 ${esc(c.dates)}｜旅行繪本網頁版</div>
+        <div class="hero-eyebrow">📖 ${esc(c.dates)}｜手繪水彩旅行繪本</div>
         <h2 class="hero-title">${esc(c.title)}</h2>
         <p class="hero-subtitle">${esc(c.tagline)}</p>
+        ${scenes.hero ? `
+          <div class="hero-panorama-frame">
+            <img src="${esc(scenes.hero)}" alt="閩南八日旅行繪本全景水彩插畫" data-zoom-img="${esc(scenes.hero)}" data-zoom-title="閩南八日旅行繪本・水彩全景" />
+            <span class="hero-panorama-caption">🎨 廈門騎樓 ・ 金廈客輪 ・ 泉州東西塔 ・ 南靖土樓</span>
+          </div>
+        ` : ''}
         <div class="hero-illustrations">
           ${c.arts.map((a) => `
             <div class="hero-art-card">
@@ -325,16 +374,19 @@
         <p style="font-size:13.5px; color:var(--ink-soft); max-width:680px; margin:0 auto;">${esc(c.subtitle)}</p>
         <div class="hero-quick-bar">
           <button type="button" class="pill-btn brick" data-nav="day-1">📅 開始看 Day 1 行程</button>
-          <button type="button" class="pill-btn primary" data-nav="didi">🚕 滴滴叫車＆高德總表</button>
+          <button type="button" class="pill-btn primary" data-nav="didi">🚕 滴滴＆雙地圖總表</button>
           <button type="button" class="pill-btn" data-nav="prep">📋 訂票・證件・換宿</button>
-          <button type="button" class="pill-btn" data-nav="budget">💰 四人預算總表</button>
+          <button type="button" class="pill-btn" data-nav="food">🍜 美食與茶飲</button>
+          <button type="button" class="pill-btn" data-nav="budget">💰 四人預算</button>
         </div>
       </section>
+
+      <div class="minnan-divider">❖ 八天七夜繪本路線 ❖</div>
 
       ${renderBanner({
         kicker: 'ROUTE OVERVIEW',
         title: '八天七夜・閩南旅行路線',
-        desc: '點選任一天卡片，立即查看當日時間軸、高德導航、滴滴上下車複製與專題攻略。',
+        desc: '點選任一天卡片，立即查看水彩插畫、當日時間軸、高德／Google 雙地圖與滴滴複製。',
         wash: 'assets/img/img_62dd96ea1a.webp',
         stamp: 'assets/img/img_1b087b6f58.webp'
       })}
@@ -349,6 +401,14 @@
           </div>
         `).join('')}
       </div>
+
+      <div class="minnan-divider">❖ 行程亮點風景畫廊 ❖</div>
+      <div class="card-grid-2" style="margin-bottom:24px;">
+        ${scenes.quanzhouStreet ? renderSceneCard(scenes.quanzhouStreet, 'Day 3｜2/26 泉州西街與開元寺東西塔', '千年古塔與紅磚花燈老街，返程不趕船') : ''}
+        ${scenes.lujiangNight ? renderSceneCard(scenes.lujiangNight, 'Day 4｜2/27 環島路看海＋鷺江夜遊', '已移至 2/27 晚間，從容賞鼓浪嶼與雙子塔夜景') : ''}
+      </div>
+
+      <div class="minnan-divider">❖ 三地相對位置地圖 ❖</div>
 
       ${renderBanner({
         kicker: 'THREE-CITY MAP',
@@ -393,7 +453,7 @@
   // =========================================================================
   function renderPrep() {
     const checkItems = [
-      { id: 'c1', title: '船班與航班', desc: '依 2027 年 2、3 月公告核對船班與船位。去程 2/24 立榮 B7-8955*（07:50 臺中→09:05 金門）；3/3 回程華信 AE768 15:20 金門起飛。' },
+      { id: 'c1', title: '船班與航班', desc: '依 2027 年 2、3 月公告核對船班與船位。去程 2/24 立榮 B7-8955*（07:50 臺中→08:55 金門）；3/3 回程華信 AE768 15:20 金門起飛。' },
       { id: 'c2', title: '兩段住宿與寄放確認', desc: '2/24 輕居輪渡碼頭店（大中路 57 號）1 晚；2/25–3/3 蔦島海景潮宿（鷺江道 52-1 號）6 晚。出發前確認 2/25 早到寄放行李事宜。' },
       { id: 'c3', title: '攜程 2/28 南靖一日團', desc: '確認同一方案含雲水謠與田螺坑，並問清飯店接送點（蔦島或和平碼頭）、門票、景區車、午餐及四人含費報價。' },
       { id: 'c4', title: '景點參觀預約＆證件正本', desc: '南普陀寺用官方小程序；廈大用「廈門大學訪客預約系統」微信公眾號。四人帶齊護照、台胞證、身分證／健保卡／戶口名簿。' },
@@ -434,9 +494,9 @@
             </div>
           </div>
           <ul class="info-list">
-            <li><strong>臺中 ↔ 金門機票：</strong>2/24 立榮 B7-8955* 07:50–09:05；3/3 華信 AE768 15:20–16:20（一般×2、敬老×1、兒童×1）。</li>
+            <li><strong>臺中 ↔ 金門機票：</strong>2/24 立榮 B7-8955* 07:50–08:55；3/3 華信 AE768 15:20–16:20（一般×2、敬老×1、兒童×1）。</li>
             <li><strong>水頭 ↔ 五通船票：</strong>2/24 水頭 12:30（備選 13:30）；3/3 五通 10:30（全票×2、敬老×1、兒童×1）。</li>
-            <li><strong>金門計程車：</strong>2/24 約 09:40 尚義機場接；3/3 約 11:50–12:10 水頭碼頭接（先告知 4 人、行李與 6 歲兒童）。</li>
+            <li><strong>金門計程車：</strong>2/24 約 09:30–09:40 尚義機場接；3/3 約 11:50–12:10 水頭碼頭接（先告知 4 人、行李與 6 歲兒童）。</li>
           </ul>
           <div class="action-row">
             <a class="act-btn ticket" href="https://www.uniair.com.tw/rwd/B2C/booking/ubk_search.aspx" target="_blank" rel="noopener">✈️ 立榮訂票</a>
@@ -466,7 +526,7 @@
 
       <div class="info-card" style="margin-bottom:22px;">
         <h3 class="info-card-title" style="margin-bottom:6px;">✈️ 去程立榮、回程華信・四人機票暫估</h3>
-        <p class="info-card-sub" style="margin-bottom:12px;">2/24（三）B7-8955* 07:50 臺中→09:05 金門｜3/3（三）AE768 15:20 金門→16:20 臺中</p>
+        <p class="info-card-sub" style="margin-bottom:12px;">2/24（三）B7-8955* 07:50 臺中→08:55 金門｜3/3（三）AE768 15:20 金門→16:20 臺中</p>
         <div class="table-wrap">
           <table class="storybook-table">
             <thead>
@@ -493,8 +553,14 @@
 
       <div class="card-grid-2">
         <div class="info-card">
-          <h3 class="info-card-title" style="margin-bottom:8px;">🏨 第 1 晚｜輕居酒店（輪渡碼頭店）</h3>
-          <p style="margin:0 0 8px; font-size:13.5px;">已確認地址：<strong>廈門市思明區大中路 57 號</strong><br>2/24 五通通關後搭滴滴入住（車程估 30–45 分，¥45–80），2/25 早上 07:35 退房。</p>
+          <div class="info-card-header">
+            <img class="info-card-icon" src="assets/img/img_76cd8a58c4.webp" alt="輕居酒店" />
+            <div>
+              <h3 class="info-card-title">🏨 第 1 晚｜輕居酒店（輪渡碼頭店）</h3>
+              <p class="info-card-sub">廈門市思明區大中路 57 號</p>
+            </div>
+          </div>
+          <p style="margin:0 0 8px; font-size:13.5px;">2/24 五通通關後搭滴滴入住（車程估 30–45 分，¥45–80），2/25 早上 07:35 退房。</p>
           <div class="didi-copy-box">
             <span>厦门中山路步行街轮渡码头轻居酒店 大中路57号</span>
           </div>
@@ -506,8 +572,14 @@
         </div>
 
         <div class="info-card">
-          <h3 class="info-card-title" style="margin-bottom:8px;">🌊 第 2–7 晚｜蔦島海景潮宿（6 晚）</h3>
-          <p style="margin:0 0 8px; font-size:13.5px;">地址：<strong>廈門市思明區鷺江道 52-1 號</strong>（接待樓層依訂房單）<br>2/25 早上寄放行李後去南普陀；2/26 08:00 由此出發去泉州。</p>
+          <div class="info-card-header">
+            <img class="info-card-icon" src="assets/img/img_4391aba029.webp" alt="蔦島海景潮宿" />
+            <div>
+              <h3 class="info-card-title">🌊 第 2–7 晚｜蔦島海景潮宿（6 晚）</h3>
+              <p class="info-card-sub">廈門市思明區鷺江道 52-1 號</p>
+            </div>
+          </div>
+          <p style="margin:0 0 8px; font-size:13.5px;">接待樓層依訂房單；2/25 早上寄放行李後去南普陀，2/26 08:00 由此出發去泉州，2/27 晚步行對面即達和平碼頭搭鷺江夜遊！</p>
           <div class="didi-copy-box">
             <span>厦门蔦岛海景潮宿 鹭江道52-1号</span>
           </div>
@@ -637,30 +709,25 @@
     }
 
     if (dayNum === 3) {
-      // Slide 44 Lujiang Night Cruise
       return `
-        <div class="info-card" style="margin-bottom:22px;">
-          <h3 class="info-card-title" style="margin-bottom:6px;">🚢 首來台胞禮包・鷺江夜遊攻略（Slide 44）</h3>
-          <p class="info-card-sub" style="margin-bottom:10px;">2/24 入境領禮包｜2/26 泉州返廈門後晚上搭船看夜景（目標 19:30–20:00 開航，提前 30 分抵和平碼頭）。</p>
-          <ul class="info-list">
-            <li><strong>適用資格：</strong>首次入境中國大陸且從廈門口岸入境，逐人核驗（公告至 2027/12/31）。</li>
-            <li><strong>領取方式：</strong>五年期台胞證於五通通關後到「近便利」領；口岸落地辦證則在辦證時領取。</li>
-            <li><strong>線上預約：</strong>支付寶搜「屿见厦门」→ 實名認證 → 首來台胞免費票 → 鷺江夜遊，選日期及船班（2/26 額滿改查 2/27 晚）。</li>
-            <li><strong>登船必帶：</strong>台胞證正本、預約碼與紅色憑證。三位符合資格者查免費名額，65 歲同行者查同班自費票。</li>
-          </ul>
-          ${renderActionButtons({
-            amapUrl: makeAmapUrl('厦门和平码头', '厦门'),
-            didiQuery: '厦门和平码头 鹭江道',
-            extraLinks: [
-              { label: '福建省政府｜首來服務包', url: 'https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202604/t20260416_7125204.htm', kind: 'ticket' }
-            ]
-          })}
+        <div class="info-card" style="margin-bottom:22px; background:linear-gradient(135deg, #FBF6EC 0%, #FFFDF8 100%);">
+          <div class="info-card-header">
+            <img class="info-card-icon" src="assets/img/img_4a24c76493.webp" alt="鷺江夜遊" />
+            <div>
+              <h3 class="info-card-title">🌙 行程調整提醒：鷺江夜遊已改至 2/27（Day 4）晚上</h3>
+              <p class="info-card-sub">考量泉州跨城返程可能遇塞車超過時間，今晚回到廈門輕鬆吃晚餐休息即可！</p>
+            </div>
+          </div>
+          <div class="action-row">
+            <button type="button" class="act-btn didi" data-nav="day-4">🌊 查看 Day 4（2/27）鷺江夜遊與台胞禮包攻略 →</button>
+          </div>
         </div>
       `;
     }
 
     if (dayNum === 4) {
-      // Slide 16 Huandao Road 5 photo spots
+      // Slide 16 Huandao Road 5 photo spots + Moved Slide 44 Lujiang Night Cruise
+      const scenes = DATA.scenes || {};
       const spots16 = [
         { num: '01', name: '椰風寨｜OFF WORK', drop: '椰风寨停车场', tip: '下車沿海濱步道找復古巴士、木牌。' },
         { num: '02', name: '黃厝海灘｜玩月坡', drop: '黄厝海滩 玩月坡入口', tip: '從入口走到草坡，先拍草地再下沙灘。' },
@@ -671,7 +738,7 @@
       return `
         <div class="info-card" style="margin-bottom:22px;">
           <h3 class="info-card-title" style="margin-bottom:6px;">📸 環島路拍照點與滴滴下車定位（Slide 16）</h3>
-          <p class="info-card-sub" style="margin-bottom:12px;">先到東側椰風寨，再沿海岸往曾厝垵走。點按鈕開高德或直接複製給滴滴司機！</p>
+          <p class="info-card-sub" style="margin-bottom:12px;">先到東側椰風寨，再沿海岸往曾厝垵走。點按鈕開高德／Google 地圖或複製給滴滴司機！</p>
           <div class="card-grid-2" style="margin-bottom:0;">
             ${spots16.map((sp) => `
               <div class="didi-spot-card">
@@ -682,6 +749,33 @@
               </div>
             `).join('')}
           </div>
+        </div>
+
+        <div class="minnan-divider">❖ 晚間重頭戲・鷺江夜遊（由 2/26 調整至此晚）❖</div>
+
+        ${scenes.lujiangNight ? renderSceneCard(scenes.lujiangNight, '2/27 晚間｜鷺江夜遊・賞鼓浪嶼與雙子塔夜景', '環島路下午 15:35 即返回蔦島休息，傍晚簡餐後步行對面和平碼頭登船，完全不趕時間！') : ''}
+
+        <div class="info-card" style="margin-bottom:22px; border-left:4px solid var(--harbor);">
+          <div class="info-card-header">
+            <img class="info-card-icon" src="assets/img/img_4a24c76493.webp" alt="鷺江夜遊" />
+            <div>
+              <h3 class="info-card-title">🚢 首來台胞禮包・鷺江夜遊攻略（2/27 晚）</h3>
+              <p class="info-card-sub">2/24 入境領禮包｜2/27（六）晚搭船（目標 19:30–20:00 開航，提前 30 分抵和平碼頭）</p>
+            </div>
+          </div>
+          <ul class="info-list">
+            <li><strong>適用資格：</strong>首次入境中國大陸且從廈門口岸入境，逐人核驗（公告至 2027/12/31）。</li>
+            <li><strong>領取方式：</strong>五年期台胞證於五通通關後到「近便利」領；口岸落地辦證則在辦證時領取。</li>
+            <li><strong>線上預約：</strong>支付寶搜「屿见厦门」→ 實名認證 → 首來台胞免費票 → 鷺江夜遊，選 <strong>2/27（六）</strong> 船班（若額滿可改查 3/1 晚）。</li>
+            <li><strong>登船必帶：</strong>台胞證正本、預約碼與紅色憑證。三位符合資格者查免費名額，65 歲同行者查同班自費票。</li>
+          </ul>
+          ${renderActionButtons({
+            amapUrl: makeAmapUrl('厦门和平码头', '厦门'),
+            didiQuery: '厦门和平码头 鹭江道',
+            extraLinks: [
+              { label: '福建省政府｜首來服務包', url: 'https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202604/t20260416_7125204.htm', kind: 'ticket' }
+            ]
+          })}
         </div>
       `;
     }
@@ -713,13 +807,15 @@
     }
 
     if (dayNum === 6) {
-      // Slide 21 Cable car & sunset
+      // Slide 21 Cable car & sunset with watercolor illustration
       return `
         <div class="info-card" style="margin-bottom:22px;">
-          <h3 class="info-card-title" style="margin-bottom:6px;">🌅 3/1｜鐘鼓索道與演武海上日落時間軸（Slide 21）</h3>
-          <div class="day-budget-strip" style="margin-top:8px;">
-            <span>☀️ 廈門 3/1 天文日落估計：<strong>18:09–18:10</strong></span>
-            <span>📞 索道服務中心：<strong>0592-3372020</strong></span>
+          <div class="info-card-header">
+            <img class="info-card-icon" src="assets/img/img_1889da74e1.webp" alt="鐘鼓索道" style="width:62px; height:62px;" />
+            <div>
+              <h3 class="info-card-title">🌅 3/1｜鐘鼓索道與演武海上日落時間軸（Slide 21）</h3>
+              <p class="info-card-sub">☀️ 廈門 3/1 天文日落估計 18:09–18:10 ｜ 📞 索道服務中心 0592-3372020</p>
+            </div>
           </div>
           <ul class="info-list">
             <li><strong>16:00 到下站：</strong>從植物園西門步行約 3–5 分鐘，先確認末班檢票時間。</li>
@@ -732,7 +828,7 @@
             didiQuery: '厦门演武大桥观景平台 西入口',
             showDidiLabel: '複製演武西入口',
             extraLinks: [
-              { label: '高德｜演武平台', url: makeAmapUrl('演武大桥观景平台 西入口', '厦门'), kind: 'amap' },
+              { label: '演武平台', url: makeAmapUrl('演武大桥观景平台 西入口', '厦门'), kind: 'amap' },
               { label: '致電 0592-3372020', url: 'tel:+865923372020', kind: 'phone' },
             ]
           })}
@@ -791,6 +887,41 @@
     return '';
   }
 
+  function renderDaySceneHeader(dayNum, sched) {
+    const scenes = DATA.scenes || {};
+    if (dayNum === 3 && scenes.quanzhouStreet) {
+      return renderSceneCard(scenes.quanzhouStreet, '泉州西街・開元寺東西塔水彩繪本', '千年古塔、紅磚古巷、小西埕文創與泉州美食，傍晚輕鬆返廈門免趕船');
+    }
+    if (dayNum === 4 && scenes.huandaoCoast) {
+      return renderSceneCard(scenes.huandaoCoast, '環島路陽光海岸・木棧道與海邊巴士', '椰風寨 → 黃厝玩月坡 → 溪頭下藍門 → 曾厝垵，晚間接續鷺江夜遊！');
+    }
+    if (dayNum === 5 && scenes.tulouValley) {
+      return renderSceneCard(scenes.tulouValley, '南靖土樓山村・雲水謠古道與田螺坑四菜一湯', '百年大榕樹、古溪水車與翠綠梯田環抱的客家土樓群');
+    }
+    // Rich illustrated watercolor highlight strip for Days 1, 2, 6, 7, 8
+    const uniqueArts = [];
+    const seen = new Set();
+    for (const st of sched.stops) {
+      const a = st.arts && st.arts[0];
+      if (a && !seen.has(a)) {
+        seen.add(a);
+        uniqueArts.push({ img: a, label: st.title.split('・')[0].slice(0, 8) });
+      }
+      if (uniqueArts.length >= 5) break;
+    }
+    if (!uniqueArts.length) return '';
+    return `
+      <div class="day-art-strip" aria-label="當日手繪水彩亮點">
+        ${uniqueArts.map((it) => `
+          <div class="day-art-strip-item">
+            <img src="${esc(it.img)}" alt="${esc(it.label)}" loading="lazy" />
+            <span>${esc(it.label)}</span>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
   function renderDayView(dayNum) {
     const d = DATA.days.find((x) => x.day === dayNum);
     if (!d) return '<p>找不到該天行程。</p>';
@@ -807,6 +938,8 @@
         stamp: d.map && d.map.stamp ? d.map.stamp : 'assets/img/img_1b087b6f58.webp'
       })}
 
+      ${renderDaySceneHeader(dayNum, sched)}
+
       <div class="sub-nav-pills">
         ${prevDay ? `<button class="sub-pill" data-nav="day-${prevDay}">← Day ${prevDay}</button>` : ''}
         <a class="sub-pill" href="#day-stops">🕒 行程卡片 (${sched.stops.length} 站)</a>
@@ -822,7 +955,7 @@
 
       <div class="stops-grid">
         ${sched.stops.map((st) => `
-          <article class="stop-card">
+          <article class="stop-card ${getStopCategoryClass(st)}">
             <div class="stop-card-top">
               <span class="stop-num">${st.num}</span>
               <span class="stop-time">${esc(st.time)}</span>
@@ -830,7 +963,7 @@
             <div class="stop-art-wrap">
               ${(st.arts || []).map((a) => `<img class="stop-art" src="${esc(a)}" alt="${esc(st.title)}" loading="lazy" />`).join('')}
             </div>
-            <h3 class="stop-title">${esc(st.title)}</h3>
+            <h3 class="stop-title">${esc(st.title)} ${st.title.includes('鷺江夜遊') ? '<span class="new-badge">✨ 2/27 晚新排程</span>' : ''}</h3>
             <p class="stop-detail">${esc(st.detail)}</p>
             ${st.cost ? `<div class="stop-cost">💵 ${esc(st.cost)}</div>` : ''}
             ${renderActionButtons({
@@ -946,6 +1079,7 @@
   // VIEW 5: Food, Group-Buy, Drinks & Souvenirs (Slides 24, 28, 29, 30, 31, 42, 43)
   // =========================================================================
   function renderFoodView() {
+    const scenes = DATA.scenes || {};
     return `
       ${renderBanner({
         kicker: 'FOOD, DRINKS & COUPONS',
@@ -955,9 +1089,17 @@
         stamp: 'assets/img/img_665c70ff43.webp'
       })}
 
+      ${scenes.minnanFeast ? renderSceneCard(scenes.minnanFeast, '閩南美食與茶飲繪本盛宴', '沙茶麵、海鮮火鍋、熱花生湯、燒仙草、綠豆餡餅與福建果茶，花磚邊框手繪水彩') : ''}
+
       <div class="card-grid-2">
         <div class="info-card">
-          <h3 class="info-card-title" style="margin-bottom:6px;">🍲 2/24 17:45｜朱富貴火鍋・老虎城店</h3>
+          <div class="info-card-header">
+            <img class="info-card-icon" src="assets/img/img_fcea7f4a85.webp" alt="朱富貴火鍋" />
+            <div>
+              <h3 class="info-card-title">🍲 2/24 17:45｜朱富貴火鍋・老虎城店</h3>
+              <p class="info-card-sub">思明南路 118 號｜四人預留 ¥300–460</p>
+            </div>
+          </div>
           <ul class="info-list">
             <li><strong>取號方式：</strong>當天先用微信搜「朱富貴火鍋」定位廈門老虎城店；有線上排隊就選四人桌，沒開放則直接到店取號。</li>
             <li><strong>6 歲兒童收費：</strong>以盤計價為主，共鍋、鍋底及調料是否另收先問店員。</li>
@@ -1125,15 +1267,15 @@
           <table class="storybook-table">
             <thead><tr><th>預算項目（每人分攤）</th><th class="num-cell">預留金額（人民幣）</th></tr></thead>
             <tbody>
-              <tr><td>滴滴、園內車</td><td class="num-cell">¥ 391–641</td></tr>
-              <tr><td>輕居 1 晚＋蔦島 6 晚（兩人一間）</td><td class="num-cell">¥ 1,050–1,575</td></tr>
-              <tr><td>八天一般餐費</td><td class="num-cell">¥ 640–960</td></tr>
-              <tr><td>門票、鐘鼓索道、原土樓團</td><td class="num-cell">¥ 430–715</td></tr>
-              <tr><td>雙景區土樓團差額</td><td class="num-cell">¥ 100–200</td></tr>
-              <tr><td>嶼見閩南門票</td><td class="num-cell">三人 ¥ 0，長輩 ¥ 68</td></tr>
-              <tr><td>五通 → 水頭返程船票</td><td class="num-cell">全票 ¥ 160／半票 ¥ 95</td></tr>
-              <tr><td>伴手禮</td><td class="num-cell">¥ 100–250</td></tr>
-              <tr><td>海鮮大餐（朱富貴／鯨宴）與接駁加預留</td><td class="num-cell">¥ 300–450</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_1b087b6f58.webp" alt="" />滴滴、園內車</span></td><td class="num-cell">¥ 391–641</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_4391aba029.webp" alt="" />輕居 1 晚＋蔦島 6 晚（兩人一間）</span></td><td class="num-cell">¥ 1,050–1,575</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_665c70ff43.webp" alt="" />八天一般餐費</span></td><td class="num-cell">¥ 640–960</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_8d8bf3f82b.webp" alt="" />門票、鐘鼓索道、原土樓團</span></td><td class="num-cell">¥ 430–715</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_e9d26a30b5.webp" alt="" />雙景區土樓團差額</span></td><td class="num-cell">¥ 100–200</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_15d22a310f.webp" alt="" />嶼見閩南門票</span></td><td class="num-cell">三人 ¥ 0，長輩 ¥ 68</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_9d3fc295bc.webp" alt="" />五通 → 水頭返程船票</span></td><td class="num-cell">全票 ¥ 160／半票 ¥ 95</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_b891d16412.webp" alt="" />伴手禮</span></td><td class="num-cell">¥ 100–250</td></tr>
+              <tr><td><span class="budget-item-cell"><img class="budget-item-ico" src="assets/img/img_fcea7f4a85.webp" alt="" />海鮮大餐（朱富貴／鯨宴）與接駁加預留</span></td><td class="num-cell">¥ 300–450</td></tr>
               <tr class="total-row"><td>四人合計（建議備約 ¥ 20,000）</td><td class="num-cell">¥ 12,622–19,742</td></tr>
             </tbody>
           </table>
@@ -1527,6 +1669,18 @@
     }
   });
 
+  const fontToggleBtn = document.getElementById('fontToggleBtn');
+  if (fontToggleBtn) {
+    fontToggleBtn.addEventListener('click', () => {
+      state.largeText = !state.largeText;
+      try {
+        localStorage.setItem('minnan_trip_largetext_v1', state.largeText ? '1' : '0');
+      } catch {}
+      applyLargeText();
+      showToast(state.largeText ? '🔍 已切換為大字閱讀模式' : '已恢復標準字體大小');
+    });
+  }
+
   window.addEventListener('resize', updateDeviceBadge);
 
   // Initial route from URL hash
@@ -1536,6 +1690,7 @@
     state.view = initHash;
   }
 
+  applyLargeText();
   updateDeviceBadge();
   render();
 })();

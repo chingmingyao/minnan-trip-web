@@ -39,8 +39,8 @@
         <div class="nav-group-label">八天七夜每日行程</div>
         <button class="nav-item" data-view="day-1"><span>⛴️</span> Day 1・小三通與中山路 <span class="nav-badge">2/24</span></button>
         <button class="nav-item" data-view="day-2"><span>🏮</span> Day 2・南普陀與嶼見閩南 <span class="nav-badge">2/25</span></button>
-        <button class="nav-item" data-view="day-3"><span>🗼</span> Day 3・泉州古城與夜遊 <span class="nav-badge">2/26</span></button>
-        <button class="nav-item" data-view="day-4"><span>🌊</span> Day 4・環島路海岸看海 <span class="nav-badge">2/27</span></button>
+        <button class="nav-item" data-view="day-3"><span>🗼</span> Day 3・泉州古城慢遊 <span class="nav-badge">2/26</span></button>
+        <button class="nav-item" data-view="day-4"><span>🌊</span> Day 4・環島路＆鷺江夜遊 <span class="nav-badge">2/27</span></button>
         <button class="nav-item" data-view="day-5"><span>🏯</span> Day 5・雲水謠與田螺坑 <span class="nav-badge">2/28</span></button>
         <button class="nav-item" data-view="day-6"><span>🚡</span> Day 6・植物園索道日落 <span class="nav-badge">3/1</span></button>
         <button class="nav-item" data-view="day-7"><span>🍵</span> Day 7・八市・集美・鯨宴 <span class="nav-badge">3/2</span></button>
@@ -52,11 +52,14 @@
 
       <div class="sidebar-footer">
         <div style="margin-bottom:8px;">
-          <div style="font-size:11px; color:var(--ink-muted); margin-bottom:4px; font-weight:600;">🗺️ 地圖按鈕顯示偏好</div>
-          <div class="map-pref-group" id="sidebarMapPref" role="group" aria-label="地圖顯示偏好">
-            <button type="button" class="map-pref-btn active" data-map-pref="both">雙地圖</button>
-            <button type="button" class="map-pref-btn" data-map-pref="amap">僅高德</button>
-            <button type="button" class="map-pref-btn" data-map-pref="google">僅Google</button>
+          <div style="font-size:11px; color:var(--ink-muted); margin-bottom:4px; font-weight:600;">🗺️ 地圖顯示＆字體大小</div>
+          <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+            <div class="map-pref-group" id="sidebarMapPref" role="group" aria-label="地圖顯示偏好">
+              <button type="button" class="map-pref-btn active" data-map-pref="both">雙地圖</button>
+              <button type="button" class="map-pref-btn" data-map-pref="amap">高德</button>
+              <button type="button" class="map-pref-btn" data-map-pref="google">Google</button>
+            </div>
+            <button type="button" class="pill-btn" id="fontToggleBtn" style="padding:4px 9px; font-size:11.5px;">A+ 大字</button>
           </div>
         </div>
         <div class="device-badge" id="deviceBadge">💻 電腦寬螢幕版</div>

@@ -1747,3 +1747,291 @@ button {
     margin-left: 0 !important;
   }
 }
+
+/* ==========================================================================
+   Storybook Visual Upgrade: Scenic Watercolors, Minnan Tile Dividers,
+   Illustrated Medallions, Large-Text Mode & Driver Big-Text Card
+   ========================================================================== */
+
+/* Large-Text Elder-Friendly Mode */
+body.large-text {
+  font-size: 17.5px;
+  line-height: 1.75;
+}
+body.large-text .stop-detail,
+body.large-text .info-list li,
+body.large-text .section-desc,
+body.large-text .overview-day-sub,
+body.large-text .didi-copy-box {
+  font-size: 15.5px;
+}
+body.large-text .stop-title,
+body.large-text .info-card-title {
+  font-size: 19px;
+}
+body.large-text .act-btn {
+  font-size: 13.5px;
+  padding: 8px 12px;
+}
+
+/* Panoramic Hero Cover */
+.hero-panorama-frame {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid rgba(164, 100, 80, 0.28);
+  box-shadow: var(--shadow-md);
+  margin: 0 auto 20px;
+  max-width: 960px;
+  background: #FFF7EB;
+}
+.hero-panorama-frame img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+.hero-panorama-caption {
+  position: absolute;
+  bottom: 10px;
+  right: 12px;
+  background: rgba(255, 247, 235, 0.90);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Scenic Chapter Illustration Banner */
+.scene-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+  margin-bottom: 22px;
+  background: var(--bg-card);
+}
+.scene-card-img-wrap {
+  position: relative;
+  overflow: hidden;
+  background: #FFF7EB;
+}
+.scene-card-img-wrap img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+  transition: transform 0.35s ease;
+}
+.scene-card-img-wrap:hover img {
+  transform: scale(1.015);
+}
+.scene-card-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 18px;
+  background: linear-gradient(90deg, #FDF4E4 0%, #FFFDF8 100%);
+  border-top: 1px solid var(--border);
+}
+.scene-card-title {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.scene-card-sub {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+/* Illustrated Gallery Strip for Days without a dedicated wide scene */
+.day-art-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 12px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #FFFDF8 0%, #FAF0DF 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+.day-art-strip-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 82px;
+  text-align: center;
+}
+.day-art-strip-item img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(86, 60, 52, 0.14));
+}
+.day-art-strip-item span {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+/* Minnan Floral Tile Geometric Divider */
+.minnan-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 26px 0 22px;
+  color: var(--brick-soft);
+  font-family: var(--font-serif);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+}
+.minnan-divider::before,
+.minnan-divider::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(184, 77, 44, 0.35) 0 8px,
+    transparent 8px 14px,
+    rgba(37, 91, 130, 0.30) 14px 20px,
+    transparent 20px 26px
+  );
+}
+
+/* Enhanced Stop Card Watercolor Medallion & Category Ribbon */
+.stop-card {
+  border-top: 3px solid var(--sand);
+}
+.stop-card.cat-transport {
+  border-top-color: var(--harbor);
+}
+.stop-card.cat-food {
+  border-top-color: var(--brick);
+}
+.stop-card.cat-spot {
+  border-top-color: var(--pine);
+}
+.stop-card.cat-night {
+  border-top-color: #2B4C7E;
+  background: linear-gradient(180deg, #FBF8F0 0%, #FFFDF8 100%);
+}
+.stop-art-wrap {
+  position: relative;
+  padding: 8px 0;
+}
+.stop-art-wrap::before {
+  content: '';
+  position: absolute;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(214, 187, 161, 0.34) 0%, rgba(255, 247, 235, 0) 74%);
+  pointer-events: none;
+}
+.stop-art {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 3px 6px rgba(86, 60, 52, 0.14));
+}
+
+/* Driver Big-Text Card Button & Modal */
+.act-btn.driver {
+  background: rgba(167, 128, 82, 0.15);
+  color: #6B4A23;
+  border-color: rgba(167, 128, 82, 0.34);
+}
+.act-btn.driver:hover {
+  background: #8B6232;
+  color: #FFF7EB;
+}
+
+.driver-big-box {
+  background: #FFFFFF;
+  border: 3px solid var(--harbor);
+  border-radius: 16px;
+  padding: 24px 18px;
+  margin: 12px 0 16px;
+  text-align: center;
+}
+.driver-big-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--harbor);
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+.driver-big-address {
+  font-size: clamp(24px, 5vw, 34px);
+  font-weight: 800;
+  color: #1A1A1A;
+  line-height: 1.35;
+  word-break: break-word;
+  margin-bottom: 14px;
+}
+.driver-big-note {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--brick-dark);
+  background: #FFF7EB;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px dashed var(--brick-soft);
+}
+
+/* Budget Row with Original Watercolor Icon */
+.budget-item-cell {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.budget-item-ico {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Night Cruise Highlight Badge */
+.new-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #FFF7EB;
+  background: linear-gradient(135deg, #255B82, #123733);
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+}
+
+@media (max-width: 767px) {
+  .scene-card-img-wrap img {
+    max-height: 220px;
+  }
+  .stop-art-wrap::before {
+    width: 70px;
+    height: 70px;
+    left: 0;
+  }
+  .hero-panorama-caption {
+    font-size: 10.5px;
+    padding: 3px 9px;
+    bottom: 6px;
+    right: 6px;
+  }
+}
