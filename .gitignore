@@ -1,0 +1,5 @@
+# 原始大型 PPTX 檔案僅留存本機，不上傳至 GitHub Pages
+_source/
+*.pptx
+.DS_Store
+Thumbs.db
