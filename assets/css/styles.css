@@ -1823,6 +1823,8 @@ body.large-text .act-btn {
 }
 .scene-card-img-wrap img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 714;
   max-height: 360px;
   object-fit: cover;
   display: block;
@@ -2019,7 +2021,189 @@ body.large-text .act-btn {
   border-radius: var(--radius-pill);
 }
 
+/* ==========================================================================
+   Overview Annotated Three-City & Xiamen Maps
+   ========================================================================== */
+
+.overview-map-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.overview-map-hint {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--brick-soft);
+  background: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 2px 9px;
+}
+
+.overview-map-stage {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  background: #ECEAE6;
+  box-shadow: inset 0 0 0 1px rgba(255, 247, 235, 0.6);
+}
+
+.overview-map-stage img.overview-map-bg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: sepia(0.14) contrast(1.03);
+}
+
+.overview-map-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.overview-map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  z-index: 3;
+  transition: transform 0.16s ease, z-index 0.16s ease;
+}
+
+.overview-map-pin:hover,
+.overview-map-pin:focus-visible {
+  transform: translate(-50%, -50%) scale(1.08);
+  z-index: 12;
+  outline: none;
+}
+
+.overview-map-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #FFF7EB;
+  color: #FFF7EB;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(45, 30, 22, 0.34);
+  flex-shrink: 0;
+}
+
+.overview-map-pin.is-city .overview-map-dot {
+  width: 15px;
+  height: 15px;
+  font-size: 0;
+  box-shadow: 0 0 0 3px rgba(255, 247, 235, 0.72), 0 2px 6px rgba(45, 30, 22, 0.32);
+}
+
+.overview-map-tag {
+  position: absolute;
+  white-space: nowrap;
+  background: rgba(255, 253, 248, 0.94);
+  border: 1px solid rgba(164, 100, 80, 0.38);
+  border-radius: var(--radius-pill);
+  padding: 2px 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink);
+  box-shadow: 0 2px 7px rgba(86, 60, 52, 0.16);
+  line-height: 1.35;
+  pointer-events: none;
+}
+
+.overview-map-tag .tag-day {
+  display: inline-block;
+  margin-right: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #FFF7EB;
+  background: var(--brick);
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  vertical-align: 1px;
+}
+
+.overview-map-pin.pos-right .overview-map-tag {
+  left: calc(100% + 5px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.overview-map-pin.pos-left .overview-map-tag {
+  right: calc(100% + 5px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.overview-map-pin.pos-top .overview-map-tag {
+  bottom: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.overview-map-pin.pos-bottom .overview-map-tag {
+  top: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.overview-map-pin.pos-top-right .overview-map-tag {
+  bottom: calc(100% + 3px);
+  left: 60%;
+}
+
+.overview-map-pin.pos-bottom-left .overview-map-tag {
+  top: calc(100% + 4px);
+  right: 20%;
+}
+
+.overview-map-pin.pos-top-left .overview-map-tag {
+  bottom: calc(100% + 4px);
+  right: 30%;
+}
+
+.overview-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.overview-map-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
 @media (max-width: 767px) {
+  .overview-map-dot {
+    width: 21px;
+    height: 21px;
+    font-size: 10.5px;
+  }
+  .overview-map-tag {
+    font-size: 10.5px;
+    padding: 1px 6px;
+  }
   .scene-card-img-wrap img {
     max-height: 220px;
   }

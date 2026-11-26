@@ -80,7 +80,7 @@
     return `
       <figure class="scene-card" style="margin:0 0 22px;">
         <div class="scene-card-img-wrap">
-          <img src="${esc(imgSrc)}" alt="${esc(title)}" loading="lazy"
+          <img src="${esc(imgSrc)}" alt="${esc(title)}" width="1280" height="714" loading="lazy"
             data-zoom-img="${esc(imgSrc)}" data-zoom-title="${esc(title)}" />
         </div>
         <figcaption class="scene-card-caption">
@@ -179,18 +179,26 @@
     }
 
     let q = (query || '').trim();
-    if (!q && amapUrl) {
+    let amapCity = '';
+    if (amapUrl) {
       try {
         const u = new URL(amapUrl);
-        q = u.searchParams.get('keyword') || u.searchParams.get('to[name]') || '';
-        const city = u.searchParams.get('city') || '';
-        if (q && city && !q.includes(city)) q = `${city} ${q}`;
+        amapCity = (u.searchParams.get('city') || '').trim();
+        if (!q) {
+          q = (u.searchParams.get('keyword') || u.searchParams.get('to[name]') || '').trim();
+        }
       } catch {}
     }
     if (!q) return '';
-    // Ensure city context for better Google Maps matching
+    // Ensure accurate city/county context for Google Maps matching
     if (!/(厦门|廈門|泉州|漳州|南靖|金门|金門|台中|臺中)/.test(q)) {
-      q = `厦门 ${q}`;
+      if (/田螺坑|云水谣|雲水謠|裕昌楼|裕昌樓|塔下村|土楼|土樓/.test(q)) {
+        q = `漳州 南靖 ${q}`;
+      } else if (amapCity) {
+        q = `${amapCity} ${q}`;
+      } else {
+        q = `厦门 ${q}`;
+      }
     }
     return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
   }
@@ -217,7 +225,7 @@
         if (showAmap) {
           parts.push(`<a class="act-btn amap" href="${esc(lk.url)}" target="_blank" rel="noopener">📍 ${esc(lk.label)}（高德）</a>`);
         }
-        const extraG = makeGoogleMapUrl(lk.label, lk.url);
+        const extraG = makeGoogleMapUrl('', lk.url) || makeGoogleMapUrl(lk.label, lk.url);
         if (showGoogle && extraG) {
           parts.push(`<a class="act-btn gmap" href="${esc(extraG)}" target="_blank" rel="noopener">🌍 ${esc(lk.label)}（Google）</a>`);
         }
@@ -238,7 +246,7 @@
           <h2 class="section-title">${esc(title)}</h2>
           ${desc ? `<p class="section-desc">${esc(desc)}</p>` : ''}
         </div>
-        ${stamp ? `<img class="section-stamp" src="${esc(stamp)}" alt="" loading="lazy" />` : ''}
+        ${stamp ? `<img class="section-stamp" src="${esc(stamp)}" alt="" width="58" height="58" loading="lazy" />` : ''}
       </section>
     `;
   }
@@ -303,7 +311,12 @@
         ${mapObj.subtitle && !mapObj.subtitle.includes('景點 ●') ? `<p style="margin:0 0 12px; font-size:13.5px; color:var(--ink-soft);">${esc(mapObj.subtitle)}</p>` : ''}
         <div class="map-split">
           <div class="map-canvas-wrap">
-            <img class="map-bg" src="${esc(mapObj.mapImg)}" alt="${esc(mapObj.title)}" loading="lazy" />
+            <img class="map-bg" src="${esc(mapObj.mapImg)}" alt="${esc(mapObj.title)}" ${
+              mapObj.mapImg.includes('img_507c484afb') ? 'width="393" height="275" style="aspect-ratio:393/275;"' :
+              mapObj.mapImg.includes('img_8d2dc105f0') ? 'width="675" height="525" style="aspect-ratio:675/525;"' :
+              mapObj.mapImg.includes('img_70807287dd') ? 'width="780" height="410" style="aspect-ratio:780/410;"' :
+              mapObj.mapImg.includes('img_87cb58dcd1') ? 'width="780" height="380" style="aspect-ratio:780/380;"' : ''
+            } loading="lazy" />
             ${dotsHtml}
             ${pinsHtml}
           </div>
@@ -327,7 +340,7 @@
         <div class="qr-grid">
           ${qrSlide.items.map((it) => `
             <div class="qr-card ${it.isDidi ? 'didi-spot' : ''}">
-              <img class="qr-img" src="${esc(it.qrImg)}" alt="${esc(it.label)}" loading="lazy"
+              <img class="qr-img" src="${esc(it.qrImg)}" alt="${esc(it.label)}" width="126" height="126" loading="lazy"
                 data-zoom-img="${esc(it.qrImg)}"
                 data-zoom-title="${esc(it.label)}"
                 data-zoom-url="${esc(it.url)}"
@@ -359,14 +372,14 @@
         <p class="hero-subtitle">${esc(c.tagline)}</p>
         ${scenes.hero ? `
           <div class="hero-panorama-frame">
-            <img src="${esc(scenes.hero)}" alt="閩南八日旅行繪本全景水彩插畫" data-zoom-img="${esc(scenes.hero)}" data-zoom-title="閩南八日旅行繪本・水彩全景" />
+            <img src="${esc(scenes.hero)}" alt="閩南八日旅行繪本全景水彩插畫" width="1280" height="714" data-zoom-img="${esc(scenes.hero)}" data-zoom-title="閩南八日旅行繪本・水彩全景" />
             <span class="hero-panorama-caption">🎨 廈門騎樓 ・ 金廈客輪 ・ 泉州東西塔 ・ 南靖土樓</span>
           </div>
         ` : ''}
         <div class="hero-illustrations">
           ${c.arts.map((a) => `
             <div class="hero-art-card">
-              <img src="${esc(a.img)}" alt="${esc(a.label)}" />
+              <img src="${esc(a.img)}" alt="${esc(a.label)}" width="140" height="140" />
               <div class="hero-art-label">${esc(a.label)}</div>
             </div>
           `).join('')}
@@ -395,7 +408,7 @@
         ${DATA.overviewDays.map((d) => `
           <div class="overview-day-card" data-nav="day-${d.day}" role="button" tabindex="0">
             <span class="overview-day-date">DAY 0${d.day}｜${esc(d.date)}</span>
-            <img src="${esc(d.img)}" alt="${esc(d.title)}" loading="lazy" />
+            <img src="${esc(d.img)}" alt="${esc(d.title)}" width="96" height="96" loading="lazy" />
             <h3 class="overview-day-title">${esc(d.title)}</h3>
             <p class="overview-day-sub">${esc(d.sub)}</p>
           </div>
@@ -413,21 +426,93 @@
       ${renderBanner({
         kicker: 'THREE-CITY MAP',
         title: '三地景點地圖（廈門・泉州・南靖）',
-        desc: '快速對照跨城相對位置與廈門市區各日重點區域，點按鈕直接開啟高德或複製滴滴定位。',
+        desc: '快速對照跨城相對位置與廈門市區各日重點區域，點地圖標記可直接跳轉該日行程，或點下方按鈕開啟雙地圖導航。',
         wash: 'assets/img/img_49c766b8aa.webp',
         stamp: 'assets/img/img_a8355398a7.webp'
       })}
 
       <div class="card-grid-2">
         <div class="info-card">
-          <h3 class="info-card-title" style="margin-bottom:10px;">🗺️ 跨城位置（廈門・泉州・南靖）</h3>
-          <img src="${esc(tcm.crossCityImg)}" alt="跨城位置地圖" style="border-radius:10px; border:1px solid var(--border); width:100%; cursor:zoom-in;"
-            data-zoom-img="${esc(tcm.crossCityImg)}" data-zoom-title="跨城位置（廈門・泉州・南靖）" />
+          <div class="overview-map-head">
+            <h3 class="info-card-title">🗺️ 跨城位置（廈門・泉州・南靖）</h3>
+            <span class="overview-map-hint">點地標看當日行程</span>
+          </div>
+          <div class="overview-map-stage">
+            <img class="overview-map-bg" src="${esc(tcm.crossCityImg)}" alt="跨城位置地圖（廈門、泉州、南靖、金門）" width="393" height="275" style="aspect-ratio:393/275;" loading="lazy" />
+            <svg class="overview-map-svg" viewBox="0 0 393 275" aria-hidden="true">
+              <path d="M 276 176 Q 318 122 356 84" fill="none" stroke="#B84D2C" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" opacity="0.88" />
+              <path d="M 276 176 Q 186 142 90 146" fill="none" stroke="#123733" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" opacity="0.88" />
+              <path d="M 276 176 Q 304 170 332 175" fill="none" stroke="#255B82" stroke-width="2.2" stroke-dasharray="3 3" stroke-linecap="round" opacity="0.88" />
+              <text x="310" y="248" font-size="11" fill="#688C9F" opacity="0.82" font-family="Noto Serif TC, serif" letter-spacing="3">臺灣海峽</text>
+            </svg>
+            <button type="button" class="overview-map-pin is-city pos-top" data-nav="day-5" style="left:23.0%; top:53.1%;" title="Day 5｜南靖土樓（雲水謠・田螺坑）">
+              <span class="overview-map-dot" style="background:#123733;"></span>
+              <span class="overview-map-tag"><span class="tag-day" style="background:#123733;">D5</span>南靖・田螺坑</span>
+            </button>
+            <button type="button" class="overview-map-pin is-city pos-bottom-left" data-nav="day-1" style="left:70.3%; top:63.9%;" title="Day 1–2, 4, 6–8｜廈門住宿據點">
+              <span class="overview-map-dot" style="background:#B84D2C;"></span>
+              <span class="overview-map-tag"><span class="tag-day">據點</span>廈門・中山路</span>
+            </button>
+            <button type="button" class="overview-map-pin is-city pos-left" data-nav="day-3" style="left:90.6%; top:30.5%;" title="Day 3｜泉州古城（開元寺・西街）">
+              <span class="overview-map-dot" style="background:#123733;"></span>
+              <span class="overview-map-tag"><span class="tag-day" style="background:#123733;">D3</span>泉州・開元寺</span>
+            </button>
+            <button type="button" class="overview-map-pin is-city pos-bottom" data-nav="day-8" style="left:84.5%; top:63.5%;" title="Day 1 &amp; Day 8｜金門小三通">
+              <span class="overview-map-dot" style="background:#255B82;"></span>
+              <span class="overview-map-tag"><span class="tag-day" style="background:#255B82;">D1/8</span>金門</span>
+            </button>
+          </div>
+          <div class="overview-map-legend">
+            <span><span class="dot-circle" style="background:#B84D2C;"></span>廈門據點 &amp; D3 往泉州</span>
+            <span><span class="dot-circle" style="background:#123733;"></span>D3 泉州 / D5 南靖土樓</span>
+            <span><span class="dot-circle" style="background:#255B82;"></span>D1/D8 金廈小三通</span>
+          </div>
         </div>
         <div class="info-card">
-          <h3 class="info-card-title" style="margin-bottom:10px;">🗺️ 廈門市區各日分布</h3>
-          <img src="${esc(tcm.xiamenImg)}" alt="廈門市區地圖" style="border-radius:10px; border:1px solid var(--border); width:100%; cursor:zoom-in;"
-            data-zoom-img="${esc(tcm.xiamenImg)}" data-zoom-title="廈門市區各日分布" />
+          <div class="overview-map-head">
+            <h3 class="info-card-title">🗺️ 廈門市區各日分布</h3>
+            <span class="overview-map-hint">數字＝第幾天行程</span>
+          </div>
+          <div class="overview-map-stage">
+            <img class="overview-map-bg" src="${esc(tcm.xiamenImg)}" alt="廈門市區各日景點分布圖" width="675" height="525" style="aspect-ratio:675/525;" loading="lazy" />
+            <button type="button" class="overview-map-pin pos-left" data-nav="day-1" style="left:41.0%; top:74.0%;" title="Day 1｜中山路騎樓、糖巢、八市">
+              <span class="overview-map-dot" style="background:#9E4A31;">1</span>
+              <span class="overview-map-tag">中山路・八市</span>
+            </button>
+            <button type="button" class="overview-map-pin pos-left" data-nav="day-2" style="left:42.5%; top:45.5%;" title="Day 2｜東渡・嶼見閩南">
+              <span class="overview-map-dot" style="background:#123733;">2</span>
+              <span class="overview-map-tag">東渡・嶼見閩南</span>
+            </button>
+            <button type="button" class="overview-map-pin pos-left" data-nav="day-2" style="left:47.4%; top:86.5%;" title="Day 2｜南普陀寺與廈大">
+              <span class="overview-map-dot" style="background:#123733;">2</span>
+              <span class="overview-map-tag">南普陀</span>
+            </button>
+            <button type="button" class="overview-map-pin pos-top" data-nav="day-6" style="left:53.5%; top:76.5%;" title="Day 6｜植物園與鐘鼓索道">
+              <span class="overview-map-dot" style="background:#416F38;">6</span>
+              <span class="overview-map-tag">植物園・索道</span>
+            </button>
+            <button type="button" class="overview-map-pin pos-right" data-nav="day-4" style="left:61.2%; top:92.0%;" title="Day 4｜曾厝垵與音樂廣場">
+              <span class="overview-map-dot" style="background:#255B82;">4</span>
+              <span class="overview-map-tag">曾厝垵</span>
+            </button>
+            <button type="button" class="overview-map-pin pos-top-left" data-nav="day-4" style="left:82.5%; top:83.0%;" title="Day 4｜環島路・椰風寨與黃厝">
+              <span class="overview-map-dot" style="background:#255B82;">4</span>
+              <span class="overview-map-tag">環島路海岸</span>
+            </button>
+            <button type="button" class="overview-map-pin pos-right" data-nav="day-7" style="left:49.6%; top:8.5%;" title="Day 7｜集美學村・龍舟池與石鼓路">
+              <span class="overview-map-dot" style="background:#B84D2C;">7</span>
+              <span class="overview-map-tag">集美學村</span>
+            </button>
+            <button type="button" class="overview-map-pin pos-left" data-nav="day-8" style="left:88.5%; top:29.5%;" title="Day 1 &amp; Day 8｜五通客運碼頭">
+              <span class="overview-map-dot" style="background:#255B82;">8</span>
+              <span class="overview-map-tag">五通碼頭</span>
+            </button>
+          </div>
+          <div class="overview-map-legend">
+            <span><span class="dot-circle" style="background:#9E4A31;"></span>老城・集美（D1/D7）</span>
+            <span><span class="dot-circle" style="background:#123733;"></span>文化・園林（D2/D6）</span>
+            <span><span class="dot-circle" style="background:#255B82;"></span>海岸・碼頭（D4/D8）</span>
+          </div>
         </div>
       </div>
 
@@ -677,7 +762,7 @@
                   <span class="stop-num">${st.num}</span>
                   <span class="stop-time">${esc(st.time)}</span>
                 </div>
-                <div style="text-align:center;"><img src="${esc(st.img)}" alt="" style="width:74px; height:74px; margin:0 auto; object-fit:contain;" loading="lazy" /></div>
+                <div style="text-align:center;"><img src="${esc(st.img)}" alt="" width="74" height="74" style="width:74px; height:74px; margin:0 auto; object-fit:contain;" loading="lazy" /></div>
                 <div style="font-family:var(--font-serif); font-weight:700; font-size:15.5px;">${esc(st.title)}</div>
                 <div style="font-size:12.5px; color:var(--ink-soft);">${esc(st.detail)}</div>
               </div>
@@ -867,7 +952,7 @@
           <div class="card-grid-4" style="margin-bottom:12px;">
             ${DATA.ole.products.map((p) => `
               <div class="product-card">
-                <img src="${esc(p.img)}" alt="${esc(p.brand + ' ' + p.name)}" loading="lazy"
+                <img src="${esc(p.img)}" alt="${esc(p.brand + ' ' + p.name)}" width="130" height="130" loading="lazy"
                   data-zoom-img="${esc(p.img)}" data-zoom-title="${esc(p.brand + '・' + p.name)}" />
                 <div style="font-weight:700; font-size:14.5px;">${esc(p.brand)}</div>
                 <div style="font-size:12.5px; color:var(--ink-soft);">${esc(p.name)}</div>
@@ -914,7 +999,7 @@
       <div class="day-art-strip" aria-label="當日手繪水彩亮點">
         ${uniqueArts.map((it) => `
           <div class="day-art-strip-item">
-            <img src="${esc(it.img)}" alt="${esc(it.label)}" loading="lazy" />
+            <img src="${esc(it.img)}" alt="${esc(it.label)}" width="72" height="72" loading="lazy" />
             <span>${esc(it.label)}</span>
           </div>
         `).join('')}
@@ -961,7 +1046,7 @@
               <span class="stop-time">${esc(st.time)}</span>
             </div>
             <div class="stop-art-wrap">
-              ${(st.arts || []).map((a) => `<img class="stop-art" src="${esc(a)}" alt="${esc(st.title)}" loading="lazy" />`).join('')}
+              ${(st.arts || []).map((a) => `<img class="stop-art" src="${esc(a)}" alt="${esc(st.title)}" width="92" height="92" loading="lazy" />`).join('')}
             </div>
             <h3 class="stop-title">${esc(st.title)} ${st.title.includes('鷺江夜遊') ? '<span class="new-badge">✨ 2/27 晚新排程</span>' : ''}</h3>
             <p class="stop-detail">${esc(st.detail)}</p>
@@ -1187,7 +1272,7 @@
         <div class="card-grid-4" style="margin-bottom:0;">
           ${DATA.ole.products.map((p) => `
             <div class="product-card">
-              <img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" data-zoom-img="${esc(p.img)}" data-zoom-title="${esc(p.brand + '・' + p.name)}" />
+              <img src="${esc(p.img)}" alt="${esc(p.name)}" width="130" height="130" loading="lazy" data-zoom-img="${esc(p.img)}" data-zoom-title="${esc(p.brand + '・' + p.name)}" />
               <div style="font-weight:700; font-size:14px;">${esc(p.brand)}</div>
               <div style="font-size:12px; color:var(--ink-soft);">${esc(p.name)}</div>
               <span class="product-price">${esc(p.price)}</span>
