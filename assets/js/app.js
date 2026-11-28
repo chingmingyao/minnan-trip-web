@@ -19,6 +19,8 @@
     slideFilter: 'all',
     souvenirFilter: 'all',
     photoFilter: 'all',
+    photoMode: 'real', // 'real' (實景照片) | 'art' (繪本插圖)
+    photoOverrides: {}, // per-card toggle overrides { id: 'real' | 'art' }
     mapPref: loadMapPref(),
     largeText: loadLargeText(),
     checklist: loadChecklist(),
@@ -1055,15 +1057,21 @@
 
   function renderPhotoSpotCard(sp, showDayPill = false) {
     const checked = !!state.photoChecked[sp.id];
-    const isContain = sp.img && /assets\/img\/img_/.test(sp.img);
+    const mode = state.photoOverrides[sp.id] || state.photoMode || 'real';
+    const activeImg = mode === 'art' ? (sp.artImg || sp.img) : (sp.realImg || sp.img);
+    const isContain = mode === 'art' && activeImg && /assets\/img\/img_/.test(activeImg);
+    const modeLabel = mode === 'art' ? '🎨 水彩插圖' : '📷 實景參考照';
+    const switchLabel = mode === 'art' ? '📷 切至實景照' : '🎨 切至水彩圖';
     return `
       <article class="photo-spot-card ${checked ? 'is-checked' : ''}">
         <div class="photo-spot-img-wrap ${isContain ? 'is-contain' : ''}"
-          data-zoom-img="${esc(sp.img)}" data-zoom-title="${esc(sp.title)}"
+          data-zoom-img="${esc(activeImg)}" data-zoom-title="${esc(sp.title)}（${modeLabel}）"
           data-zoom-url="${esc(sp.amapUrl)}" data-zoom-didi="${esc(sp.didiQuery)}">
-          <img src="${esc(sp.img)}" alt="${esc(sp.title)}" loading="lazy" />
+          <img src="${esc(activeImg)}" alt="${esc(sp.title)}" loading="lazy" />
           <span class="photo-spot-badge">${esc(sp.badge)}</span>
           ${showDayPill ? `<span class="photo-spot-day-pill">Day ${sp.day}｜${esc(sp.area)}</span>` : `<span class="photo-spot-day-pill">📍 ${esc(sp.area)}</span>`}
+          <span class="photo-mode-tag">${modeLabel}</span>
+          ${sp.realImg && sp.artImg ? `<button type="button" class="photo-mode-pill" data-photo-card-toggle="${esc(sp.id)}">${switchLabel}</button>` : ''}
         </div>
         <div class="photo-spot-body">
           <div class="photo-spot-head">
@@ -1087,6 +1095,15 @@
     `;
   }
 
+  function renderPhotoModeSwitch() {
+    return `
+      <div class="map-pref-group" role="group" aria-label="切換實景照片或水彩插圖">
+        <button type="button" class="map-pref-btn ${state.photoMode === 'real' ? 'active' : ''}" data-photo-mode="real">📷 實景照片</button>
+        <button type="button" class="map-pref-btn ${state.photoMode === 'art' ? 'active' : ''}" data-photo-mode="art">🎨 水彩插圖</button>
+      </div>
+    `;
+  }
+
   function renderDayPhotoSpots(dayNum) {
     const list = (DATA.photoSpots || []).filter((p) => p.day === dayNum);
     if (!list.length) return '';
@@ -1094,12 +1111,15 @@
     return `
       <div class="minnan-divider" id="day-photos">❖ 本日網紅必拍打卡機位（已拍 ${doneCount}/${list.length}）❖</div>
       <div class="info-card" style="margin-bottom:22px; background:linear-gradient(135deg, #FFFDF8 0%, #FAF0E2 100%);">
-        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px;">
           <div>
-            <h3 class="info-card-title" style="margin:0;">📸 Day ${dayNum} 必拍網紅打卡點＆精準機位</h3>
-            <p class="info-card-sub" style="margin:2px 0 0;">點插圖可放大看構圖；拍完點「標記已拍」記錄，不錯過任何一個打卡位！</p>
+            <h3 class="info-card-title" style="margin:0;">📸 Day ${dayNum} 必拍網紅打卡點（實景照＋專屬插圖）</h3>
+            <p class="info-card-sub" style="margin:2px 0 0;">每站皆附不重複實景照與專屬水彩插圖，點圖片可放大、右下角可單張切換！</p>
           </div>
-          <button type="button" class="pill-btn" data-nav="photos">📸 看全行程 20 個必拍點 →</button>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+            ${renderPhotoModeSwitch()}
+            <button type="button" class="pill-btn" data-nav="photos">📸 全行程 20 點 →</button>
+          </div>
         </div>
         <div class="photo-spot-grid" style="margin-bottom:0;">
           ${list.map((sp) => renderPhotoSpotCard(sp, false)).join('')}
@@ -1437,7 +1457,7 @@
         <div class="photo-progress-track" aria-hidden="true">
           <div class="photo-progress-fill" style="width:${pct}%;"></div>
         </div>
-        <span style="font-size:12px; color:var(--ink-soft);">自動儲存於本機瀏覽器</span>
+        ${renderPhotoModeSwitch()}
       </div>
 
       <div class="sub-nav-pills">
@@ -2076,6 +2096,25 @@
         item.classList.add('active');
         item.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
+      return;
+    }
+
+    const photoCardToggleBtn = e.target.closest('[data-photo-card-toggle]');
+    if (photoCardToggleBtn) {
+      e.stopPropagation();
+      const pid = photoCardToggleBtn.dataset.photoCardToggle;
+      const cur = state.photoOverrides[pid] || state.photoMode || 'real';
+      state.photoOverrides[pid] = cur === 'real' ? 'art' : 'real';
+      render();
+      return;
+    }
+
+    const photoModeBtn = e.target.closest('[data-photo-mode]');
+    if (photoModeBtn) {
+      state.photoMode = photoModeBtn.dataset.photoMode;
+      state.photoOverrides = {};
+      showToast(state.photoMode === 'real' ? '📷 已切換為全部實景照片' : '🎨 已切換為全部水彩插圖');
+      render();
       return;
     }
 

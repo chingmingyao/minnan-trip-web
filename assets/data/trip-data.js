@@ -16606,12 +16606,14 @@ window.TRIP_DATA = {
       "area": "中山路步行街",
       "badge": "🏮 經典夜景必拍",
       "title": "中山路南洋騎樓連續拱廊＆輪渡路段夜景",
-      "img": "assets/img/photo_zhongshan_church.webp",
+      "img": "assets/img/real_d1_zhongshan.webp",
       "location": "思明區中山路西段（鷺江道入口～局口街交叉口，建議站二樓露台或騎樓廊柱正中）",
       "bestTime": "17:30–19:30（傍晚藍調＋騎樓點燈最夢幻）",
       "angleTip": "利用粉紅與米白南洋騎樓的連續拱門作為縱深延伸線；人站騎樓廊柱間回眸，或拍街道兩旁復古招牌與燈火。",
       "didiQuery": "厦门中山路步行街 西入口 鹭江道",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d1_zhongshan.webp",
+      "artImg": "assets/img/art_d1_zhongshan.webp"
     },
     {
       "id": "d1_zhonghua_church",
@@ -16620,12 +16622,14 @@ window.TRIP_DATA = {
       "area": "中華城北區",
       "badge": "🔥 網紅古今同框",
       "title": "中華第一聖堂・現代商場包圍百年紅磚古教堂",
-      "img": "assets/img/photo_zhongshan_church.webp",
+      "img": "assets/img/real_d1_church.webp",
       "location": "廈門中華城北區露天中庭（思明南路 195 號，盒馬鮮生南區步行穿過廣場即達）",
       "bestTime": "19:30–21:00（吃完朱富貴＆逛完盒馬後，夜間暖黃打燈超浪漫）",
       "angleTip": "站在北區中庭正面低角度仰拍，可把 1848 年紅磚尖頂古教堂與周圍現代玻璃商場一次收進畫面，構圖超特別！",
       "didiQuery": "厦门中华城北区 中华第一圣堂 思明南路195号",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%8D%8E%E7%AC%AC%E4%B8%80%E5%9C%A3%E5%A0%82%20%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%8D%8E%E5%9F%8E&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%8D%8E%E7%AC%AC%E4%B8%80%E5%9C%A3%E5%A0%82%20%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%8D%8E%E5%9F%8E&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d1_church.webp",
+      "artImg": "assets/img/art_d1_church.webp"
     },
     {
       "id": "d1_bashi_market",
@@ -16634,12 +16638,14 @@ window.TRIP_DATA = {
       "area": "第八市場（八市）",
       "badge": "📸 在地煙火大片",
       "title": "八市開禾路老騎樓＆阿吉仔紅磚街角",
-      "img": "assets/img/map_zhongshan_malls.webp",
+      "img": "assets/img/real_d1_bashi.webp",
       "location": "開禾路八市主入口（近糖巢開元路 145 號與大元路 37 號阿吉仔）",
       "bestTime": "16:30–17:30 或 Day 7 上午 09:00（市集人聲鼎沸最有老廈門味道）",
       "angleTip": "拍開禾路招牌與滿載活海鮮的攤位前段，再轉大元路拍阿吉仔復古騎樓窗框。",
       "didiQuery": "厦门第八市场 开禾路入口",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E7%AC%AC%E5%85%AB%E5%B8%82%E5%9C%BA%20%E5%BC%80%E7%A6%BE%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E7%AC%AC%E5%85%AB%E5%B8%82%E5%9C%BA%20%E5%BC%80%E7%A6%BE%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d1_bashi.webp",
+      "artImg": "assets/img/map_zhongshan_malls.webp"
     },
     {
       "id": "d2_nanputuo_twintowers",
@@ -16648,12 +16654,14 @@ window.TRIP_DATA = {
       "area": "南普陀寺",
       "badge": "🔥 小紅書爆紅機位",
       "title": "南普陀寺放生池＆五老峰半山「古寺飛簷＋雙子塔」同框",
-      "img": "assets/img/photo_nanputuo_twintowers.webp",
+      "img": "assets/img/real_d2_nanputuo.webp",
       "location": "① 寺前放生池與萬壽塔旁（平地好走）｜② 後山五老峰半山腰觀景涼亭（爬約 10–15 分，視長輩體力選拍）",
       "bestTime": "09:15–11:00（上午順光，天空湛藍、雙子塔輪廓最清晰）",
       "angleTip": "站在放生池邊低角度取景，以古寺翹角屋簷、萬壽塔與荷花池為前景，遠處現代帆船造型的雙子塔正好聳立在屋脊後方！",
       "didiQuery": "厦门南普陀寺 东山门",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA%20%E6%94%BE%E7%94%9F%E6%B1%A0&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA%20%E6%94%BE%E7%94%9F%E6%B1%A0&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d2_nanputuo.webp",
+      "artImg": "assets/img/photo_nanputuo_twintowers.webp"
     },
     {
       "id": "d2_nanputuo_redwall",
@@ -16662,12 +16670,14 @@ window.TRIP_DATA = {
       "area": "南普陀寺＆廈大",
       "badge": "📸 必拍紅牆古風",
       "title": "南普陀寺朱紅宮牆光影＆廈大西校門校牌",
-      "img": "assets/img/photo_nanputuo_twintowers.webp",
+      "img": "assets/img/real_d2_xmu_gate.webp",
       "location": "南普陀寺大雄寶殿側紅牆；出南普陀大門右轉步行 2 分鐘即達「廈門大學西校門（群賢校門）」",
       "bestTime": "09:30–11:30（樹影斜照在紅牆上超有禪意）",
       "angleTip": "穿米白、淺杏或牛仔色衣服站紅牆側身拍半身照；出寺後務必在廈大西校門白石拱門前拍張四人全家福！",
       "didiQuery": "厦门大学 西校门",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6%20%E8%A5%BF%E6%A0%A1%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6%20%E8%A5%BF%E6%A0%A1%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d2_xmu_gate.webp",
+      "artImg": "assets/img/img_35c5bdea9a.webp"
     },
     {
       "id": "d2_yujian_minnan",
@@ -16676,12 +16686,14 @@ window.TRIP_DATA = {
       "area": "嶼見閩南・時光幻境",
       "badge": "🏮 全室內古風大片",
       "title": "嶼見閩南「千燈巷紅燈籠街景＆紅磚古厝演藝廣場」",
-      "img": "assets/img/img_15d22a310f.webp",
+      "img": "assets/img/real_d2_minnan_arch.webp",
       "location": "湖里區東港北路（東渡郵輪中心旁）園區內「千燈巷／百草巷」與主秀舞台廣場",
       "bestTime": "14:00–17:30（全室內恆溫打燈，完全不受日曬或下雨影響）",
       "angleTip": "高掛滿天的紅燈籠長巷必拍人像背影與提燈照！記得提早 15 分鐘進主秀區卡前排拍福船沉浸大秀。",
       "didiQuery": "屿见闽南 时光幻境 东渡",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%B1%BF%E8%A7%81%E9%97%BD%E5%8D%97%20%E6%97%B6%E5%85%89%E5%B9%BB%E5%A2%83&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%B1%BF%E8%A7%81%E9%97%BD%E5%8D%97%20%E6%97%B6%E5%85%89%E5%B9%BB%E5%A2%83&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d2_minnan_arch.webp",
+      "artImg": "assets/img/img_15d22a310f.webp"
     },
     {
       "id": "d3_quanzhou_rooftop",
@@ -16690,12 +16702,14 @@ window.TRIP_DATA = {
       "area": "泉州西街天台",
       "badge": "🔥 泉州 TOP 1 機位",
       "title": "西街天台「紅磚古厝屋瓦＋開元寺東西塔」全景同框",
-      "img": "assets/img/scene_quanzhou_street.webp",
+      "img": "assets/img/real_d3_twintowers.webp",
       "location": "① 西街遊客服務中心天台（西街 219-223 號，免費）｜② 莓超瘋觀塔天台 7 店（象峰巷 30 號）｜③ 有鯉天台咖啡（西街中段）",
       "bestTime": "14:30–16:30（柔和斜陽灑在紅磚屋脊與雙石塔上，層次最美）",
       "angleTip": "建議優先去免費的「西街遊客中心天台」或點杯茶上「莓超瘋 7 店／有鯉天台」，把九重葛、茶杯與紅磚燕尾脊當前景，遠方兩座千年石塔盡收眼底！",
       "didiQuery": "泉州西街游客服务中心 西街219号",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d3_twintowers.webp",
+      "artImg": "assets/img/scene_quanzhou_street.webp"
     },
     {
       "id": "d3_xiaoxicheng_wall",
@@ -16704,12 +16718,14 @@ window.TRIP_DATA = {
       "area": "泉州小西埕",
       "badge": "🔥 網紅必拍字牆",
       "title": "小西埕「泉州，這是你一生至少要去一次的城市」紅磚字牆",
-      "img": "assets/img/scene_quanzhou_street.webp",
+      "img": "assets/img/real_d3_weststreet.webp",
       "location": "泉州西街拐進「裴巷」步行約 2 分鐘即達小西埕文創園（白岩松題字牆就在園區廣場）",
       "bestTime": "11:00–16:00（中午後人潮漸多，排隊 3–5 分鐘即可拍到乾淨畫面）",
       "angleTip": "站在文字牆側前方微側身，留出整排手寫大字與上方紅磚老牆；園區裡也能幫小朋友或家人體驗「蟳埔女簪花圍」拍照！",
       "didiQuery": "泉州 小西埕 裴巷",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%B0%8F%E8%A5%BF%E5%9F%95%20%E8%A3%B4%E5%B7%B7&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%B0%8F%E8%A5%BF%E5%9F%95%20%E8%A3%B4%E5%B7%B7&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d3_weststreet.webp",
+      "artImg": "assets/img/img_71e8c8bdf8.webp"
     },
     {
       "id": "d3_kaiyuan_clocktower",
@@ -16718,12 +16734,14 @@ window.TRIP_DATA = {
       "area": "開元寺＆泉州鐘樓",
       "badge": "⛩️ 千年古剎必拍",
       "title": "開元寺朱紅宮牆＆東西塔仰拍 ＋ 泉州鐘樓十字街角",
-      "img": "assets/img/scene_quanzhou_street.webp",
+      "img": "assets/img/real_d3_clocktower.webp",
       "location": "① 開元寺（西街 176 號，大雄寶殿紅牆＆鎮國／仁壽雙塔下）｜② 泉州鐘樓（東街與西街交叉口）",
       "bestTime": "10:00–12:00（開元寺紅牆順光）｜15:30–16:30（鐘樓街拍）",
       "angleTip": "在開元寺古榕樹蔭下拍紅牆光影，再到鐘樓對街人行道斑馬線旁（注意安全），用 2 倍鏡頭把純白鐘樓與騎樓街景壓縮同框！",
       "didiQuery": "泉州开元寺 西街176号",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%20%E8%A5%BF%E8%A1%97176%E5%8F%B7&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%20%E8%A5%BF%E8%A1%97176%E5%8F%B7&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d3_clocktower.webp",
+      "artImg": "assets/img/img_0f349904f4.webp"
     },
     {
       "id": "d4_yefengzhai_huangcuo",
@@ -16732,12 +16750,14 @@ window.TRIP_DATA = {
       "area": "椰風寨＆黃厝海灘",
       "badge": "🌊 環島路網紅雙景",
       "title": "椰風寨 OFF WORK 復古巴士 ＋ 黃厝「玩月坡」看海草坡",
-      "img": "assets/img/scene_huandao_coast.webp",
+      "img": "assets/img/real_d4_yefengzhai.webp",
       "location": "① 椰風寨停車場下車沿海濱步道找復古巴士與木牌｜② 黃厝海灘「玩月坡入口」（孤獨的樹＆看海綠草坡）",
       "bestTime": "09:30–11:30（早上海水最湛藍、陽光清透，草坡逆光感超仙）",
       "angleTip": "先拍椰風寨復古巴士度假風，接著到黃厝玩月坡從草坡上方俯拍大海與沙灘，小朋友在草地奔跑抓拍超可愛！",
       "didiQuery": "厦门 黄厝海滩 玩月坡入口",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%8E%9D%E6%B5%B7%E6%BB%A9%20%E7%8E%A9%E6%9C%88%E5%9D%A1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%8E%9D%E6%B5%B7%E6%BB%A9%20%E7%8E%A9%E6%9C%88%E5%9D%A1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d4_yefengzhai.webp",
+      "artImg": "assets/img/scene_huandao_coast.webp"
     },
     {
       "id": "d4_xitouxia_bluedoor",
@@ -16746,12 +16766,14 @@ window.TRIP_DATA = {
       "area": "溪頭下海岸",
       "badge": "🔥 IG／小紅書爆紅",
       "title": "溪頭下「藍色窄門」＆中國國家地理不在書店紅框海景門",
-      "img": "assets/img/photo_huandao_bluedoor.webp",
+      "img": "assets/img/real_d4_coast_beach.webp",
       "location": "溪頭下停車場往海邊走找藍白窄門；旁邊即為「不在書店（溪頭下店）」紅門框；順路加拍「環島南路 2696-3 HI 廈門牆」",
       "bestTime": "11:00–14:30（太陽高照時，海水藍與紅白門框對比最鮮明）",
       "angleTip": "透過藍色木門框或書店紅色拱門往大海方向拍人物剪影／背影，秒出濟州島＆墾丁級海景寫真！",
       "didiQuery": "厦门 溪头下 不在书店",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%8D%E5%9C%A8%E4%B9%A6%E5%BA%97%20%E6%BA%AA%E5%A4%B4%E4%B8%8B&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%8D%E5%9C%A8%E4%B9%A6%E5%BA%97%20%E6%BA%AA%E5%A4%B4%E4%B8%8B&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d4_coast_beach.webp",
+      "artImg": "assets/img/photo_huandao_bluedoor.webp"
     },
     {
       "id": "d4_lujiang_cruise",
@@ -16760,12 +16782,14 @@ window.TRIP_DATA = {
       "area": "和平碼頭・鷺江夜遊",
       "badge": "✨ 2/27 晚壓軸夜景",
       "title": "鷺江夜遊甲板「鼓浪嶼鄭成功像＆雙子塔燈光秀」海景夜拍",
-      "img": "assets/img/scene_lujiang_night.webp",
+      "img": "assets/img/real_d4_lujiang_night.webp",
       "location": "廈門和平碼頭登船（蔦島海景潮宿步行對面即達；目標 19:30–20:00 船班，提前 30 分抵碼頭）",
       "bestTime": "19:30–21:00（廈門雙子塔與鷺江兩岸大樓燈光秀全亮時段）",
       "angleTip": "登船後先上最頂層露天甲板右側／船尾取景！回程靠岸前可同時把鼓浪嶼夜景、演武大橋與雙子塔金光倒影收進鏡頭。",
       "didiQuery": "厦门和平码头 鹭江道",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%92%8C%E5%B9%B3%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%92%8C%E5%B9%B3%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d4_lujiang_night.webp",
+      "artImg": "assets/img/scene_lujiang_night.webp"
     },
     {
       "id": "d5_tianluokeng_viewpoint",
@@ -16774,12 +16798,14 @@ window.TRIP_DATA = {
       "area": "南靖・田螺坑土樓群",
       "badge": "🏯 世界遺產必拍雙角度",
       "title": "田螺坑「上觀景台俯拍四菜一湯」＆「下觀景台仰拍布達拉宮」",
-      "img": "assets/img/scene_tulou_valley.webp",
+      "img": "assets/img/real_d5_tianluokeng.webp",
       "location": "田螺坑景區內：① 山頂上觀景台（明信片經典全景）｜② 村底梯田下觀景台（仰拍層疊壯觀角度）",
       "bestTime": "10:00–15:30（跟隨土樓團車與導遊停靠上下觀景台，不錯過任何一邊）",
       "angleTip": "上觀景台用廣角拍「一方四圓」如梅花綻放的四菜一湯；走到村子下方別急著上車，回頭仰拍土樓群層疊山坡，宛如閩南布達拉宮！",
       "didiQuery": "漳州 南靖 田螺坑土楼群 观景台",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4%E8%A7%82%E6%99%AF%E5%8F%B0&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4%E8%A7%82%E6%99%AF%E5%8F%B0&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d5_tianluokeng.webp",
+      "artImg": "assets/img/scene_tulou_valley.webp"
     },
     {
       "id": "d5_yunshuiyao_banyan",
@@ -16788,12 +16814,14 @@ window.TRIP_DATA = {
       "area": "南靖・雲水謠古鎮",
       "badge": "🌿 電影取景網紅點",
       "title": "雲水謠「百年大榕樹＋大水車＋溪畔跳石（碇步橋）」＆懷遠樓天井",
-      "img": "assets/img/scene_tulou_valley.webp",
+      "img": "assets/img/real_d5_yunshuiyao.webp",
       "location": "雲水謠古棧道中段（大水車與鵝卵石溪畔跳石）＋ 懷遠樓（雙環圓土樓一樓天井中央）",
       "bestTime": "13:00–16:00（古榕樹下光影斑駁，溪畔微風涼爽）",
       "angleTip": "① 站溪對岸拍家人在鵝卵石跳石上過溪，背後就是大水車與古榕樹；② 走進懷遠樓中央抬頭用超廣角仰拍圓形木構天井，幾何感滿分！",
       "didiQuery": "漳州 南靖 云水谣古镇 大水车",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E4%BA%91%E6%B0%B4%E8%B0%A3%E5%8F%A4%E9%95%87%20%E5%A4%A7%E6%B0%B4%E8%BD%A6&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E4%BA%91%E6%B0%B4%E8%B0%A3%E5%8F%A4%E9%95%87%20%E5%A4%A7%E6%B0%B4%E8%BD%A6&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d5_yunshuiyao.webp",
+      "artImg": "assets/img/img_2993281cd6.webp"
     },
     {
       "id": "d6_botanical_cactus",
@@ -16802,12 +16830,14 @@ window.TRIP_DATA = {
       "area": "廈門園林植物園",
       "badge": "🔥 全廈門 TOP 1 網紅",
       "title": "多肉植物區「三層樓高巨型仙人掌林＆白色圓拱門」",
-      "img": "assets/img/photo_botanical_cactus_mist.webp",
+      "img": "assets/img/real_d6_cactus.webp",
       "location": "植物園「多肉植物區」（強烈建議西門入園買 ¥10 景交車通票直達多肉站，免爬陡坡！）",
       "bestTime": "10:00–15:30（晴天陽光打在仙人掌群上，沙漠異國感爆棚）",
       "angleTip": "① 站兩棵巨型柱狀仙人掌中間，請攝影師蹲低用廣角仰拍，人超顯高又避開背景路人；② 別錯過室內展館深處的白色圓拱門逆光剪影！",
       "didiQuery": "厦门园林植物园 西门",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E5%A4%9A%E8%82%89%E6%A4%8D%E7%89%A9%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E5%A4%9A%E8%82%89%E6%A4%8D%E7%89%A9%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d6_cactus.webp",
+      "artImg": "assets/img/art_d6_cactus.webp"
     },
     {
       "id": "d6_botanical_rainforest",
@@ -16816,12 +16846,14 @@ window.TRIP_DATA = {
       "area": "廈門園林植物園",
       "badge": "🌫️ 限時仙境必追",
       "title": "雨林世界「臨水木棧道・霧森丁達爾光（耶穌光）」",
-      "img": "assets/img/photo_botanical_cactus_mist.webp",
+      "img": "assets/img/real_d6_rainforest.webp",
       "location": "植物園「雨林世界」（西門入園順南洋杉草坪步行或搭景交車下山即達）",
       "bestTime": "⚠️ 3/1 為秋冬時段！噴霧時間：09:00–11:00 ＆ 14:00–16:30（剛開啟前 30 分鐘霧氣最濃！）",
       "angleTip": "站在被巨大蕨類包圍的新建臨水木棧道上，等陽光穿透水霧射出光束時連拍；穿白色或淺色衣服在深綠雨林裡超級仙！",
       "didiQuery": "厦门园林植物园 雨林世界",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E9%9B%A8%E6%9E%97%E4%B8%96%E7%95%8C&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E9%9B%A8%E6%9E%97%E4%B8%96%E7%95%8C&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d6_rainforest.webp",
+      "artImg": "assets/img/art_d6_rainforest.webp"
     },
     {
       "id": "d6_cablecar_yanwu",
@@ -16830,12 +16862,14 @@ window.TRIP_DATA = {
       "area": "鐘鼓索道＆演武大橋",
       "badge": "🌅 海上日落雙連拍",
       "title": "鐘鼓索道高空海景吊籃 ＋ 演武大橋西入口「18:09 海上日落」",
-      "img": "assets/img/photo_botanical_cactus_mist.webp",
+      "img": "assets/img/real_d6_yanwu_sunset.webp",
       "location": "① 鐘鼓索道下站（植物園西門步行 3–5 分）｜② 世茂海峽大廈旁「演武大橋觀景平台西入口」",
       "bestTime": "16:40 搭索道看高空夕照 → 17:45 抵演武平台卡位拍 18:09 天文日落！",
       "angleTip": "索道回程面海方向可拍鼓浪嶼、南普陀與雙子塔同框；到演武平台靠海欄杆處，拍夕陽墜入海面與金色波光！",
       "didiQuery": "厦门演武大桥观景平台 西入口",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E6%BC%94%E6%AD%A6%E5%A4%A7%E6%A1%A5%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E6%BC%94%E6%AD%A6%E5%A4%A7%E6%A1%A5%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d6_yanwu_sunset.webp",
+      "artImg": "assets/img/img_1889da74e1.webp"
     },
     {
       "id": "d7_jimei_seatrain",
@@ -16844,12 +16878,14 @@ window.TRIP_DATA = {
       "area": "集美・十里長堤",
       "badge": "🔥 神隱少女同款機位",
       "title": "十里長堤＆地鐵 1 號線「開進大海的海上列車」",
-      "img": "assets/img/photo_jimei_seatrain.webp",
+      "img": "assets/img/real_d7_seatrain.webp",
       "location": "地鐵 1 號線「集美學村站」西側「十里長堤主觀景台」（距龍舟池步行約 8 分鐘，滴滴可先停此拍 15 分鐘）",
       "bestTime": "10:30–11:30（藍天碧海順光，每隔 4–6 分鐘就有一班地鐵跨海經過！）",
       "angleTip": "站在十里長堤靠海草坡或觀景平台，把杏林大橋與海面當背景，等白紅車身的地鐵列車滑過海面瞬間按連拍，宛如《神隱少女》海上列車！",
       "didiQuery": "厦门 集美 十里长堤",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%81%E9%87%8C%E9%95%BF%E5%A0%A4%20%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%81%E9%87%8C%E9%95%BF%E5%A0%A4%20%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d7_seatrain.webp",
+      "artImg": "assets/img/img_80adf37e28.webp"
     },
     {
       "id": "d7_jimei_dragonboat",
@@ -16858,12 +16894,14 @@ window.TRIP_DATA = {
       "area": "集美・龍舟池＆南薰樓",
       "badge": "🏛️ 百年僑鄉倒影大片",
       "title": "龍舟池東側北岸「南薰樓嘉庚建築群水面完美倒影」",
-      "img": "assets/img/photo_jimei_seatrain.webp",
+      "img": "assets/img/real_d7_nanxun.webp",
       "location": "集美學村「龍舟池」東岸與北岸石階涼亭（緊鄰南薰樓＆道南樓，接續 11:30 嘉庚路午餐超順）",
       "bestTime": "10:45–11:30（水面平靜無風時，整棟南薰樓與紅磚燕尾亭倒映池中）",
       "angleTip": "利用池畔紅磚圓柱拱廊當前景框景，面向南薰樓橫幅拍攝；走去嘉庚公園與鰲園時也能順拍集美大社老街彩繪牆！",
       "didiQuery": "厦门 集美学村 龙舟池 南熏楼",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91%20%E9%BE%99%E8%88%9F%E6%B1%A0%20%E5%8D%97%E7%86%8F%E6%A5%BC&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91%20%E9%BE%99%E8%88%9F%E6%B1%A0%20%E5%8D%97%E7%86%8F%E6%A5%BC&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d7_nanxun.webp",
+      "artImg": "assets/img/img_781b3e65ec.webp"
     },
     {
       "id": "d7_mixc_popmart_bridge",
@@ -16872,12 +16910,14 @@ window.TRIP_DATA = {
       "area": "廈門萬象城",
       "badge": "🎁 潮玩＆建築網紅點",
       "title": "萬象城 B2 泡泡瑪特巨型公仔 ＋ 2F「漂浮的轉角」空中連廊",
-      "img": "assets/img/scene_popmart.webp",
+      "img": "assets/img/real_d7_popmart_real.webp",
       "location": "① 一期 B2 層 B204 鋪（泡泡瑪特 POP MART）｜② 一期 2F 通往二期 94.4m 透明空中連廊＆二期「流動稜鏡」中庭",
       "bestTime": "16:40–18:00（買完泡泡瑪特＆Olé 後，走 2F 連廊去二期 4F 吃鯨宴順路打卡！）",
       "angleTip": "先在泡泡瑪特門市拍盲盒牆＆手辦展示櫃，走上 2F 透明空中連廊拍光影建築延伸感，二期中庭抬頭拍超吸睛的「流動稜鏡」雕塑！",
       "didiQuery": "泡泡玛特 厦门万象城B2层B204 湖滨东路99号",
-      "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%20%E5%8E%A6%E9%97%A8%E4%B8%87%E8%B1%A1%E5%9F%8EB2%E5%B1%82%20%E6%B9%96%E6%BB%A8%E4%B8%9C%E8%B7%AF99%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%20%E5%8E%A6%E9%97%A8%E4%B8%87%E8%B1%A1%E5%9F%8EB2%E5%B1%82%20%E6%B9%96%E6%BB%A8%E4%B8%9C%E8%B7%AF99%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+      "realImg": "assets/img/real_d7_popmart_real.webp",
+      "artImg": "assets/img/scene_popmart.webp"
     }
   ]
 };
