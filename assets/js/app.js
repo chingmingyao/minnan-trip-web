@@ -18,9 +18,11 @@
     didiFilter: 'all',
     slideFilter: 'all',
     souvenirFilter: 'all',
+    photoFilter: 'all',
     mapPref: loadMapPref(),
     largeText: loadLargeText(),
     checklist: loadChecklist(),
+    photoChecked: loadPhotoChecked(),
   };
 
   const els = {
@@ -111,6 +113,20 @@
   function saveChecklist() {
     try {
       localStorage.setItem('minnan_trip_checklist_v1', JSON.stringify(state.checklist));
+    } catch {}
+  }
+
+  function loadPhotoChecked() {
+    try {
+      return JSON.parse(localStorage.getItem('minnan_trip_photos_v1') || '{}');
+    } catch {
+      return {};
+    }
+  }
+
+  function savePhotoChecked() {
+    try {
+      localStorage.setItem('minnan_trip_photos_v1', JSON.stringify(state.photoChecked));
     } catch {}
   }
 
@@ -391,6 +407,7 @@
           <button type="button" class="pill-btn brick" data-nav="day-1">📅 開始看 Day 1 行程</button>
           <button type="button" class="pill-btn primary" data-nav="didi">🚕 滴滴＆雙地圖總表</button>
           <button type="button" class="pill-btn" data-nav="malls">🏬 三大商場攻略＆地圖</button>
+          <button type="button" class="pill-btn" data-nav="photos">📸 網紅必拍打卡攻略</button>
           <button type="button" class="pill-btn" data-nav="food">🍜 美食與零食伴手禮</button>
           <button type="button" class="pill-btn" data-nav="prep">📋 訂票・證件・換宿</button>
           <button type="button" class="pill-btn" data-nav="budget">💰 四人預算</button>
@@ -1036,16 +1053,83 @@
     return '';
   }
 
+  function renderPhotoSpotCard(sp, showDayPill = false) {
+    const checked = !!state.photoChecked[sp.id];
+    const isContain = sp.img && /assets\/img\/img_/.test(sp.img);
+    return `
+      <article class="photo-spot-card ${checked ? 'is-checked' : ''}">
+        <div class="photo-spot-img-wrap ${isContain ? 'is-contain' : ''}"
+          data-zoom-img="${esc(sp.img)}" data-zoom-title="${esc(sp.title)}"
+          data-zoom-url="${esc(sp.amapUrl)}" data-zoom-didi="${esc(sp.didiQuery)}">
+          <img src="${esc(sp.img)}" alt="${esc(sp.title)}" loading="lazy" />
+          <span class="photo-spot-badge">${esc(sp.badge)}</span>
+          ${showDayPill ? `<span class="photo-spot-day-pill">Day ${sp.day}｜${esc(sp.area)}</span>` : `<span class="photo-spot-day-pill">📍 ${esc(sp.area)}</span>`}
+        </div>
+        <div class="photo-spot-body">
+          <div class="photo-spot-head">
+            <h4 class="photo-spot-title">${esc(sp.title)}</h4>
+            <button type="button" class="photo-check-btn ${checked ? 'checked' : ''}" data-photo-check="${esc(sp.id)}">
+              ${checked ? '✅ 已打卡' : '☐ 標記已拍'}
+            </button>
+          </div>
+          <div class="photo-meta-box">
+            <div><strong>📍 精準位置：</strong>${esc(sp.location)}</div>
+            <div><strong>⏰ 最佳時間：</strong>${esc(sp.bestTime)}</div>
+          </div>
+          <p class="photo-angle-tip"><strong>📸 機位拍法：</strong>${esc(sp.angleTip)}</p>
+          ${renderActionButtons({
+            amapUrl: sp.amapUrl,
+            didiQuery: sp.didiQuery,
+            showDidiLabel: '複製打卡定位'
+          })}
+        </div>
+      </article>
+    `;
+  }
+
+  function renderDayPhotoSpots(dayNum) {
+    const list = (DATA.photoSpots || []).filter((p) => p.day === dayNum);
+    if (!list.length) return '';
+    const doneCount = list.filter((p) => state.photoChecked[p.id]).length;
+    return `
+      <div class="minnan-divider" id="day-photos">❖ 本日網紅必拍打卡機位（已拍 ${doneCount}/${list.length}）❖</div>
+      <div class="info-card" style="margin-bottom:22px; background:linear-gradient(135deg, #FFFDF8 0%, #FAF0E2 100%);">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
+          <div>
+            <h3 class="info-card-title" style="margin:0;">📸 Day ${dayNum} 必拍網紅打卡點＆精準機位</h3>
+            <p class="info-card-sub" style="margin:2px 0 0;">點插圖可放大看構圖；拍完點「標記已拍」記錄，不錯過任何一個打卡位！</p>
+          </div>
+          <button type="button" class="pill-btn" data-nav="photos">📸 看全行程 20 個必拍點 →</button>
+        </div>
+        <div class="photo-spot-grid" style="margin-bottom:0;">
+          ${list.map((sp) => renderPhotoSpotCard(sp, false)).join('')}
+        </div>
+      </div>
+    `;
+  }
+
   function renderDaySceneHeader(dayNum, sched) {
     const scenes = DATA.scenes || {};
+    if (dayNum === 1 && scenes.photoZhongshan) {
+      return renderSceneCard(scenes.photoZhongshan, 'Day 1｜中山路南洋騎樓夜市 ＆ 中華城百年古教堂', '傍晚點燈後的粉紅騎樓拱廊，與現代商場包圍的「中華第一聖堂」古今同框打卡！');
+    }
+    if (dayNum === 2 && scenes.photoNanputuo) {
+      return renderSceneCard(scenes.photoNanputuo, 'Day 2｜南普陀寺放生池・古寺飛簷與雙子塔同框', '上午在放生池與五老峰拍古今大片，下午轉赴全室內古風秘境「嶼見閩南」');
+    }
     if (dayNum === 3 && scenes.quanzhouStreet) {
-      return renderSceneCard(scenes.quanzhouStreet, '泉州西街・開元寺東西塔水彩繪本', '千年古塔、紅磚古巷、小西埕文創與泉州美食，傍晚輕鬆返廈門免趕船');
+      return renderSceneCard(scenes.quanzhouStreet, '泉州西街・開元寺東西塔水彩繪本', '千年古塔、天台紅磚屋脊、小西埕網紅牆與泉州美食，傍晚輕鬆返廈門免趕船');
     }
     if (dayNum === 4 && scenes.huandaoCoast) {
-      return renderSceneCard(scenes.huandaoCoast, '環島路陽光海岸・木棧道與海邊巴士', '椰風寨 → 黃厝玩月坡 → 溪頭下藍門 → 曾厝垵，晚間接續鷺江夜遊！');
+      return renderSceneCard(scenes.huandaoCoast, '環島路陽光海岸・復古巴士、藍色窄門與鷺江夜遊', '椰風寨 → 黃厝玩月坡 → 溪頭下藍門 → 曾厝垵，晚間接續鷺江夜遊！');
     }
     if (dayNum === 5 && scenes.tulouValley) {
       return renderSceneCard(scenes.tulouValley, '南靖土樓山村・雲水謠古道與田螺坑四菜一湯', '百年大榕樹、古溪水車與翠綠梯田環抱的客家土樓群');
+    }
+    if (dayNum === 6 && scenes.photoBotanical) {
+      return renderSceneCard(scenes.photoBotanical, 'Day 6｜植物園巨型仙人掌、雨林霧森與鐘鼓索道', '多肉植物區仰拍沙漠大片 ＋ 雨林世界丁達爾光霧森 ＋ 高空索道與演武海上日落！');
+    }
+    if (dayNum === 7 && scenes.photoJimeiTrain) {
+      return renderSceneCard(scenes.photoJimeiTrain, 'Day 7｜集美學村龍舟池、南薰樓、鰲園與萬象城泡泡瑪特', '十里長堤海上列車 → 龍舟池嘉庚建築倒影 → 下午萬象城 B2 泡泡瑪特＆Olé＆鯨宴！');
     }
     // Rich illustrated watercolor highlight strip for Days 1, 2, 6, 7, 8
     const uniqueArts = [];
@@ -1092,6 +1176,7 @@
       <div class="sub-nav-pills">
         ${prevDay ? `<button class="sub-pill" data-nav="day-${prevDay}">← Day ${prevDay}</button>` : ''}
         <a class="sub-pill" href="#day-stops">🕒 行程卡片 (${sched.stops.length} 站)</a>
+        ${(DATA.photoSpots || []).some((p) => p.day === dayNum) ? `<a class="sub-pill" href="#day-photos">📸 必拍打卡 (${(DATA.photoSpots || []).filter((p) => p.day === dayNum).length} 點)</a>` : ''}
         ${d.map ? `<a class="sub-pill" href="#map-day${d.day}-main">🗺️ 當日互動地圖</a>` : ''}
         <button class="sub-pill" data-nav="didi">🚕 全部滴滴點</button>
         ${nextDay ? `<button class="sub-pill" data-nav="day-${nextDay}">Day ${nextDay} →</button>` : ''}
@@ -1132,6 +1217,7 @@
 
       ${d.map ? renderInteractiveMap(d.map, `day${d.day}-main`) : ''}
       ${(d.extraMaps || []).map((m, idx) => renderInteractiveMap(m, `day${d.day}-extra-${idx}`)).join('')}
+      ${renderDayPhotoSpots(dayNum)}
       ${renderDayGuides(dayNum)}
       ${(d.qrs || []).map((q) => renderQrSection(q)).join('')}
 
@@ -1307,6 +1393,70 @@
         <button type="button" class="pill-btn" data-nav="day-1">📅 回到 Day 1（老虎城＆中華城）</button>
         <button type="button" class="pill-btn" data-nav="day-7">📅 回到 Day 7（萬象城＆泡泡瑪特）</button>
       </div>
+    `;
+  }
+
+  // =========================================================================
+  // VIEW 4C: Viral & Must-Shoot Photo Check-in Spots Hub (20 Spots, Day 1-7)
+  // =========================================================================
+  function renderPhotosView() {
+    const spots = DATA.photoSpots || [];
+    const total = spots.length;
+    const done = spots.filter((s) => state.photoChecked[s.id]).length;
+    const pct = total ? Math.round((done / total) * 100) : 0;
+
+    const filters = [
+      { id: 'all', label: `全部必拍 (${total})` },
+      { id: 'todo', label: `尚未打卡 (${total - done})` },
+      { id: '1', label: 'D1 中山路' },
+      { id: '2', label: 'D2 南普陀' },
+      { id: '3', label: 'D3 泉州' },
+      { id: '4', label: 'D4 環島路' },
+      { id: '5', label: 'D5 土樓' },
+      { id: '6', label: 'D6 植物園' },
+      { id: '7', label: 'D7 集美萬象城' },
+    ];
+
+    const filtered = spots.filter((s) => {
+      if (state.photoFilter === 'all') return true;
+      if (state.photoFilter === 'todo') return !state.photoChecked[s.id];
+      return String(s.day) === state.photoFilter;
+    });
+
+    return `
+      ${renderBanner({
+        kicker: 'MUST-SHOOT VIRAL PHOTO SPOTS',
+        title: '網紅必拍打卡機位總覽（附插圖＆精準位置）',
+        desc: '彙整 Day 1 至 Day 7 共 20 個小紅書／IG 必拍爆紅機位、最佳光線與噴霧時間，每站可勾選打卡並一鍵導航，絕不錯過任何大片位置！',
+        wash: 'assets/img/img_1da52d2978.webp',
+        stamp: 'assets/img/img_a8355398a7.webp'
+      })}
+
+      <div class="photo-progress-bar">
+        <div style="font-weight:700; color:var(--ink); font-size:14px;">📸 旅途打卡進度：已收集 <span style="color:var(--brick);">${done}</span> / ${total} 個必拍點（${pct}%）</div>
+        <div class="photo-progress-track" aria-hidden="true">
+          <div class="photo-progress-fill" style="width:${pct}%;"></div>
+        </div>
+        <span style="font-size:12px; color:var(--ink-soft);">自動儲存於本機瀏覽器</span>
+      </div>
+
+      <div class="sub-nav-pills">
+        ${filters.map((f) => `
+          <button type="button" class="ribbon-chip ${state.photoFilter === f.id ? 'active' : ''}" data-photo-filter="${f.id}">
+            ${esc(f.label)}
+          </button>
+        `).join('')}
+      </div>
+
+      ${filtered.length ? `
+        <div class="photo-spot-grid">
+          ${filtered.map((sp) => renderPhotoSpotCard(sp, true)).join('')}
+        </div>
+      ` : `
+        <div class="info-card" style="text-align:center; padding:32px;">
+          🎉 太強了！此分類的所有必拍打卡點都已收集完成！
+        </div>
+      `}
     `;
   }
 
@@ -1676,14 +1826,26 @@
       return hay.includes(kw);
     });
 
+    const photoHits = (DATA.photoSpots || []).filter((p) => {
+      const hay = `${p.title} ${p.area} ${p.location} ${p.bestTime} ${p.angleTip} ${p.badge}`.toLowerCase();
+      return hay.includes(kw);
+    });
+
     return `
       <div class="search-banner">
         <div>
           <strong>🔍 搜尋「${esc(q)}」</strong>
-          <span style="font-size:13px; color:var(--ink-soft); margin-left:8px;">找到 ${stopHits.length} 個行程站點、${mallHits.length} 個商場攻略、${souvenirHits.length} 款零食伴手禮、${slideHits.length} 頁簡報</span>
+          <span style="font-size:13px; color:var(--ink-soft); margin-left:8px;">找到 ${stopHits.length} 個行程、${photoHits.length} 個打卡點、${mallHits.length} 個商場、${souvenirHits.length} 款伴手禮、${slideHits.length} 頁簡報</span>
         </div>
         <button type="button" class="pill-btn" id="clearSearchInline">返回檢視</button>
       </div>
+
+      ${photoHits.length ? `
+        <h3 style="font-family:var(--font-serif); margin:0 0 12px;">📸 符合的網紅必拍打卡點</h3>
+        <div class="photo-spot-grid">
+          ${photoHits.map((p) => renderPhotoSpotCard(p, true)).join('')}
+        </div>
+      ` : ''}
 
       ${mallHits.length ? `
         <h3 style="font-family:var(--font-serif); margin:0 0 12px;">🏬 符合的商場攻略</h3>
@@ -1757,7 +1919,7 @@
         </div>
       ` : ''}
 
-      ${!stopHits.length && !mallHits.length && !souvenirHits.length && !slideHits.length ? `<div class="info-card" style="text-align:center; padding:36px;">找不到與「${esc(q)}」相關的內容，試試搜尋「泡泡瑪特」「老虎城」「中華城」「阿吉仔」「沙茶麵」「輕居」「蔦島」「鯨宴」。</div>` : ''}
+      ${!stopHits.length && !photoHits.length && !mallHits.length && !souvenirHits.length && !slideHits.length ? `<div class="info-card" style="text-align:center; padding:36px;">找不到與「${esc(q)}」相關的內容，試試搜尋「仙人掌」「天台」「藍色窄門」「海上列車」「泡泡瑪特」「老虎城」「阿吉仔」。</div>` : ''}
     `;
   }
 
@@ -1769,6 +1931,7 @@
     if (view === 'prep') return '行前清單・機票・換宿';
     if (view === 'didi') return '滴滴叫車＆雙地圖導航總表';
     if (view === 'malls') return '三大商場攻略・地圖・泡泡瑪特';
+    if (view === 'photos') return '網紅必拍打卡攻略（20個機位）';
     if (view === 'food') return '美食・零食・伴手禮圖鑑';
     if (view === 'budget') return '四人預算總表';
     if (view === 'slides') return '原始 48 頁逐頁對照';
@@ -1790,6 +1953,7 @@
       else if (state.view === 'prep') html = renderPrep();
       else if (state.view === 'didi') html = renderDidiHub();
       else if (state.view === 'malls') html = renderMallsView();
+      else if (state.view === 'photos') html = renderPhotosView();
       else if (state.view === 'food') html = renderFoodView();
       else if (state.view === 'budget') html = renderBudgetView();
       else if (state.view === 'slides') html = renderSlidesArchive();
@@ -1811,7 +1975,7 @@
       const b = btn.dataset.bottom;
       const isActive =
         (b === 'overview' && state.view === 'overview') ||
-        (b === 'day-1' && state.view.startsWith('day-')) ||
+        (b === 'day-1' && (state.view.startsWith('day-') || state.view === 'photos')) ||
         (b === 'didi' && state.view === 'didi') ||
         (b === 'food' && (state.view === 'food' || state.view === 'malls' || state.view === 'budget')) ||
         (b === 'prep' && (state.view === 'prep' || state.view === 'slides'));
@@ -1959,6 +2123,23 @@
       return;
     }
 
+    const photoFilterBtn = e.target.closest('[data-photo-filter]');
+    if (photoFilterBtn) {
+      state.photoFilter = photoFilterBtn.dataset.photoFilter;
+      render();
+      return;
+    }
+
+    const photoCheckBtn = e.target.closest('[data-photo-check]');
+    if (photoCheckBtn) {
+      const pid = photoCheckBtn.dataset.photoCheck;
+      state.photoChecked[pid] = !state.photoChecked[pid];
+      savePhotoChecked();
+      showToast(state.photoChecked[pid] ? '📸 已標記打卡成功！' : '已取消打卡標記');
+      render();
+      return;
+    }
+
     if (e.target.id === 'clearSearchInline') {
       state.searchQuery = '';
       els.searchInput.value = '';
@@ -2023,7 +2204,7 @@
 
   // Initial route from URL hash
   const initHash = (location.hash || '').replace('#', '');
-  const validViews = ['overview', 'prep', 'didi', 'malls', 'food', 'budget', 'slides', 'day-1', 'day-2', 'day-3', 'day-4', 'day-5', 'day-6', 'day-7', 'day-8'];
+  const validViews = ['overview', 'prep', 'didi', 'malls', 'photos', 'food', 'budget', 'slides', 'day-1', 'day-2', 'day-3', 'day-4', 'day-5', 'day-6', 'day-7', 'day-8'];
   if (validViews.includes(initHash)) {
     state.view = initHash;
   }
