@@ -17,6 +17,7 @@
     searchQuery: '',
     didiFilter: 'all',
     slideFilter: 'all',
+    souvenirFilter: 'all',
     mapPref: loadMapPref(),
     largeText: loadLargeText(),
     checklist: loadChecklist(),
@@ -315,7 +316,8 @@
               mapObj.mapImg.includes('img_507c484afb') ? 'width="393" height="275" style="aspect-ratio:393/275;"' :
               mapObj.mapImg.includes('img_8d2dc105f0') ? 'width="675" height="525" style="aspect-ratio:675/525;"' :
               mapObj.mapImg.includes('img_70807287dd') ? 'width="780" height="410" style="aspect-ratio:780/410;"' :
-              mapObj.mapImg.includes('img_87cb58dcd1') ? 'width="780" height="380" style="aspect-ratio:780/380;"' : ''
+              mapObj.mapImg.includes('img_87cb58dcd1') ? 'width="780" height="380" style="aspect-ratio:780/380;"' :
+              mapObj.mapImg.includes('map_zhongshan_malls') ? 'width="1200" height="670" style="aspect-ratio:1200/670;"' : ''
             } loading="lazy" />
             ${dotsHtml}
             ${pinsHtml}
@@ -388,8 +390,9 @@
         <div class="hero-quick-bar">
           <button type="button" class="pill-btn brick" data-nav="day-1">📅 開始看 Day 1 行程</button>
           <button type="button" class="pill-btn primary" data-nav="didi">🚕 滴滴＆雙地圖總表</button>
+          <button type="button" class="pill-btn" data-nav="malls">🏬 三大商場攻略＆地圖</button>
+          <button type="button" class="pill-btn" data-nav="food">🍜 美食與零食伴手禮</button>
           <button type="button" class="pill-btn" data-nav="prep">📋 訂票・證件・換宿</button>
-          <button type="button" class="pill-btn" data-nav="food">🍜 美食與茶飲</button>
           <button type="button" class="pill-btn" data-nav="budget">💰 四人預算</button>
         </div>
       </section>
@@ -723,8 +726,38 @@
   // =========================================================================
   function renderDayGuides(dayNum) {
     if (dayNum === 1) {
-      // Slide 45 Hema + Slide 8 Zhongshan Rd notes
+      // Interactive Mall District Map + Tiger City / Zhonghua City quick guide + Slide 45 Hema
+      const malls = DATA.malls || {};
       return `
+        ${malls.zhongshanMap ? renderInteractiveMap(malls.zhongshanMap, 'day1-malls') : ''}
+
+        <div class="info-card" style="margin-bottom:22px; border-left:4px solid var(--brick);">
+          <h3 class="info-card-title" style="margin-bottom:6px;">🏬 老虎城 ＆ 中華城：吃完朱富貴還能逛／吃什麼？</h3>
+          <p class="info-card-sub" style="margin-bottom:12px;">老虎城與中華城步行僅約 5–10 分鐘，晚上吃飽散步剛剛好！（註：鯨宴海鮮自助是在 Day 7 3/2 萬象城二期 4 樓喔）</p>
+          <div class="card-grid-2" style="margin-bottom:10px;">
+            <div style="background:var(--bg-paper); padding:12px; border-radius:11px; border:1px solid var(--border);">
+              <strong style="color:var(--brick-dark);">🐯 老虎城歡樂購物中心（思明南路 118 號）</strong>
+              <ul class="info-list" style="margin-top:6px;">
+                <li><strong>B1 層：</strong>朱富貴海鮮火鍋（活鮮現撈彩盤計價）＋平價茶飲小吃。</li>
+                <li><strong>1F–6F：</strong>年輕潮服、飾品雜貨吹冷氣逛街，樓上有抓娃娃與親子休閒。</li>
+                <li><strong>後巷局口街（步行 2 分）：</strong>必試「蓮歡海蠣煎」、「局口拌麵」、「思西沙茶烤肉」！</li>
+              </ul>
+            </div>
+            <div style="background:var(--bg-paper); padding:12px; border-radius:11px; border:1px solid var(--border);">
+              <strong style="color:var(--pine);">🏛️ 中華城南區＋北區（思明南路 189–195 號）</strong>
+              <ul class="info-list" style="margin-top:6px;">
+                <li><strong>南區 B1：</strong>盒馬鮮生福建首店（3,400㎡）＋清山森短保零食＋老鄉雞。</li>
+                <li><strong>南區 2F：</strong><strong>泡泡瑪特 POP MART（中華城店）</strong>、老塞咖啡與潮牌旗艦店！</li>
+                <li><strong>北區中庭必拍：</strong>百年紅磚古蹟「中華第一聖堂」＆「黃氏老宅」、嘟賀沙茶火鍋。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="action-row">
+            <button type="button" class="pill-btn brick" data-nav="malls">🏬 看完整三大商場樓層攻略與地圖 →</button>
+            <button type="button" class="pill-btn" data-nav="food">🎁 看完整零食伴手禮實拍清單 →</button>
+          </div>
+        </div>
+
         <div class="info-card" style="margin-bottom:22px;">
           <h3 class="info-card-title" style="margin-bottom:6px;">🛒 2/24・中華城盒馬鮮生日常採買（19:25–20:05）</h3>
           <p class="info-card-sub" style="margin-bottom:12px;">朱富貴晚餐後留 40 分鐘逛超市，先買旅途中吃的份量（糖巢＋盒馬合留 ¥80–150／四人）。</p>
@@ -734,7 +767,7 @@
               <li><strong>回旅宿：</strong>採買完回大中路 57 號輕居酒店，步行或搭短程滴滴（估 ¥10–20）。</li>
             </ul>
             <ul class="info-list">
-              <li><strong>建議採買：</strong>餅乾、蘇打、海苔、牛奶、飲水（3/2 Olé 再買盒裝伴手禮）。</li>
+              <li><strong>建議採買：</strong>海鹽蘇打餅乾、凍乾草莓、原味瑞士捲、脆海苔、優格飲與飲水（3/2 Olé 再買盒裝伴手禮）。</li>
               <li><strong>營業備註：</strong>2026/10/23 已正式開業；2027 年營業時間行前再確認。</li>
             </ul>
           </div>
@@ -922,7 +955,8 @@
     }
 
     if (dayNum === 7) {
-      // Slide 42 Tea + Slide 24 Olé Souvenirs
+      // Slide 42 Tea + NEW POP MART MixC B2 + Slide 24 Olé Souvenirs
+      const scenes = DATA.scenes || {};
       return `
         <div class="info-card" style="margin-bottom:22px;">
           <h3 class="info-card-title" style="margin-bottom:6px;">🍵 3/2 下午｜一樹一葉・福建茶檔（集美石鼓路 60-1）（Slide 42）</h3>
@@ -946,9 +980,39 @@
           })}
         </div>
 
+        <div class="popmart-feature-card">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
+            <div>
+              <span class="new-badge" style="margin-bottom:5px;">🎁 新加入行程・萬象城必逛</span>
+              <h3 class="info-card-title" style="margin:0;">泡泡瑪特 POP MART（廈門萬象城店）＆ 萬象城逛吃動線</h3>
+            </div>
+            <button type="button" class="pill-btn" data-nav="malls">🏬 查看三大商場攻略 →</button>
+          </div>
+          ${scenes.popmart ? renderSceneCard(scenes.popmart, '泡泡瑪特 POP MART｜萬象城一期 B2 層 B204 鋪', 'LABUBU、MOLLY、DIMOO、SKULLPANDA 盲盒牆與公仔展示，買完直接搭手扶梯上 B1 逛 Olé！') : ''}
+          <div class="mall-addr-box">
+            <div><strong>📍 精準地址：</strong>福建省廈門市思明區湖濱東路 99 號 <strong>廈門萬象城一期 B2 層 B204 號鋪</strong></div>
+            <div><strong>🚇 交通定位：</strong>地鐵 1 / 3 號線「湖濱東路站」6 號口步行約 60 公尺即達；滴滴請下「廈門萬象城湖濱東路入口」搭手扶梯下 B2。</div>
+            <div><strong>💡 Bonus 分店：</strong>Day 1 逛中華城時，<strong>中華城南區 2F</strong> 也有泡泡瑪特門市（思明南路 189 號），可先逛逛！</div>
+          </div>
+          <div class="popmart-route-steps">
+            <div class="popmart-route-step"><strong>① 16:40 一期 B2（B204）</strong>泡泡瑪特 POP MART 挑盲盒、拍巨型公仔</div>
+            <div class="popmart-route-step"><strong>② 17:15 一期 B1（B125）</strong>手扶梯上 1 層即抵 Olé 精品超市買盒裝伴手禮</div>
+            <div class="popmart-route-step"><strong>③ 17:50 2F 空中連廊</strong>走 94.4m「漂浮的轉角」透明連廊到二期看中庭</div>
+            <div class="popmart-route-step"><strong>④ 18:00 二期 4 樓</strong>準時入場「鯨宴海鮮自助」吃藍龍蝦、生蠔！</div>
+          </div>
+          ${renderActionButtons({
+            amapUrl: makeAmapUrl('泡泡玛特 厦门万象城B2层 湖滨东路99号', '厦门'),
+            didiQuery: '泡泡玛特 厦门万象城B2层B204 湖滨东路99号',
+            showDidiLabel: '複製泡泡瑪特滴滴地址',
+            extraLinks: [
+              { label: '鯨宴二期4F', url: makeAmapUrl('鲸宴海鲜自助 厦门万象城二期 湖滨南路399号', '厦门'), kind: 'amap' }
+            ]
+          })}
+        </div>
+
         <div class="info-card" style="margin-bottom:22px;">
-          <h3 class="info-card-title" style="margin-bottom:6px;">🛍️ 3/2 16:45–17:30｜萬象城 B1 Olé 伴手禮採買（Slide 24）</h3>
-          <p class="info-card-sub" style="margin-bottom:12px;">四款網路參考價合計約 ¥103（門市庫存與售價以現場為準），採買完 18:00 上二期 4 樓吃鯨宴！</p>
+          <h3 class="info-card-title" style="margin-bottom:6px;">🛍️ 3/2 17:15–17:50｜萬象城 B1 Olé 伴手禮採買（Slide 24）</h3>
+          <p class="info-card-sub" style="margin-bottom:12px;">逛完 B2 泡泡瑪特上 1 層即達（B125 鋪）！四款網路參考價合計約 ¥103，採買完 18:00 走空中連廊到二期 4 樓吃鯨宴！</p>
           <div class="card-grid-4" style="margin-bottom:12px;">
             ${DATA.ole.products.map((p) => `
               <div class="product-card">
@@ -1046,9 +1110,12 @@
               <span class="stop-time">${esc(st.time)}</span>
             </div>
             <div class="stop-art-wrap">
-              ${(st.arts || []).map((a) => `<img class="stop-art" src="${esc(a)}" alt="${esc(st.title)}" width="92" height="92" loading="lazy" />`).join('')}
+              ${(st.arts || []).map((a) => {
+                const isPhoto = a.includes('scene_') || a.includes('snack_');
+                return `<img class="stop-art ${isPhoto ? 'is-photo' : ''}" src="${esc(a)}" alt="${esc(st.title)}" width="${isPhoto ? 190 : 92}" height="${isPhoto ? 104 : 92}" loading="lazy" ${isPhoto ? `data-zoom-img="${esc(a)}" data-zoom-title="${esc(st.title)}"` : ''} />`;
+              }).join('')}
             </div>
-            <h3 class="stop-title">${esc(st.title)} ${st.title.includes('鷺江夜遊') ? '<span class="new-badge">✨ 2/27 晚新排程</span>' : ''}</h3>
+            <h3 class="stop-title">${esc(st.title)} ${st.title.includes('鷺江夜遊') ? '<span class="new-badge">✨ 2/27 晚新排程</span>' : ''}${st.title.includes('泡泡瑪特') ? '<span class="new-badge">🎁 新加入行程</span>' : ''}</h3>
             <p class="stop-detail">${esc(st.detail)}</p>
             ${st.cost ? `<div class="stop-cost">💵 ${esc(st.cost)}</div>` : ''}
             ${renderActionButtons({
@@ -1161,18 +1228,165 @@
   }
 
   // =========================================================================
+  // VIEW 4B: Three Major Malls Guide, Interactive Map & POP MART Addresses
+  // =========================================================================
+  function renderMallsView() {
+    const malls = DATA.malls || {};
+    const scenes = DATA.scenes || {};
+    const guides = malls.guides || [];
+    const popBranches = malls.popmartBranches || [];
+
+    return `
+      ${renderBanner({
+        kicker: 'MALL MAPS, FLOORS & POP MART',
+        title: '三大商場逛街地圖＆必逛必吃攻略',
+        desc: '老虎城、中華城（南區＋北區）與廈門萬象城樓層速查、相對步行地圖，以及泡泡瑪特 POP MART 精準地址！',
+        wash: 'assets/img/img_62dd96ea1a.webp',
+        stamp: 'assets/img/img_bd75f4e8bf.webp'
+      })}
+
+      <div class="day-note-box" style="margin-bottom:20px;">${esc(malls.clarification || '')}</div>
+
+      ${malls.zhongshanMap ? renderInteractiveMap(malls.zhongshanMap, 'malls-zhongshan') : ''}
+
+      <div class="minnan-divider">❖ 泡泡瑪特 POP MART・廈門雙門市地址 ❖</div>
+
+      <div class="popmart-feature-card">
+        <h3 class="info-card-title" style="margin-bottom:8px;">🎁 泡泡瑪特 POP MART 精準門市與導航（萬象城主行程＋中華城順路）</h3>
+        ${scenes.popmart ? renderSceneCard(scenes.popmart, '泡泡瑪特 POP MART｜廈門萬象城 B2 層 B204 鋪（已加入 Day 7 16:40 行程）', 'LABUBU、MOLLY、DIMOO、SKULLPANDA 盲盒旗艦牆；逛完搭手扶梯上 B1 逛 Olé、走連廊上二期 4F 吃鯨宴！') : ''}
+        <div class="card-grid-2" style="margin-bottom:0;">
+          ${popBranches.map((br, idx) => `
+            <div class="didi-spot-card">
+              <span style="font-size:11.5px; font-weight:700; color:${idx === 0 ? 'var(--brick-dark)' : 'var(--pine)'}; background:${idx === 0 ? 'var(--brick-bg)' : 'var(--pine-bg)'}; padding:2px 9px; border-radius:999px; align-self:flex-start;">
+                ${idx === 0 ? '⭐ Day 7 3/2 主行程（16:40–17:15）' : '✨ Day 1 2/24 順路可先逛'}
+              </span>
+              <div style="font-family:var(--font-serif); font-size:16.5px; font-weight:700; color:var(--ink);">${esc(br.name)}</div>
+              <div style="font-size:13px; color:var(--ink);"><strong>📍 地址：</strong>${esc(br.address)}</div>
+              <div style="font-size:12.5px; color:var(--ink-soft);">${esc(br.transport)}</div>
+              <div class="didi-copy-box"><span>${esc(br.didiQuery)}</span></div>
+              ${renderActionButtons({ amapUrl: br.amapUrl, didiQuery: br.didiQuery, showDidiLabel: '複製滴滴地址' })}
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="minnan-divider">❖ 老虎城・中華城・萬象城 樓層與必逛必吃 ❖</div>
+
+      ${guides.map((g) => `
+        <article class="mall-guide-card ${g.id === 'mixc' ? 'is-mixc' : g.id === 'zhonghuacheng' ? 'is-zhonghua' : ''}">
+          <span class="mall-badge">${esc(g.badge)}</span>
+          <h3 class="info-card-title" style="font-size:20px; margin:0 0 6px;">${esc(g.name)}</h3>
+          <p style="font-size:13.8px; color:var(--ink-soft); margin:0 0 10px;">${esc(g.summary)}</p>
+          <div class="mall-addr-box">
+            <div><strong>📍 地址：</strong>${esc(g.address)}</div>
+            <div><strong>🚇 交通：</strong>${esc(g.metro)}</div>
+          </div>
+          <div style="font-weight:700; font-size:14px; color:var(--ink); margin-bottom:6px;">🗺️ 樓層重點導覽</div>
+          <div class="mall-floor-list">
+            ${(g.floors || []).map((fl) => `
+              <div class="mall-floor-item">
+                <span class="mall-floor-tag">${esc(fl.floor)}</span>
+                <div class="mall-floor-desc">${esc(fl.desc)}</div>
+              </div>
+            `).join('')}
+          </div>
+          <div style="font-weight:700; font-size:14px; color:var(--ink); margin:8px 0 6px;">🌟 必逛必吃與順遊推薦</div>
+          <ul class="info-list" style="margin-bottom:12px;">
+            ${(g.mustDo || []).map((m) => `<li>${esc(m)}</li>`).join('')}
+          </ul>
+          ${renderActionButtons({
+            amapUrl: g.amapUrl,
+            didiQuery: g.didiQuery,
+            showDidiLabel: '複製商場滴滴地址'
+          })}
+        </article>
+      `).join('')}
+
+      <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:16px;">
+        <button type="button" class="pill-btn brick" data-nav="food">🎁 查看完整零食＆伴手禮圖鑑 →</button>
+        <button type="button" class="pill-btn" data-nav="day-1">📅 回到 Day 1（老虎城＆中華城）</button>
+        <button type="button" class="pill-btn" data-nav="day-7">📅 回到 Day 7（萬象城＆泡泡瑪特）</button>
+      </div>
+    `;
+  }
+
+  function renderSouvenirCatalogSection() {
+    const items = DATA.souvenirs || [];
+    const filters = [
+      { id: 'all', label: `全部清單 (${items.length})` },
+      { id: 'tw_ok', label: '✅ 可帶回臺灣' },
+      { id: 'classic', label: '🎁 經典閩南伴手禮' },
+      { id: 'supermarket', label: '🛒 盒馬＆糖巢＆Olé' },
+      { id: 'local_only', label: '⚠️ 限廈門當地吃完' },
+    ];
+    const filtered = items.filter((it) => {
+      if (state.souvenirFilter === 'all') return true;
+      if (state.souvenirFilter === 'tw_ok') return it.canBringTW;
+      return it.category === state.souvenirFilter;
+    });
+
+    return `
+      <div class="info-card" id="souvenirs-catalog">
+        <h3 class="info-card-title" style="margin-bottom:6px;">🎁 廈門必買零食＆伴手禮圖鑑清單（附商品照與入境檢疫標示）</h3>
+        <p class="info-card-sub" style="margin-bottom:12px;">涵蓋中山路阿吉仔、蘇小糖、南普陀素餅、盒馬鮮生、糖巢零食與萬象城 Olé 實拍推薦！點擊圖片可放大檢視，底下提供雙地圖與滴滴複製。</p>
+
+        <div class="sub-nav-pills" style="margin-bottom:8px;">
+          ${filters.map((f) => `
+            <button type="button" class="ribbon-chip ${state.souvenirFilter === f.id ? 'active' : ''}" data-souvenir-filter="${f.id}">
+              ${esc(f.label)}
+            </button>
+          `).join('')}
+        </div>
+
+        <div class="snack-catalog-grid">
+          ${filtered.map((it) => {
+            const isContain = it.img.includes('img_600429d0f1') || it.img.includes('img_d59f6a30bf') || it.img.includes('img_0482e054f4') || it.img.includes('img_9999dd6e24');
+            return `
+              <article class="snack-photo-card ${it.canBringTW ? '' : 'is-local-only'}">
+                <div class="snack-photo-wrap ${isContain ? 'is-contain' : ''}" data-zoom-img="${esc(it.img)}" data-zoom-title="${esc(it.name)}" data-zoom-url="${esc(it.amapUrl)}" data-zoom-didi="${esc(it.didiQuery)}">
+                  <img src="${esc(it.img)}" alt="${esc(it.name)}" loading="lazy" />
+                  <span class="customs-badge ${it.canBringTW ? 'badge-tw-ok' : 'badge-local-only'}">${esc(it.customsLabel)}</span>
+                </div>
+                <div class="snack-card-body">
+                  <h4 class="snack-card-title">${esc(it.name)}</h4>
+                  <p class="snack-card-sub">${esc(it.subtitle)}</p>
+                  <div class="snack-meta-row">
+                    <span class="product-price">${esc(it.price)}</span>
+                    <span class="snack-store-pill">📍 ${esc(it.where)}</span>
+                  </div>
+                  <p class="snack-card-tip">${esc(it.tip)}</p>
+                  ${renderActionButtons({
+                    amapUrl: it.amapUrl,
+                    didiQuery: it.didiQuery,
+                    showDidiLabel: '複製店址'
+                  })}
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // =========================================================================
   // VIEW 5: Food, Group-Buy, Drinks & Souvenirs (Slides 24, 28, 29, 30, 31, 42, 43)
   // =========================================================================
   function renderFoodView() {
     const scenes = DATA.scenes || {};
     return `
       ${renderBanner({
-        kicker: 'FOOD, DRINKS & COUPONS',
-        title: '美食訂位・美團領券・茶飲與伴手禮',
-        desc: '整合原簡報第 24、28、29、30、31、42、43 頁：朱富貴與鯨宴攻略、美團必吃榜、跟著行程喝廈門與 Olé 採買。',
+        kicker: 'FOOD, SNACKS & SOUVENIRS',
+        title: '美食訂位・零食圖鑑・伴手禮清單',
+        desc: '整合朱富貴與鯨宴攻略、美團領券、五站廈門茶飲，以及附商品照與入境檢疫標示的 10 大必買零食伴手禮！',
         wash: 'assets/img/img_62dd96ea1a.webp',
         stamp: 'assets/img/img_665c70ff43.webp'
       })}
+
+      <div class="sub-nav-pills">
+        <a class="sub-pill" href="#souvenirs-catalog">🎁 直跳零食＆伴手禮商品圖鑑 (10款)</a>
+        <button type="button" class="sub-pill" data-nav="malls">🏬 三大商場逛街攻略＆地圖</button>
+      </div>
 
       ${scenes.minnanFeast ? renderSceneCard(scenes.minnanFeast, '閩南美食與茶飲繪本盛宴', '沙茶麵、海鮮火鍋、熱花生湯、燒仙草、綠豆餡餅與福建果茶，花磚邊框手繪水彩') : ''}
 
@@ -1261,25 +1475,9 @@
         </div>
       </div>
 
-      <div class="info-card">
-        <h3 class="info-card-title" style="margin-bottom:6px;">🎁 伴手禮採買清單（中山路・八市・萬象城 Olé）</h3>
-        <ul class="info-list" style="margin-bottom:14px;">
-          <li><strong>阿吉仔・大元路店：</strong>盒裝綠豆餡餅（挑無肉且有成分標示）。</li>
-          <li><strong>蘇小糖・中山路店：</strong>牛軋糖與花磚禮盒（依成分選購）。</li>
-          <li><strong>萬象城 B1 Olé 超市（3/2 16:45）：</strong>日光岩綠豆餡餅 ¥8、白鷺花生酥 ¥12、丹麥藍罐曲奇 454g ¥54、波力海苔 36g ¥28.9（合計約 ¥103）。</li>
-          <li><strong>⚠️ 入境檢疫提醒：</strong>伴手禮預留 ¥100–250／人。<strong>肉乾、肉鬆、肉粽與含肉糕餅請留在廈門吃完，切勿攜帶入境金門！</strong></li>
-        </ul>
-        <div class="card-grid-4" style="margin-bottom:0;">
-          ${DATA.ole.products.map((p) => `
-            <div class="product-card">
-              <img src="${esc(p.img)}" alt="${esc(p.name)}" width="130" height="130" loading="lazy" data-zoom-img="${esc(p.img)}" data-zoom-title="${esc(p.brand + '・' + p.name)}" />
-              <div style="font-weight:700; font-size:14px;">${esc(p.brand)}</div>
-              <div style="font-size:12px; color:var(--ink-soft);">${esc(p.name)}</div>
-              <span class="product-price">${esc(p.price)}</span>
-            </div>
-          `).join('')}
-        </div>
-      </div>
+      <div class="minnan-divider">❖ 零食與伴手禮完整圖鑑 ❖</div>
+
+      ${renderSouvenirCatalogSection()}
     `;
   }
 
@@ -1468,14 +1666,58 @@
       return hay.includes(kw);
     });
 
+    const souvenirHits = (DATA.souvenirs || []).filter((it) => {
+      const hay = `${it.name} ${it.subtitle} ${it.where} ${it.tip} ${it.customsLabel}`.toLowerCase();
+      return hay.includes(kw);
+    });
+
+    const mallHits = ((DATA.malls && DATA.malls.guides) || []).filter((g) => {
+      const hay = `${g.name} ${g.address} ${g.summary} ${(g.floors || []).map((f) => f.floor + ' ' + f.desc).join(' ')} ${(g.mustDo || []).join(' ')}`.toLowerCase();
+      return hay.includes(kw);
+    });
+
     return `
       <div class="search-banner">
         <div>
           <strong>🔍 搜尋「${esc(q)}」</strong>
-          <span style="font-size:13px; color:var(--ink-soft); margin-left:8px;">找到 ${stopHits.length} 個行程站點、${slideHits.length} 頁相關簡報</span>
+          <span style="font-size:13px; color:var(--ink-soft); margin-left:8px;">找到 ${stopHits.length} 個行程站點、${mallHits.length} 個商場攻略、${souvenirHits.length} 款零食伴手禮、${slideHits.length} 頁簡報</span>
         </div>
         <button type="button" class="pill-btn" id="clearSearchInline">返回檢視</button>
       </div>
+
+      ${mallHits.length ? `
+        <h3 style="font-family:var(--font-serif); margin:0 0 12px;">🏬 符合的商場攻略</h3>
+        <div class="card-grid-2">
+          ${mallHits.map((g) => `
+            <div class="stop-card">
+              <div class="stop-card-top">
+                <button type="button" class="pill-btn brick" style="padding:3px 10px; font-size:11.5px;" data-nav="malls">查看商場攻略</button>
+                <span class="stop-time">${esc(g.badge)}</span>
+              </div>
+              <h4 class="stop-title">${esc(g.name)}</h4>
+              <p class="stop-detail">${esc(g.address)}<br>${esc(g.summary)}</p>
+              ${renderActionButtons({ amapUrl: g.amapUrl, didiQuery: g.didiQuery })}
+            </div>
+          `).join('')}
+        </div>
+      ` : ''}
+
+      ${souvenirHits.length ? `
+        <h3 style="font-family:var(--font-serif); margin:14px 0 12px;">🎁 符合的零食＆伴手禮</h3>
+        <div class="card-grid-2">
+          ${souvenirHits.map((it) => `
+            <div class="stop-card">
+              <div class="stop-card-top">
+                <button type="button" class="pill-btn" style="padding:3px 10px; font-size:11.5px;" data-nav="food">查看伴手禮圖鑑</button>
+                <span class="stop-time">${esc(it.price)}</span>
+              </div>
+              <h4 class="stop-title">${esc(it.name)}</h4>
+              <p class="stop-detail">${esc(it.customsLabel)}｜${esc(it.where)}<br>${esc(it.tip)}</p>
+              ${renderActionButtons({ amapUrl: it.amapUrl, didiQuery: it.didiQuery })}
+            </div>
+          `).join('')}
+        </div>
+      ` : ''}
 
       ${stopHits.length ? `
         <h3 style="font-family:var(--font-serif); margin:0 0 12px;">📅 符合的每日行程站點</h3>
@@ -1515,7 +1757,7 @@
         </div>
       ` : ''}
 
-      ${!stopHits.length && !slideHits.length ? `<div class="info-card" style="text-align:center; padding:36px;">找不到與「${esc(q)}」相關的內容，試試搜尋「沙茶麵」「輕居」「蔦島」「開元寺」「鯨宴」「船票」。</div>` : ''}
+      ${!stopHits.length && !mallHits.length && !souvenirHits.length && !slideHits.length ? `<div class="info-card" style="text-align:center; padding:36px;">找不到與「${esc(q)}」相關的內容，試試搜尋「泡泡瑪特」「老虎城」「中華城」「阿吉仔」「沙茶麵」「輕居」「蔦島」「鯨宴」。</div>` : ''}
     `;
   }
 
@@ -1525,8 +1767,9 @@
   function getTitleForView(view) {
     if (view === 'overview') return '閩南八日旅行繪本';
     if (view === 'prep') return '行前清單・機票・換宿';
-    if (view === 'didi') return '滴滴叫車＆高德導航總表';
-    if (view === 'food') return '美食・茶飲・伴手禮';
+    if (view === 'didi') return '滴滴叫車＆雙地圖導航總表';
+    if (view === 'malls') return '三大商場攻略・地圖・泡泡瑪特';
+    if (view === 'food') return '美食・零食・伴手禮圖鑑';
     if (view === 'budget') return '四人預算總表';
     if (view === 'slides') return '原始 48 頁逐頁對照';
     if (view.startsWith('day-')) {
@@ -1546,6 +1789,7 @@
       if (state.view === 'overview') html = renderOverview();
       else if (state.view === 'prep') html = renderPrep();
       else if (state.view === 'didi') html = renderDidiHub();
+      else if (state.view === 'malls') html = renderMallsView();
       else if (state.view === 'food') html = renderFoodView();
       else if (state.view === 'budget') html = renderBudgetView();
       else if (state.view === 'slides') html = renderSlidesArchive();
@@ -1569,7 +1813,7 @@
         (b === 'overview' && state.view === 'overview') ||
         (b === 'day-1' && state.view.startsWith('day-')) ||
         (b === 'didi' && state.view === 'didi') ||
-        (b === 'food' && (state.view === 'food' || state.view === 'budget')) ||
+        (b === 'food' && (state.view === 'food' || state.view === 'malls' || state.view === 'budget')) ||
         (b === 'prep' && (state.view === 'prep' || state.view === 'slides'));
       btn.classList.toggle('active', isActive);
     });
@@ -1706,6 +1950,15 @@
       return;
     }
 
+    const souvenirFilterBtn = e.target.closest('[data-souvenir-filter]');
+    if (souvenirFilterBtn) {
+      state.souvenirFilter = souvenirFilterBtn.dataset.souvenirFilter;
+      render();
+      const el = document.getElementById('souvenirs-catalog');
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+
     if (e.target.id === 'clearSearchInline') {
       state.searchQuery = '';
       els.searchInput.value = '';
@@ -1770,7 +2023,7 @@
 
   // Initial route from URL hash
   const initHash = (location.hash || '').replace('#', '');
-  const validViews = ['overview', 'prep', 'didi', 'food', 'budget', 'slides', 'day-1', 'day-2', 'day-3', 'day-4', 'day-5', 'day-6', 'day-7', 'day-8'];
+  const validViews = ['overview', 'prep', 'didi', 'malls', 'food', 'budget', 'slides', 'day-1', 'day-2', 'day-3', 'day-4', 'day-5', 'day-6', 'day-7', 'day-8'];
   if (validViews.includes(initHash)) {
     state.view = initHash;
   }

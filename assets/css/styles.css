@@ -2219,3 +2219,276 @@ body.large-text .act-btn {
     right: 6px;
   }
 }
+
+/* ==========================================================================
+   Malls Guide, POP MART Highlight & Snack/Souvenir Photo Catalog
+   ========================================================================== */
+
+.stop-art.is-photo {
+  width: 100%;
+  max-width: 190px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 11px;
+  border: 1px solid var(--border-strong);
+  cursor: zoom-in;
+}
+
+.snack-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.snack-photo-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.snack-photo-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.snack-photo-card.is-local-only {
+  border-color: rgba(184, 77, 44, 0.45);
+  background: linear-gradient(180deg, #FFF9F5 0%, #FFFDF8 100%);
+}
+
+.snack-photo-wrap {
+  position: relative;
+  background: #FAF0DF;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  cursor: zoom-in;
+}
+
+.snack-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.snack-photo-wrap.is-contain img {
+  object-fit: contain;
+  padding: 10px;
+  background: #FFFFFF;
+}
+
+.snack-photo-wrap:hover img {
+  transform: scale(1.03);
+}
+
+.customs-badge {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: 700;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 6px rgba(45, 30, 22, 0.18);
+}
+
+.customs-badge.badge-tw-ok {
+  background: rgba(25, 108, 63, 0.92);
+  color: #FFFDF8;
+}
+
+.customs-badge.badge-local-only {
+  background: rgba(184, 52, 34, 0.94);
+  color: #FFFDF8;
+}
+
+.snack-card-body {
+  padding: 13px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.snack-card-title {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.35;
+}
+
+.snack-card-sub {
+  font-size: 12.5px;
+  color: var(--brick-soft);
+  margin: 0;
+  font-weight: 500;
+}
+
+.snack-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 2px 0;
+}
+
+.snack-store-pill {
+  font-size: 11.5px;
+  color: var(--pine);
+  background: var(--pine-bg);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+
+.snack-card-tip {
+  font-size: 12.8px;
+  color: var(--ink-soft);
+  margin: 2px 0 4px;
+  line-height: 1.5;
+  flex: 1;
+}
+
+/* Mall Guide Cards */
+.mall-guide-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--brick);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.mall-guide-card.is-mixc {
+  border-top-color: var(--harbor);
+}
+
+.mall-guide-card.is-zhonghua {
+  border-top-color: var(--pine);
+}
+
+.mall-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--brick-bg);
+  color: var(--brick-dark);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.mall-addr-box {
+  background: var(--bg-paper);
+  border: 1px dashed var(--border-strong);
+  border-radius: 10px;
+  padding: 10px 13px;
+  margin: 10px 0 14px;
+  font-size: 13px;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mall-floor-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+
+.mall-floor-item {
+  background: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mall-floor-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #FFF7EB;
+  background: var(--pine);
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+}
+
+.mall-floor-desc {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.popmart-feature-card {
+  background: linear-gradient(135deg, #FFFDF8 0%, #FDF2E6 100%);
+  border: 1.5px solid rgba(184, 77, 44, 0.34);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-md);
+}
+
+.popmart-route-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 12px 0 14px;
+}
+
+.popmart-route-step {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+.popmart-route-step strong {
+  display: block;
+  color: var(--brick-dark);
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+@media (max-width: 1199px) {
+  .snack-catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .popmart-route-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .snack-catalog-grid,
+  .mall-floor-list,
+  .popmart-route-steps {
+    grid-template-columns: 1fr;
+  }
+  .mall-guide-card {
+    padding: 15px;
+  }
+  .stop-art.is-photo {
+    max-width: 100%;
+    height: 130px;
+  }
+}
