@@ -2720,3 +2720,818 @@ body.large-text .act-btn {
     padding: 13px;
   }
 }
+
+/* ==========================================================================
+   V2 Magazine UI Polish — Photo-Rich Overview, Editorial Stop Cards,
+   Zuiyihao Seafood Feature, Interactive Huandao Guide & Per-Day Curated Hub
+   ========================================================================== */
+
+/* Focus Accessibility */
+button:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2.5px solid var(--brick);
+  outline-offset: 2px;
+}
+
+/* Enhanced Overview Day Cards with Real Photo Covers */
+.overview-day-card.has-photo {
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  align-items: stretch;
+  gap: 0;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.overview-day-card.has-photo:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--brick-soft);
+}
+
+.overview-day-cover {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #F4E6D3;
+}
+
+.overview-day-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.38s ease;
+}
+
+.overview-day-card.has-photo:hover .overview-day-cover img {
+  transform: scale(1.06);
+}
+
+.overview-day-cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(28, 18, 13, 0.38) 0%, rgba(28, 18, 13, 0) 45%, rgba(28, 18, 13, 0.52) 100%);
+  pointer-events: none;
+}
+
+.overview-day-cover .overview-day-date {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  z-index: 2;
+  background: rgba(255, 247, 235, 0.94);
+  color: var(--brick-dark);
+  box-shadow: 0 2px 6px rgba(34, 22, 16, 0.18);
+  font-size: 11px;
+  padding: 3px 9px;
+}
+
+.overview-day-highlight {
+  position: absolute;
+  bottom: 8px;
+  left: 9px;
+  z-index: 2;
+  font-size: 11px;
+  font-weight: 700;
+  color: #FFFDF8;
+  background: rgba(18, 55, 51, 0.86);
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(4px);
+}
+
+.overview-day-body {
+  padding: 12px 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.overview-day-cta {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brick);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* 4-Card Real Photo Highlight Gallery on Overview */
+.highlight-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.highlight-gallery-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.highlight-gallery-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--brick-soft);
+}
+
+.hg-img-wrap {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #F4E6D3;
+}
+
+.hg-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.highlight-gallery-card:hover .hg-img-wrap img {
+  transform: scale(1.05);
+}
+
+.hg-pill {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: rgba(184, 77, 44, 0.92);
+  color: #FFFDF8;
+  font-size: 11px;
+  font-weight: 700;
+  backdrop-filter: blur(4px);
+}
+
+.hg-body {
+  padding: 11px 13px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hg-body h4 {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.35;
+}
+
+.hg-body p {
+  font-size: 12.2px;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Magazine-Style 2-Column Daily Stops Grid */
+.stops-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.stop-card {
+  padding: 16px;
+  gap: 10px;
+  border-radius: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.stop-card:hover {
+  transform: translateY(-2px);
+}
+
+.stop-card.has-hero-photo {
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+}
+
+.stop-card.has-hero-photo .stop-card-body {
+  padding: 14px 16px 16px;
+}
+
+.stop-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+}
+
+.stop-photo-hero {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #F4E6D3;
+  cursor: zoom-in;
+}
+
+.stop-photo-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.36s ease;
+}
+
+.stop-photo-hero:hover img {
+  transform: scale(1.04);
+}
+
+.stop-photo-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(24, 16, 12, 0.52) 0%, rgba(24, 16, 12, 0) 44%, rgba(24, 16, 12, 0.36) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.stop-photo-overlay {
+  position: absolute;
+  top: 10px;
+  left: 11px;
+  right: 11px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.stop-photo-overlay .stop-time {
+  background: rgba(255, 247, 235, 0.94);
+  color: var(--pine);
+  box-shadow: 0 2px 6px rgba(24, 16, 12, 0.2);
+}
+
+.stop-photo-zoom-hint {
+  position: absolute;
+  bottom: 9px;
+  right: 10px;
+  z-index: 2;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: rgba(28, 20, 15, 0.72);
+  color: #FFFDF8;
+  font-size: 11px;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+}
+
+.stop-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.stop-cat-pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--pine-bg);
+  color: var(--pine);
+}
+
+.stop-cat-pill.cat-food {
+  background: rgba(184, 77, 44, 0.13);
+  color: var(--brick-dark);
+}
+
+.stop-cat-pill.cat-night {
+  background: rgba(37, 91, 130, 0.15);
+  color: var(--harbor);
+}
+
+.stop-cat-pill.cat-transport {
+  background: rgba(116, 84, 72, 0.12);
+  color: var(--ink-soft);
+}
+
+.stop-tag-chip {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-paper);
+  border: 1px solid var(--border);
+  color: var(--ink-soft);
+}
+
+.stop-tip-box {
+  font-size: 12.8px;
+  line-height: 1.55;
+  padding: 8px 11px;
+  border-radius: 10px;
+  color: var(--ink);
+}
+
+.stop-tip-box.is-eat {
+  background: linear-gradient(135deg, #FFF7EC 0%, #FDECD9 100%);
+  border: 1px solid rgba(184, 77, 44, 0.22);
+  border-left: 3.5px solid var(--brick);
+}
+
+.stop-tip-box.is-eat strong {
+  color: var(--brick-dark);
+}
+
+.stop-tip-box.is-explore {
+  background: linear-gradient(135deg, #F5FAF6 0%, #EBF4EE 100%);
+  border: 1px solid rgba(18, 55, 51, 0.18);
+  border-left: 3.5px solid var(--pine);
+}
+
+.stop-tip-box.is-explore strong {
+  color: var(--pine);
+}
+
+/* Zuiyihao Seafood Dapaidang Feature Card */
+.zuiyihao-feature-card {
+  background: linear-gradient(145deg, #FFFDF8 0%, #FCEFE0 100%);
+  border: 1.5px solid rgba(184, 77, 44, 0.36);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.zuiyihao-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.zuiyihao-hero-split {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 16px;
+}
+
+.zuiyihao-photo-wrap {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  cursor: zoom-in;
+}
+
+.zuiyihao-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.zuiyihao-photo-wrap:hover img {
+  transform: scale(1.04);
+}
+
+.zuiyihao-menu-title {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--brick-dark);
+  margin: 0 0 10px;
+}
+
+.zuiyihao-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.zuiyihao-dish-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 11px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.zuiyihao-dish-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.zuiyihao-dish-card p {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Huandao Road Complete Interactive Master Guide */
+.huandao-guide-card {
+  background: linear-gradient(155deg, #FFFDF9 0%, #EEF6FA 100%);
+  border: 1.5px solid rgba(37, 91, 130, 0.32);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.huandao-guide-head {
+  margin-bottom: 16px;
+}
+
+.huandao-stepper-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.huandao-step-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(37, 91, 130, 0.22);
+  border-radius: 13px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+}
+
+.huandao-step-img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.huandao-step-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.huandao-step-img:hover img {
+  transform: scale(1.06);
+}
+
+.huandao-step-num {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--harbor);
+  color: #FFFDF8;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.28);
+}
+
+.huandao-step-shade {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 247, 235, 0.92);
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.huandao-step-body {
+  padding: 9px 10px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.huandao-step-time {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--harbor);
+}
+
+.huandao-step-title {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.huandao-step-mode {
+  align-self: flex-start;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--pine);
+  background: var(--pine-bg);
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+}
+
+.huandao-step-note {
+  font-size: 11.8px;
+  color: var(--ink-soft);
+  margin: 2px 0 0;
+  line-height: 1.45;
+}
+
+.huandao-mode-switcher {
+  background: var(--bg-card);
+  border: 1px solid rgba(37, 91, 130, 0.22);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.huandao-mode-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--harbor);
+  margin-bottom: 9px;
+}
+
+.huandao-mode-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.huandao-mode-tab {
+  border: 1px solid rgba(37, 91, 130, 0.28);
+  background: var(--bg-paper);
+  color: var(--ink);
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.18s ease;
+}
+
+.huandao-mode-tab:hover {
+  border-color: var(--harbor);
+  color: var(--harbor);
+}
+
+.huandao-mode-tab.active {
+  background: var(--harbor);
+  border-color: var(--harbor);
+  color: #FFFDF8;
+  box-shadow: 0 3px 10px rgba(37, 91, 130, 0.25);
+}
+
+.huandao-mode-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.huandao-mode-summary {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+/* Per-Day Curated Eat & Explore Hub (Days 1-8) */
+.curated-day-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.curated-day-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px dashed var(--border-strong);
+}
+
+.curated-kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--brick);
+  margin-bottom: 3px;
+}
+
+.curated-day-thumb {
+  position: relative;
+  width: 170px;
+  flex-shrink: 0;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  cursor: zoom-in;
+  box-shadow: var(--shadow-sm);
+}
+
+.curated-day-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.curated-day-thumb:hover img {
+  transform: scale(1.06);
+}
+
+.curated-day-thumb span {
+  position: absolute;
+  bottom: 5px;
+  right: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: rgba(24, 16, 12, 0.72);
+  color: #FFFDF8;
+}
+
+.curated-cols {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.curated-col {
+  background: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.curated-col.is-eat {
+  border-top: 3.5px solid var(--brick);
+}
+
+.curated-col.is-explore {
+  border-top: 3.5px solid var(--pine);
+}
+
+.curated-col-head {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.curated-item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.curated-item {
+  background: var(--bg-card);
+  border: 1px solid rgba(164, 100, 80, 0.18);
+  border-radius: 11px;
+  padding: 11px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.curated-item-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.curated-item-title {
+  font-family: var(--font-serif);
+  font-size: 14.8px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+.curated-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.curated-badge.eat {
+  background: var(--brick-bg);
+  color: var(--brick-dark);
+}
+
+.curated-badge.explore {
+  background: var(--pine-bg);
+  color: var(--pine);
+}
+
+.curated-price {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brick-dark);
+}
+
+.curated-item-tip {
+  font-size: 12.8px;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Responsive Adjustments for V2 Components */
+@media (max-width: 1199px) {
+  .highlight-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .huandao-stepper-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .zuiyihao-hero-split {
+    grid-template-columns: 1fr;
+  }
+  .zuiyihao-menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .stops-grid,
+  .highlight-gallery-grid,
+  .curated-cols,
+  .zuiyihao-menu-grid,
+  .huandao-stepper-grid {
+    grid-template-columns: 1fr;
+  }
+  .curated-day-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .curated-day-thumb {
+    width: 100%;
+  }
+  .zuiyihao-feature-card,
+  .huandao-guide-card,
+  .curated-day-card {
+    padding: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

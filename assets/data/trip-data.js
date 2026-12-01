@@ -1,3 +1,4 @@
+/* Auto-generated & enriched from Minnan 8-Day Trip Storybook */
 window.TRIP_DATA = {
   "cover": {
     "title": "閩南八日旅行繪本",
@@ -25,56 +26,72 @@ window.TRIP_DATA = {
       "date": "2/24（三）",
       "img": "assets/img/img_f386e6bff2.webp",
       "title": "金門小三通",
-      "sub": "中山路、糖巢、盒馬、朱富貴"
+      "sub": "中山路騎樓、局口街小吃、糖巢、朱富貴、盒馬",
+      "coverPhoto": "assets/img/real_d1_zhongshan.webp",
+      "highlight": "南洋騎樓＋首餐火鍋"
     },
     {
       "day": 2,
       "date": "2/25（四）",
       "img": "assets/img/img_15d22a310f.webp",
       "title": "南普陀與東渡",
-      "sub": "四里沙茶麵、嶼見閩南"
+      "sub": "南普陀、廈大/貓街、四里沙茶麵、嶼見閩南、醉壹號大排檔",
+      "coverPhoto": "assets/img/real_zuiyihao_seafood.webp",
+      "highlight": "古寺看秀＋醉壹號海鮮"
     },
     {
       "day": 3,
       "date": "2/26（五）",
       "img": "assets/img/img_7dcef3c9f9.webp",
       "title": "泉州古城",
-      "sub": "開元寺、西街、小西埕、鐘樓"
+      "sub": "開元寺東西塔、西街天台、八芳林、四果冰、金魚巷＆鐘樓",
+      "coverPhoto": "assets/img/real_d3_twintowers.webp",
+      "highlight": "世遺古城＋閩南小吃"
     },
     {
       "day": 4,
       "date": "2/27（六）",
       "img": "assets/img/img_aed263ac04.webp",
       "title": "環島路海岸",
-      "sub": "黃厝、溪頭下、曾厝垵、鷺江夜遊"
+      "sub": "椰風寨→黃厝玩月坡→溪頭下→曾厝垵→音樂廣場→鷺江夜遊",
+      "coverPhoto": "assets/img/real_d4_yefengzhai.webp",
+      "highlight": "最美海岸＋鼓浪嶼夜景"
     },
     {
       "day": 5,
       "date": "2/28（日）",
       "img": "assets/img/img_d39b1cc393.webp",
       "title": "南靖土樓",
-      "sub": "雲水謠、田螺坑"
+      "sub": "雲水謠古道、和貴懷遠樓、客家菜、田螺坑四菜一湯、塔下村",
+      "coverPhoto": "assets/img/real_d5_tianluokeng.webp",
+      "highlight": "世遺土樓＋客家風味"
     },
     {
       "day": 6,
       "date": "3/1（一）",
       "img": "assets/img/img_1889da74e1.webp",
       "title": "植物園與索道",
-      "sub": "多肉植物、演武日落"
+      "sub": "八市早點、植物園仙人掌與雨林、鐘鼓索道、演武日落、沙坡尾",
+      "coverPhoto": "assets/img/real_d6_shapowei.webp",
+      "highlight": "山海日落＋文青漁港夜"
     },
     {
       "day": 7,
       "date": "3/2（二）",
       "img": "assets/img/img_80adf37e28.webp",
       "title": "集美學村",
-      "sub": "石鼓路、泡泡瑪特、Olé、鯨宴"
+      "sub": "八市鴨肉粥、海上列車、龍舟池、石鼓路、泡泡瑪特、Olé、鯨宴",
+      "coverPhoto": "assets/img/real_d7_nanxun.webp",
+      "highlight": "嘉庚學村＋萬象城大餐"
     },
     {
       "day": 8,
       "date": "3/3（三）",
       "img": "assets/img/img_9d3fc295bc.webp",
       "title": "金門返臺",
-      "sub": "五通碼頭、華信 AE768"
+      "sub": "老城早點、五通搭船、金門廣東粥與貢糖採買、華信返臺中",
+      "coverPhoto": "assets/img/real_d8_kinmen_ferry.webp",
+      "highlight": "小三通海景＋金門收尾"
     }
   ],
   "threeCityMap": {
@@ -127,8 +144,8 @@ window.TRIP_DATA = {
       "schedule": {
         "slide": 6,
         "title": "小三通入廈門，老城初見",
-        "budget": "廈門滴滴合計估 ¥45–100／車，含可選的超市回旅宿短程",
-        "note": "*班號待指定日核實，機票按立榮公告價估算；船班待公告。糖巢與盒馬合留 ¥80–150／四人，先買旅途中吃的份量。",
+        "budget": "金門車＋船＋中山路小吃＋朱富貴火鍋＋盒馬採買｜全日吃逛超順路",
+        "note": "首日走「老城騎樓慢逛 → 局口街/糖巢尋寶 → 老虎城朱富貴火鍋 → 中華城盒馬＋教堂夜景」順路動線，不走回頭路！",
         "stops": [
           {
             "num": 1,
@@ -147,7 +164,12 @@ window.TRIP_DATA = {
                 "url": "https://www.uniair.com.tw/rwd/B2C/booking/ubk_search.aspx",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "去程航班",
+              "早班機"
+            ],
+            "explore": "臺中清泉崗機場建議 06:20 報到；抵達金門尚義機場後可直接領行李搭計程車赴水頭碼頭。"
           },
           {
             "num": 2,
@@ -166,7 +188,12 @@ window.TRIP_DATA = {
                 "url": "https://ticket.wujiangferry.com.tw/zh-TW/Home/",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "小三通",
+              "領台胞禮包"
+            ],
+            "eat": "水頭碼頭候船可先吃小點心或買金門蛋捲墊胃；抵達五通碼頭通關後記得先去「近便利」領首來台胞免費票禮包！"
           },
           {
             "num": 3,
@@ -179,7 +206,12 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E8%BD%AE%E6%B8%A1%E7%A0%81%E5%A4%B4%E8%BD%BB%E5%B1%85%E9%85%92%E5%BA%97%20%E5%A4%A7%E4%B8%AD%E8%B7%AF57%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门中山路步行街轮渡码头轻居酒店 大中路57号",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "入住放行李",
+              "老城中心"
+            ],
+            "explore": "大中路 57 號位置極佳，放完行李洗把臉，下樓步行 3 分鐘就是中山路步行街！"
           },
           {
             "num": 4,
@@ -192,7 +224,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%20%E9%B9%AD%E6%B1%9F%E9%81%93&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门中山路步行街 鹭江道",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d1_zhongshan.webp",
+            "tags": [
+              "必逛騎樓",
+              "百年老街"
+            ],
+            "eat": "沿路推薦嚐鮮：黃則和花生湯（加蛋配油條超暖胃）、葉氏麻糍（現包黑芝麻花生）、1980 燒肉粽！",
+            "explore": "從鷺江道西口走進粉紅南洋騎樓，逛南中廣場、中華老字號茶莊與文創雪糕店，傍晚點燈超好拍。"
           },
           {
             "num": 5,
@@ -205,7 +244,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "糖巢零食 八市店 开元路145号",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/snack_tangchao.webp",
+            "tags": [
+              "必逛零食控",
+              "八市邊緣"
+            ],
+            "eat": "推薦挑散裝小包試吃：魔芋爽、凍乾無花果、海苔脆捲、古早味果乾（先買 2–3 天路上吃的量即可）。",
+            "explore": "就在開元路八市旁！買完可順眼逛一下開禾路八市海鮮攤與百年老騎樓感受煙火氣。"
           },
           {
             "num": 6,
@@ -224,7 +270,13 @@ window.TRIP_DATA = {
                 "url": "https://www.meituan.com/",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "本日正餐",
+              "活鮮火鍋"
+            ],
+            "eat": "彩盤計價平價超值！必拿現撈活蝦、鮮嫩吊龍牛肉、鮑魚、手打蝦滑，搭清湯＋番茄鍋老少咸宜。",
+            "explore": "飯後可順逛老虎城 1–2F 吹冷氣，或拐進後巷「局口街」看蓮歡海蠣煎、局口拌麵與思西沙茶烤肉！"
           },
           {
             "num": 7,
@@ -237,7 +289,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F%20%E4%B8%AD%E5%8D%8E%E5%9F%8E%E5%BA%97%20%E4%B8%AD%E5%8D%8E%E5%9F%8E%E5%8D%97%E5%8C%BAB1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "盒马鲜生 中华城店 中华城南区B1",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d1_church.webp",
+            "tags": [
+              "必買超市",
+              "隱藏夜景"
+            ],
+            "eat": "盒馬必買宵夜早餐：海鹽蘇打餅、原味瑞士捲、鮮牛奶、紅顏草莓、凍乾脆片。",
+            "explore": "採買完別急著走！順上南區 2F 逛「泡泡瑪特中華城店」，再去北區中庭拍百年古蹟「中華第一聖堂」夜景！"
           },
           {
             "num": 8,
@@ -250,7 +309,11 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E8%BD%AE%E6%B8%A1%E7%A0%81%E5%A4%B4%E8%BD%BB%E5%B1%85%E9%85%92%E5%BA%97%20%E5%A4%A7%E4%B8%AD%E8%B7%AF57%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门中山路步行街轮渡码头轻居酒店 大中路57号",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "回房休息"
+            ],
+            "explore": "從中華城步行約 10 分鐘或滴滴 4 分鐘即回輕居酒店，養足精神迎接明天南普陀＆醉壹號海鮮大餐！"
           }
         ]
       },
@@ -265,8 +328,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 40.0,
-            "y": 54.0,
+            "x": 40,
+            "y": 54,
             "color": "#123733",
             "kind": "spot",
             "label": "1  中山路騎樓",
@@ -275,8 +338,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 10.0,
-            "y": 17.0,
+            "x": 10,
+            "y": 17,
             "color": "#9E4A31",
             "kind": "food",
             "label": "2  糖巢零食｜八市",
@@ -285,8 +348,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 48.0,
-            "y": 72.0,
+            "x": 48,
+            "y": 72,
             "color": "#9E4A31",
             "kind": "food",
             "label": "3  朱富貴｜老虎城",
@@ -295,8 +358,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 8.0,
-            "y": 73.0,
+            "x": 8,
+            "y": 73,
             "color": "#255B82",
             "kind": "didi",
             "label": "4  下車候選｜鷺江道・中山路口",
@@ -310,32 +373,32 @@ window.TRIP_DATA = {
             "y": 67.5
           },
           {
-            "x": 16.0,
+            "x": 16,
             "y": 59.5
           },
           {
             "x": 16.5,
-            "y": 37.0
+            "y": 37
           },
           {
             "x": 10.5,
-            "y": 23.0
+            "y": 23
           },
           {
             "x": 15.5,
-            "y": 36.0
+            "y": 36
           },
           {
             "x": 29.5,
-            "y": 48.0
+            "y": 48
           },
           {
             "x": 42.5,
             "y": 55.5
           },
           {
-            "x": 47.0,
-            "y": 65.0
+            "x": 47,
+            "y": 65
           }
         ],
         "extraLegend": [],
@@ -481,12 +544,12 @@ window.TRIP_DATA = {
     {
       "day": 2,
       "date": "2/25（四）",
-      "shortTitle": "換宿・南普陀與嶼見閩南",
+      "shortTitle": "換宿・南普陀、嶼見閩南＆醉壹號大排檔",
       "schedule": {
         "slide": 9,
-        "title": "南普陀與嶼見閩南",
-        "budget": "全日滴滴估 ¥65–120／車；嶼見閩南四人票預留 ¥68",
-        "note": "2/25 換宿：07:35 輕居退房，08:00 轉送行李，08:15–08:35 蔦島寄放（須先確認），08:45 去南普陀。",
+        "title": "南普陀古寺、嶼見閩南 ＆ 醉壹號海鮮大排檔",
+        "budget": "滴滴估 ¥70–115｜四里沙茶麵 ¥80–120｜嶼見閩南長輩票 ¥68｜醉壹號海鮮大排檔四人約 ¥380–520",
+        "note": "本日晚上全新升級加入排隊名店【醉壹號海鮮大排檔（思明北路第四市場店）】！從東渡回蔦島辦完入住後僅 5 分車程，建議 18:00 前先線上取號免久候。",
         "stops": [
           {
             "num": 1,
@@ -499,7 +562,12 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门南普陀寺",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "換宿寄放",
+              "蔦島海景"
+            ],
+            "explore": "08:00 退房搭滴滴將行李先寄放於「蔦島海景潮宿（鷺江道 52-1 號）」，輕裝出發玩一整天！"
           },
           {
             "num": 2,
@@ -518,7 +586,14 @@ window.TRIP_DATA = {
                 "url": "https://www.nanputuo.com/",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "photo": "assets/img/real_d2_nanputuo.webp",
+            "tags": [
+              "千年古寺",
+              "必買素餅"
+            ],
+            "eat": "寺內必買「南普陀素餅」（綠豆／南瓜／椰子口味，純素可帶回臺灣！），寺口免費領 1 支清香祈福。",
+            "explore": "先在放生池拍古寺飛簷與雙子塔同框，體力夠可輕鬆爬 10 分鐘到五老峰半山涼亭俯瞰全景。"
           },
           {
             "num": 3,
@@ -537,7 +612,14 @@ window.TRIP_DATA = {
                 "url": "https://baowei.xmu.edu.cn/info/1003/1005.htm",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "photo": "assets/img/real_d2_xmu_gate.webp",
+            "tags": [
+              "最美大學",
+              "貓街備案"
+            ],
+            "eat": "未約到廈大別遺憾！步行 5 分即達「頂澳仔貓街」，有超萌貓咪彩繪牆、咖啡店與老字號手撕雞。",
+            "explore": "有預約進廈大看芙蓉湖、芙蓉隧道塗鴉牆與上弦場；沒預約就逛貓街＋廈大西村文青小店拍校牌！"
           },
           {
             "num": 4,
@@ -550,7 +632,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%9B%9B%E9%87%8C%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E6%B9%96%E6%BB%A8%E5%9B%9B%E9%87%8C%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "四里沙茶面 湖滨四里店",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d2_shacha_noodle.webp",
+            "tags": [
+              "必吃老字號",
+              "道地沙茶麵"
+            ],
+            "eat": "必加配料黃金組合：大蝦＋魷魚＋油豆腐泡＋瘦肉＋鴨血，再配一條現炸酥脆「五香條」與肉粽，湯濃超滿足！",
+            "explore": "湖濱四里在地老巷子裡的人氣名店，翻桌快，記得避開 12:15 最尖峰或一人先佔位。"
           },
           {
             "num": 5,
@@ -563,7 +652,11 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%B1%BF%E8%A7%81%E9%97%BD%E5%8D%97%20%E6%97%B6%E5%85%89%E5%B9%BB%E5%A2%83%20%E4%B8%9C%E6%B8%A1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "屿见闽南 时光幻境 东渡",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "車程轉場"
+            ],
+            "explore": "吃飽剛好搭滴滴吹冷氣前往東渡郵輪中心旁的「嶼見閩南」，順便讓長輩與孩子在車上小憩 25 分鐘。"
           },
           {
             "num": 6,
@@ -582,20 +675,64 @@ window.TRIP_DATA = {
                 "url": "https://m.xm.bendibao.com/jieri/95214.shtm",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "photo": "assets/img/real_d2_minnan_arch.webp",
+            "tags": [
+              "全室內園區",
+              "震撼主秀"
+            ],
+            "eat": "園區內有古風閩南小吃市集（土筍凍、四果湯、烤肉串、手沖閩南工夫茶），逛累隨時歇腳。",
+            "explore": "一入園先拍節目表！卡位兩場大型沉浸主秀，穿插看布袋戲、提線木偶、千燈巷紅燈籠拍照，全室內不怕日曬雨淋。"
           },
           {
             "num": 7,
-            "time": "18:20／19:00 後",
-            "title": "回蔦島入住、晚餐",
-            "detail": "滴滴估 15–30 分；領行李辦入住",
+            "time": "18:30–19:00",
+            "title": "回蔦島辦入住・放東西歇腳",
+            "detail": "東渡搭滴滴約 15–25 分回蔦島海景潮宿，領回寄放行李、進海景房洗把臉、線上先取「醉壹號」號碼牌！",
             "cost": "晚餐預留 ¥30–60／人",
             "arts": [
               "assets/img/img_f386e6bff2.webp"
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门中山路步行街",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "海景旅宿",
+              "先取號"
+            ],
+            "explore": "順便欣賞房間窗外的鷺江海景與對岸鼓浪嶼初亮燈火，輕裝散步出發吃海鮮大餐。"
+          },
+          {
+            "num": 8,
+            "time": "19:00–20:45",
+            "title": "醉壹號海鮮大排檔・思北店",
+            "detail": "思明北路第四市場 1-3 號（距蔦島僅 5 分車程／步行 12 分）！廈門超人氣排隊海鮮排檔，門口活鮮現撈明碼標價。",
+            "cost": "四人預留 ¥380–520（人均約 ¥100–130）",
+            "photo": "assets/img/real_zuiyihao_seafood.webp",
+            "arts": [
+              "assets/img/real_zuiyihao_seafood.webp"
+            ],
+            "tags": [
+              "✨ 新加入必吃",
+              "海鮮大排檔",
+              "明碼標價"
+            ],
+            "eat": "必點六寶：廈門煎蟹（膏滿超香）、蛋黃焗海蝦（小孩最愛）、沙茶海鮮鍋、烤鰻魚、芋絲炸醋肉、醬油水花蛤！",
+            "explore": "飯後沿思明北路／中山路散步回蔦島海景潮宿消化剛剛好，順路買杯熱花生湯或手搖茶！",
+            "amapUrl": "https://uri.amap.com/search?keyword=%E9%86%89%E5%A3%B9%E5%8F%B7%E6%B5%B7%E9%B2%9C%E5%A4%A7%E6%8E%92%E6%A1%A3%20%E6%80%9D%E6%98%8E%E5%8C%97%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+            "didiQuery": "醉壹号海鲜大排档 思明北路第四市场店 厦门",
+            "extraLinks": [
+              {
+                "label": "大眾點評／取號",
+                "url": "https://m.dianping.com/mylist/xiamen",
+                "kind": "ticket"
+              },
+              {
+                "label": "美團查券",
+                "url": "https://meishi.meituan.com/i/",
+                "kind": "ticket"
+              }
+            ]
           }
         ]
       },
@@ -610,8 +747,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 47.0,
-            "y": 86.0,
+            "x": 47,
+            "y": 86,
             "color": "#123733",
             "kind": "spot",
             "label": "1  南普陀寺",
@@ -620,8 +757,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 48.0,
-            "y": 92.0,
+            "x": 48,
+            "y": 92,
             "color": "#123733",
             "kind": "spot",
             "label": "2  廈大思明校區",
@@ -630,8 +767,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 58.0,
-            "y": 65.0,
+            "x": 58,
+            "y": 65,
             "color": "#9E4A31",
             "kind": "food",
             "label": "3  四里沙茶麵",
@@ -640,8 +777,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 43.0,
-            "y": 48.0,
+            "x": 43,
+            "y": 48,
             "color": "#255B82",
             "kind": "didi",
             "label": "4  東渡｜園區入口上下車",
@@ -650,8 +787,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "5",
-            "x": 40.0,
-            "y": 43.0,
+            "x": 40,
+            "y": 43,
             "color": "#123733",
             "kind": "spot",
             "label": "5  嶼見閩南",
@@ -686,7 +823,7 @@ window.TRIP_DATA = {
         "slide": 11,
         "title": "泉州西街・古城慢遊",
         "budget": "泉州往返滴滴估 ¥440–700／車（鷺江夜遊已移至 2/27 晚，返程免趕船）",
-        "note": "2/26 從蔦島出發去泉州，16:00 返程。因跨城車程易受路況影響，已將鷺江夜遊移至 2/27（六）環島路傍晚後，今晚回廈門輕鬆用餐休息！",
+        "note": "泉州古城步調慢、紅磚古巷超好逛！西街沿線咖啡天台與閩南古早味密集，傍晚輕鬆返回廈門，不趕鷺江夜遊船班。",
         "stops": [
           {
             "num": 1,
@@ -699,7 +836,12 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%20%E6%96%B0%E5%8D%8E%E5%8C%97%E8%B7%AF&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "泉州开元寺 新华北路",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "跨城包車/滴滴",
+              "直達西街口"
+            ],
+            "explore": "車程約 1.5–2 小時，車上可先補眠；直接定位「開元寺西門外（新華北路）」下車最省腳力。"
           },
           {
             "num": 2,
@@ -712,7 +854,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E5%A4%A7%E5%BC%80%E5%85%83%E5%AF%BA&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "泉州大开元寺",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d3_twintowers.webp",
+            "tags": [
+              "世界遺產",
+              "免費入寺"
+            ],
+            "explore": "看千年石構「東西塔」、大雄寶殿飛天樂伎、桑蓮古樹與弘一法師紀念館；朱紅宮牆與紅燈籠超好拍！"
           },
           {
             "num": 3,
@@ -725,7 +873,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%BA%9C%E5%B0%8F%E8%A5%BF%E5%9F%95%20%E6%B3%89%E5%B7%9E&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "泉府小西埕 泉州",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d3_weststreet.webp",
+            "tags": [
+              "網紅天台",
+              "文創古巷"
+            ],
+            "eat": "順路可嚐西街必吃小點：亞佛潤餅皮（現包潤餅菜）、滿煎糕、海絲金鳳元宵圓！",
+            "explore": "必登「有鯉／莓超瘋天台」拍東西塔全景，再到「小西埕」拍紅磚網紅牆、象峰巷與文創明信片店。"
           },
           {
             "num": 4,
@@ -738,7 +893,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%85%AB%E8%8A%B3%E6%9E%97%E6%B3%89%E5%B7%9E%E8%8F%9C%E9%A6%86%20%E8%A5%BF%E8%A1%97%E5%BA%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "八芳林泉州菜馆 西街店",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "本日午餐",
+              "泉州功夫菜"
+            ],
+            "eat": "四人分菜推薦：泉州薑母鴨、荔枝肉、醋肉、海蠣煎、閩南鹹飯、牛肉羹，道地不踩雷！",
+            "explore": "西街店就在老街核心，坐下吹冷氣吃熱菜，讓長輩與孩子好好補充體力。"
           },
           {
             "num": 5,
@@ -757,7 +918,14 @@ window.TRIP_DATA = {
                 "url": "https://uri.amap.com/search?keyword=%E5%90%B4%E6%B0%8F%E6%89%8B%E5%B7%A5%E9%BA%BB%E7%B3%8D%20%E8%A5%BF%E8%A1%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
                 "kind": "amap"
               }
-            ]
+            ],
+            "photo": "assets/img/real_d3_quanzhou_food.webp",
+            "tags": [
+              "必吃甜品",
+              "手工古早味"
+            ],
+            "eat": "吳氏手工麻糍（黑芝麻花生脆心現捏）＋謝記／秉正堂四果冰（石花膏＋芋圓＋紅豆＋蜂蜜水，超解膩！）。",
+            "explore": "邊吃邊拐進「金魚巷」逛古早味文青選物店、找可愛的「簪花圍」體驗店（想體驗頭飾拍照這帶最多！）。"
           },
           {
             "num": 6,
@@ -776,7 +944,14 @@ window.TRIP_DATA = {
                 "url": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E4%B8%9C%E8%A1%97%20%E4%BE%AF%E9%98%BF%E5%A9%86%E7%83%A7%E8%82%89%E7%B2%BD&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
                 "kind": "amap"
               }
-            ]
+            ],
+            "photo": "assets/img/real_d3_clocktower.webp",
+            "tags": [
+              "騎樓老街",
+              "在地小吃"
+            ],
+            "eat": "必試收尾：水門國仔麵線糊（加醋肉＋大腸＋油條）、侯阿婆燒肉粽（搭花生醬超絕！）、覓鯉文創園喝咖啡歇腳。",
+            "explore": "在泉州鐘樓十字路口拍白色復古鐘樓與中山路騎樓長廊，若還有精神可順訪香火極旺的通淮關岳廟。"
           },
           {
             "num": 7,
@@ -789,7 +964,11 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E8%94%A6%E5%B2%9B%E6%B5%B7%E6%99%AF%E6%BD%AE%E5%AE%BF%20%E9%B9%AD%E6%B1%9F%E9%81%9352-1%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "蔦岛海景潮宿 鹭江道52-1号",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "跨城返廈門"
+            ],
+            "explore": "在東街外圍好停車處叫車回蔦島，18:00 左右抵達廈門不趕時間。"
           },
           {
             "num": 8,
@@ -808,7 +987,13 @@ window.TRIP_DATA = {
                 "url": "https://uri.amap.com/search?keyword=%E4%B9%8C%E7%B3%96%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E6%B0%91%E6%97%8F%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
                 "kind": "amap"
               }
-            ]
+            ],
+            "tags": [
+              "老城晚餐",
+              "輕鬆收尾"
+            ],
+            "eat": "推薦民族路「烏糖沙茶麵」或中山路／八市輕鬆吃薑母鴨、鴨肉粥（若 Day 2 沒吃醉壹號，也可改今晚去吃！）。",
+            "explore": "吃飽回蔦島海景房泡杯茶看鼓浪嶼夜景，早點休息準備明天玩環島路！"
           }
         ]
       },
@@ -823,8 +1008,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 10.0,
-            "y": 34.0,
+            "x": 10,
+            "y": 34,
             "color": "#255B82",
             "kind": "didi",
             "label": "1  下車｜新華北路・開元寺西門外",
@@ -833,8 +1018,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 14.0,
-            "y": 20.0,
+            "x": 14,
+            "y": 20,
             "color": "#123733",
             "kind": "spot",
             "label": "2  開元寺",
@@ -843,8 +1028,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 28.0,
-            "y": 24.0,
+            "x": 28,
+            "y": 24,
             "color": "#123733",
             "kind": "spot",
             "label": "3  西街遊客中心",
@@ -853,8 +1038,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 35.0,
-            "y": 36.0,
+            "x": 35,
+            "y": 36,
             "color": "#123733",
             "kind": "spot",
             "label": "4  小西埕",
@@ -863,8 +1048,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "5",
-            "x": 39.0,
-            "y": 30.0,
+            "x": 39,
+            "y": 30,
             "color": "#9E4A31",
             "kind": "food",
             "label": "5  八芳林泉州菜館",
@@ -873,8 +1058,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "6",
-            "x": 47.0,
-            "y": 33.0,
+            "x": 47,
+            "y": 33,
             "color": "#9E4A31",
             "kind": "food",
             "label": "6  吳氏手工麻糍",
@@ -883,8 +1068,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "7",
-            "x": 48.0,
-            "y": 44.0,
+            "x": 48,
+            "y": 44,
             "color": "#9E4A31",
             "kind": "food",
             "label": "7  謝記四果冰",
@@ -893,8 +1078,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "8",
-            "x": 53.0,
-            "y": 36.0,
+            "x": 53,
+            "y": 36,
             "color": "#123733",
             "kind": "spot",
             "label": "8  鐘樓／中山中路",
@@ -903,8 +1088,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "9",
-            "x": 80.0,
-            "y": 49.0,
+            "x": 80,
+            "y": 49,
             "color": "#255B82",
             "kind": "didi",
             "label": "9  上車｜東街・侯阿婆燒肉粽附近",
@@ -914,23 +1099,23 @@ window.TRIP_DATA = {
         ],
         "routeDots": [
           {
-            "x": 10.0,
-            "y": 28.0
+            "x": 10,
+            "y": 28
           },
           {
-            "x": 12.0,
-            "y": 21.0
+            "x": 12,
+            "y": 21
           },
           {
-            "x": 17.0,
+            "x": 17,
             "y": 22.5
           },
           {
-            "x": 24.0,
+            "x": 24,
             "y": 24.5
           },
           {
-            "x": 31.0,
+            "x": 31,
             "y": 25.5
           },
           {
@@ -939,22 +1124,22 @@ window.TRIP_DATA = {
           },
           {
             "x": 35.5,
-            "y": 32.0
+            "y": 32
           },
           {
             "x": 41.5,
-            "y": 30.0
+            "y": 30
           },
           {
-            "x": 50.0,
-            "y": 34.0
+            "x": 50,
+            "y": 34
           },
           {
-            "x": 60.0,
+            "x": 60,
             "y": 39.5
           },
           {
-            "x": 72.0,
+            "x": 72,
             "y": 45.5
           },
           {
@@ -1017,7 +1202,7 @@ window.TRIP_DATA = {
             },
             {
               "num": "6",
-              "x": 80.0,
+              "x": 80,
               "y": 76.9,
               "color": "#9E4A31",
               "kind": "food",
@@ -1142,61 +1327,94 @@ window.TRIP_DATA = {
     {
       "day": 4,
       "date": "2/27（六）",
-      "shortTitle": "環島路看海與鷺江夜遊",
+      "shortTitle": "環島路黃金慢遊＆鷺江夜遊",
       "schedule": {
         "slide": 14,
-        "title": "環島路看海與鷺江夜遊",
-        "budget": "全日滴滴估 ¥65–115／車；鷺江夜遊 3 人查首來免費票，長輩自費待查",
-        "note": "環島路下午 15:35 即返回蔦島短休、吃簡餐，時間充裕完全不趕船！晚間目標 19:30–20:00 開航，提前 30 分抵對面和平碼頭。",
+        "title": "環島路東→西黃金海岸慢遊 ＆ 鷺江夜遊",
+        "budget": "分段滴滴共約 ¥75–120／車｜曾厝垵午茶 ¥160–240｜鷺江夜遊 3 人首來免費、長輩自費",
+        "note": "已重新優化為「東→西不回頭＋正午避暑」黃金路線：早拍椰風寨＆黃厝玩月坡 → 正午進溪頭下不在書店吹冷氣 → 曾厝垵陰涼巷弄吃午餐 → 下午音樂廣場鵝卵石灘放空 → 回蔦島沖澡午休 → 19:00 步行去和平碼頭搭鷺江夜遊！",
         "stops": [
           {
             "num": 1,
-            "time": "09:00 出發",
-            "title": "滴滴去椰風寨",
-            "detail": "飯店出發，車程估 35–50 分",
-            "cost": "計入全日滴滴預留",
+            "time": "09:00–09:40",
+            "title": "蔦島出發 → 環島東段起點",
+            "detail": "飯店門口叫滴滴直抵最東端「椰風寨停車場」，一路向西順海玩回飯店方向，完全不走回頭路！",
+            "cost": "計入全日滴滴預留（約 ¥28–38）",
             "arts": [
               "assets/img/img_1b087b6f58.webp"
             ],
+            "tags": [
+              "省力動線",
+              "東→西順遊"
+            ],
+            "explore": "出發前全家塗好防曬、戴墨鏡與遮陽帽，幫小朋友備妥拖鞋與換洗襪（玩沙用）！",
             "amapUrl": "https://uri.amap.com/search?keyword=%E6%A4%B0%E9%A3%8E%E5%AF%A8%E5%81%9C%E8%BD%A6%E5%9C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "椰风寨停车场",
             "extraLinks": []
           },
           {
             "num": 2,
-            "time": "09:50–10:25",
-            "title": "椰風寨・海邊巴士",
-            "detail": "OFF WORK 在海邊，拍照 35 分",
-            "cost": "海灘免費，店內消費另計",
+            "time": "09:40–10:25",
+            "title": "椰風寨・OFF WORK 海邊巴士＆椰林",
+            "detail": "早上陽光最柔和、遊客少！打卡復古海邊巴士、木棧道椰林與「一國兩制」海景地標。",
+            "cost": "海灘免費；飲品約 ¥25–38／杯",
+            "photo": "assets/img/real_d4_yefengzhai.webp",
             "arts": [
-              "assets/img/img_aed263ac04.webp"
+              "assets/img/real_d4_yefengzhai.webp"
             ],
+            "tags": [
+              "網紅巴士",
+              "早拍免排隊"
+            ],
+            "eat": "OFF WORK 海邊咖啡車可點冰美式或現開清甜椰子水，拿著當拍照道具超有度假感！",
+            "explore": "先拍復古藍白巴士與木牌，沿高大椰樹海濱步道看金門方向海景，停留 45 分剛剛好。",
             "amapUrl": "https://uri.amap.com/search?keyword=OFF%20WORK%E5%9C%A8%E6%B5%B7%E8%BE%B9%20%E6%A4%B0%E9%A3%8E%E5%AF%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "OFF WORK在海边 椰风寨",
-            "extraLinks": []
+            "extraLinks": [
+              {
+                "label": "一國兩制海灘",
+                "url": "https://uri.amap.com/search?keyword=%E4%B8%80%E5%9B%BD%E4%B8%A4%E5%88%B6%E7%BB%9F%E4%B8%80%E4%B8%AD%E5%9B%BD%E6%A0%87%E8%AF%AD%20%E5%8E%A6%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+                "kind": "amap"
+              }
+            ]
           },
           {
             "num": 3,
-            "time": "10:45–11:35",
-            "title": "黃厝玩月坡",
-            "detail": "滴滴估 10–20 分；草坡與海灘 50 分",
-            "cost": "海灘免費",
+            "time": "10:35–11:30",
+            "title": "黃厝海灘・玩月坡＆孤獨的樹",
+            "detail": "滴滴 8 分鐘到玩月坡！環島路沙質最細、最安靜的寶藏海岸，逛綠草坡、孤獨的樹與海景木棧道。",
+            "cost": "免費（短程滴滴約 ¥10–14）",
+            "photo": "assets/img/scene_huandao_coast.webp",
             "arts": [
               "assets/img/img_2015d36886.webp"
             ],
+            "tags": [
+              "最細沙灘",
+              "親子踩沙",
+              "海景草坡"
+            ],
+            "eat": "草坡旁有多家海景咖啡小鋪，長輩可坐遮陽傘下喝冰拿鐵或椰青看海休息。",
+            "explore": "先在「玩月坡」綠色斜坡以藍海為背景拍大片，再走下木棧道找「孤獨的樹」與浪漫海邊路牌，小朋友脫鞋踏浪！",
             "amapUrl": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%8E%9D%E6%B5%B7%E6%BB%A9%20%E7%8E%A9%E6%9C%88%E5%9D%A1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
-            "didiQuery": "黄厝海滩 玩月坡",
+            "didiQuery": "黄厝海滩 玩月坡入口",
             "extraLinks": []
           },
           {
             "num": 4,
-            "time": "11:55–12:50",
-            "title": "溪頭下、不在書店",
-            "detail": "滴滴估 10–20 分，藍門與海岸拍照",
-            "cost": "海岸免費，飲品另計",
+            "time": "11:40–12:35",
+            "title": "溪頭下・藍色窄門＆不在書店（避暑站）",
+            "detail": "滴滴 8 分鐘抵溪頭下！拍爆紅九重葛藍白海景門框，再鑽進「中國國家地理・不在書店」吹冷氣避正午烈日！",
+            "cost": "海岸免費；書店飲品／文創另計",
+            "photo": "assets/img/real_d4_coast_beach.webp",
             "arts": [
-              "assets/img/img_e236fd6d1e.webp"
+              "assets/img/real_d4_coast_beach.webp"
             ],
+            "tags": [
+              "🔥 必拍藍門",
+              "正午吹冷氣"
+            ],
+            "eat": "在不在書店點杯冰果茶、翻翻地理攝影書，完美躲過 12 點最強紫外線。",
+            "explore": "拍完溪頭下藍白窄門與沙灘階梯，順道打卡紅框白牆「不在書店」與海邊婚紗礁石步道。",
             "amapUrl": "https://uri.amap.com/search?keyword=%E6%BA%AA%E5%A4%B4%E4%B8%8B%E5%81%9C%E8%BD%A6%E5%9C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "溪头下停车场",
             "extraLinks": [
@@ -1209,76 +1427,108 @@ window.TRIP_DATA = {
           },
           {
             "num": 5,
-            "time": "13:10–14:10",
-            "title": "曾厝垵・亞忠小吃",
-            "detail": "滴滴估 10–20 分，用餐約 60 分",
-            "cost": "午餐預留 ¥30–50／人",
+            "time": "12:45–14:20",
+            "title": "曾厝垵文藝漁村・遮蔭午餐＆巷弄逛吃",
+            "detail": "滴滴 10 分鐘進文藝小漁村！中午走陰涼紅磚小巷吃亞忠小吃、八婆婆燒仙草、海蠣煎與逛文創小店。",
+            "cost": "午餐＋點心四人預留 ¥150–240",
+            "photo": "assets/img/real_d4_zengcuoan.webp",
             "arts": [
-              "assets/img/img_665c70ff43.webp"
+              "assets/img/real_d4_zengcuoan.webp"
             ],
-            "amapUrl": "https://uri.amap.com/search?keyword=%E4%BA%9A%E5%BF%A0%E5%B0%8F%E5%90%83%20%E6%9B%BE%E5%8E%9D%E5%9E%B5&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
-            "didiQuery": "亚忠小吃 曾厝垵",
-            "extraLinks": []
+            "tags": [
+              "文藝漁村",
+              "午餐＋必吃小吃"
+            ],
+            "eat": "正餐選「亞忠小吃」（或預算夠改旁邊「臨家閩南菜」吃茶油薑母鴨！）；散步必吃：八婆婆燒仙草（兩碗分食）、阿信厚吐司、現煎海蠣煎、手工鯊魚丸！",
+            "explore": "避開大馬路商業重複店，鑽進國辦街、文青街找紅磚老宅咖啡、手繪明信片屋與可愛貓咪雜貨店。",
+            "amapUrl": "https://uri.amap.com/search?keyword=%E6%9B%BE%E5%8E%9D%E5%9E%B5%E6%96%87%E5%88%9B%E6%9D%91&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+            "didiQuery": "曾厝垵主入口",
+            "extraLinks": [
+              {
+                "label": "亞忠小吃",
+                "url": "https://uri.amap.com/search?keyword=%E4%BA%9A%E5%BF%A0%E5%B0%8F%E5%90%83%20%E6%9B%BE%E5%8E%9D%E5%9E%B5&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+                "kind": "amap"
+              },
+              {
+                "label": "八婆婆燒仙草",
+                "url": "https://uri.amap.com/search?keyword=%E5%85%AB%E5%A9%86%E5%A9%86%E7%83%A7%E4%BB%99%E8%8D%89%20%E6%9B%BE%E5%8E%9D%E5%9E%B5%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+                "kind": "amap"
+              },
+              {
+                "label": "臨家閩南菜(備選)",
+                "url": "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%AE%B6%E9%97%BD%E5%8D%97%E8%8F%9C%20%E7%8E%AF%E5%B2%9B%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+                "kind": "amap"
+              }
+            ]
           },
           {
             "num": 6,
-            "time": "14:10 左右・順路分食",
-            "title": "八婆婆燒仙草",
-            "detail": "曾厝垵店，兩份分食",
-            "cost": "預留 ¥24–40／四人",
+            "time": "14:30–15:25",
+            "title": "音樂廣場＆書法廣場（鵝卵石灘聽海）",
+            "detail": "曾厝垵西側車程 5 分（或沿平整海濱木棧道漫步／騎共享單車 12 分）！環島路最療癒的放空海灘。",
+            "cost": "免費（可掃共享單車體驗 3 公里精華段）",
+            "photo": "assets/img/real_d4_music_square.webp",
             "arts": [
-              "assets/img/img_1b396f6590.webp"
+              "assets/img/real_d4_music_square.webp"
             ],
-            "amapUrl": "https://uri.amap.com/search?keyword=%E5%85%AB%E5%A9%86%E5%A9%86%E7%83%A7%E4%BB%99%E8%8D%89%20%E6%9B%BE%E5%8E%9D%E5%9E%B5%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
-            "didiQuery": "八婆婆烧仙草 曾厝垵店",
+            "tags": [
+              "鵝卵石海灘",
+              "騎行精華段",
+              "聽海放空"
+            ],
+            "eat": "帶上剛剛在曾厝垵買的燒仙草或冰飲，坐在椰樹樹陰長椅上聽街頭藝人彈吉他看海！",
+            "explore": "打卡白色鋼琴雕塑、下沉式音樂階梯、書法廣場大字石刻，小朋友在溫潤鵝卵石灘撿貝殼超開心！",
+            "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%9F%B3%E4%B9%90%E5%B9%BF%E5%9C%BA%20%E7%8E%AF%E5%B2%9B%E5%8D%97%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+            "didiQuery": "厦门音乐广场 环岛南路",
             "extraLinks": [
               {
-                "label": "美團查券",
-                "url": "https://www.meituan.com/",
-                "kind": "ticket"
+                "label": "HI廈門網紅牆(備選)",
+                "url": "https://uri.amap.com/search?keyword=%E7%8E%AF%E5%B2%9B%E5%8D%97%E8%B7%AF2696-3%20HI%E5%8E%A6%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+                "kind": "amap"
               }
             ]
           },
           {
             "num": 7,
-            "time": "14:35–15:20",
-            "title": "音樂廣場",
-            "detail": "沿海拍照 45 分，依入口短程叫車",
-            "cost": "免費",
+            "time": "15:35–18:45",
+            "title": "返回蔦島沖澡午休 ＆ 老城輕食晚餐",
+            "detail": "滴滴約 25–35 分回蔦島海景潮宿！沖去沙子小睡片刻，17:30 下樓輕鬆吃晚餐，充飽電再看夜景。",
+            "cost": "滴滴約 ¥20–30；簡餐 ¥80–150",
             "arts": [
-              "assets/img/img_e236fd6d1e.webp"
+              "assets/img/img_4391aba029.webp"
             ],
-            "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E7%8E%AF%E5%B2%9B%E8%B7%AF%E9%9F%B3%E4%B9%90%E5%B9%BF%E5%9C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
-            "didiQuery": "厦门环岛路音乐广场",
+            "tags": [
+              "回房歇腳",
+              "養足體力"
+            ],
+            "eat": "晚餐輕鬆選：中山路／輪渡附近吃碗熱騰騰的沙茶麵、局口拌麵＋蓮歡海蠣煎，或外帶點心回房配海景享用。",
+            "explore": "這段黃金休息緩衝讓長輩與 6 歲小孩徹底恢復元氣，晚上看鷺江夜遊更有精神！",
+            "amapUrl": "https://uri.amap.com/search?keyword=%E9%B9%AD%E6%B1%9F%E9%81%9352-1%E5%8F%B7%20%E5%92%8C%E5%B9%B3%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+            "didiQuery": "厦门市思明区鹭江道52-1号",
             "extraLinks": []
           },
           {
             "num": 8,
-            "time": "15:35–18:45",
-            "title": "回蔦島休息、簡餐",
-            "detail": "車程估 25–45 分；下午回房歇腳、附近簡餐，養足精神看夜景",
-            "cost": "計入全日滴滴；晚餐 ¥30–60／人",
+            "time": "19:00–21:00",
+            "title": "和平碼頭・鷺江夜遊（賞鼓浪嶼夜景）",
+            "detail": "從蔦島過個馬路就到和平碼頭！提前 30 分核驗首來台胞免費票，搭遊船吹海風看鼓浪嶼與雙子塔燈光秀！",
+            "cost": "3 人首來免費票 ¥0；65 歲長輩現場／線上查同班票",
+            "photo": "assets/img/real_d4_lujiang_night.webp",
             "arts": [
-              "assets/img/img_1b087b6f58.webp"
+              "assets/img/real_d4_lujiang_night.webp"
             ],
-            "amapUrl": "https://uri.amap.com/search?keyword=%E8%94%A6%E5%B2%9B%E6%B5%B7%E6%99%AF%E6%BD%AE%E5%AE%BF%20%E9%B9%AD%E6%B1%9F%E9%81%9352-1%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
-            "didiQuery": "蔦岛海景潮宿 鹭江道52-1号",
-            "extraLinks": []
-          },
-          {
-            "num": 9,
-            "time": "約 19:00–19:30 抵碼頭",
-            "title": "鷺江夜遊",
-            "detail": "和平碼頭（由 2/26 移至此晚）；按預約船班提前 30 分報到",
-            "cost": "3 人查免費票，長輩自費待查",
-            "arts": [
-              "assets/img/img_4a24c76493.webp"
+            "tags": [
+              "✨ 2/27 晚新排程",
+              "絕美夜景",
+              "步行即達"
             ],
+            "eat": "船上備有茶水與閩南演出（上層甲板視野最無敵，夜晚海風涼記得全家加件防風薄外套！）。",
+            "explore": "全程約 90 分鐘：近賞鼓浪嶼鄭成功雕像、八卦樓、演武大橋與雙子塔巨幕燈光秀，下船步行 3 分即回房睡覺！",
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%92%8C%E5%B9%B3%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
-            "didiQuery": "厦门和平码头",
+            "didiQuery": "厦门和平码头 鹭江道",
             "extraLinks": [
               {
-                "label": "台胞禮包用法",
+                "label": "首來台胞免費票公告",
                 "url": "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202604/t20260416_7125204.htm",
                 "kind": "ticket"
               }
@@ -1297,8 +1547,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 81.0,
-            "y": 85.0,
+            "x": 81,
+            "y": 85,
             "color": "#255B82",
             "kind": "didi",
             "label": "1  黃厝海灘｜入口下車",
@@ -1307,8 +1557,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 84.0,
-            "y": 90.0,
+            "x": 84,
+            "y": 90,
             "color": "#123733",
             "kind": "spot",
             "label": "2  黃厝海灘",
@@ -1317,8 +1567,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 69.0,
-            "y": 93.0,
+            "x": 69,
+            "y": 93,
             "color": "#123733",
             "kind": "spot",
             "label": "3  溪頭下",
@@ -1327,8 +1577,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 61.0,
-            "y": 93.0,
+            "x": 61,
+            "y": 93,
             "color": "#123733",
             "kind": "spot",
             "label": "4  曾厝垵",
@@ -1337,8 +1587,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "5",
-            "x": 57.0,
-            "y": 88.0,
+            "x": 57,
+            "y": 88,
             "color": "#9E4A31",
             "kind": "food",
             "label": "5  亞忠小吃",
@@ -1347,8 +1597,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "6",
-            "x": 64.0,
-            "y": 86.0,
+            "x": 64,
+            "y": 86,
             "color": "#255B82",
             "kind": "didi",
             "label": "6  曾厝垵｜外圍上車",
@@ -1380,7 +1630,7 @@ window.TRIP_DATA = {
         "slide": 17,
         "title": "雲水謠與田螺坑土樓",
         "budget": "攜程雙景區小團預留 ¥1,280–2,000／四人，等待指定日報價",
-        "note": "各站為停留規劃，依團方調度。飯店接送、集合點、門票、景交及午餐是否含，均須客服確認。",
+        "note": "土樓一日團車程較長，建議帶頸枕、小零食、薄外套與現金零錢；景區內熱情推銷的高價「野生茶葉／藥材」禮貌婉拒即可！",
         "stops": [
           {
             "num": 1,
@@ -1399,7 +1649,12 @@ window.TRIP_DATA = {
                 "url": "https://huodong.ctrip.com/ottd-activity/dest/t56857059.html",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "專車接送",
+              "備頸枕零食"
+            ],
+            "explore": "確認司機在蔦島海景潮宿或對面和平碼頭接送；車程 2.5–3.5 小時可沿途欣賞閩南茶山風光。"
           },
           {
             "num": 2,
@@ -1412,7 +1667,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%97%E9%9D%96%E4%BA%91%E6%B0%B4%E8%B0%A3%E6%99%AF%E5%8C%BA&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "南靖云水谣景区",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d5_yunshuiyao.webp",
+            "tags": [
+              "世遺古道",
+              "大榕樹水車"
+            ],
+            "eat": "古道旁可買現切山區百香果、青棗或嚐一塊現捶熱騰騰的「客家手工糍粑」（花生芝麻餡）。",
+            "explore": "三大看點：建在沼澤上的「和貴樓」、最精緻雙環圓樓「懷遠樓」、溪畔百年古榕＋大水車與碇步橋跳石！"
           },
           {
             "num": 3,
@@ -1425,7 +1687,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%97%E9%9D%96%E4%BA%91%E6%B0%B4%E8%B0%A3%E5%8F%A4%E9%95%87&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "南靖云水谣古镇",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d5_hakka_tulou.webp",
+            "tags": [
+              "客家風味餐",
+              "山村美食"
+            ],
+            "eat": "客家必試四味：溪水光魚湯（清甜無土味）、客家釀豆腐、筍乾燒五花肉、客家鹽雞與清炒高山時蔬！",
+            "explore": "若是私家團可請司機推薦景區外乾淨衛生的在地農家菜館，價格實惠又道地。"
           },
           {
             "num": 4,
@@ -1438,7 +1707,11 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "田螺坑土楼群",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "山路轉場"
+            ],
+            "explore": "前往田螺坑山路較彎，容易暈車者記得提前 30 分吃暈車藥，坐前排視野更佳。"
           },
           {
             "num": 5,
@@ -1451,7 +1724,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4%20%E4%B8%8A%E8%A7%82%E6%99%AF%E5%8F%B0&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "田螺坑土楼群 上观景台",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d5_tianluokeng.webp",
+            "tags": [
+              "世界奇觀",
+              "必拍雙視角"
+            ],
+            "explore": "千萬別漏拍！先在「上觀景台」俯拍經典「四菜一湯」全景，再下到「下觀景台」仰拍宛如布達拉宮的壯麗建築群！"
           },
           {
             "num": 6,
@@ -1464,7 +1743,12 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%97%E9%9D%96%E8%A3%95%E6%98%8C%E6%A5%BC&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "南靖裕昌楼",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "700年古樓",
+              "東倒西歪"
+            ],
+            "explore": "走進元末明初建成的裕昌樓，抬頭驚嘆左右傾斜卻屹立 700 年的奇蹟木樑，天井水井清澈見底。"
           },
           {
             "num": 7,
@@ -1477,7 +1761,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%97%E9%9D%96%E5%A1%94%E4%B8%8B%E6%9D%91%20%E5%BE%B7%E8%BF%9C%E5%A0%82&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "南靖塔下村 德远堂",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "太極水鄉",
+              "閩南周莊"
+            ],
+            "eat": "溪畔農家常提供免費試喝高山鐵觀音／紅美人茶，喝杯熱茶歇歇腳（買茶務必量力，無須壓力消費）。",
+            "explore": "漫步 S 型溪流穿村的塔下村，參觀全國重點文保「張氏家廟・德遠堂」與池前壯觀的 24 根石龍旗杆！"
           },
           {
             "num": 8,
@@ -1490,7 +1780,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E8%94%A6%E5%B2%9B%E6%B5%B7%E6%99%AF%E6%BD%AE%E5%AE%BF%20%E9%B9%AD%E6%B1%9F%E9%81%9352-1%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "蔦岛海景潮宿 鹭江道52-1号",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "返抵廈門",
+              "夜宵補給"
+            ],
+            "eat": "回市區約 20:00，若肚子餓推薦衝八市吃宵夜（阿杰五香條、朱記手撕雞、友生沙茶麵）或美團叫外賣直送蔦島海景房！",
+            "explore": "團車坐一整天較累，回房泡熱水澡抬腿舒緩，明天早上 09:15 才出發超輕鬆！"
           }
         ]
       },
@@ -1505,8 +1801,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 70.0,
-            "y": 64.0,
+            "x": 70,
+            "y": 64,
             "color": "#255B82",
             "kind": "didi",
             "label": "1  廈門集合｜團方指定",
@@ -1515,8 +1811,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 22.0,
-            "y": 53.0,
+            "x": 22,
+            "y": 53,
             "color": "#123733",
             "kind": "spot",
             "label": "2  田螺坑上觀景台",
@@ -1525,8 +1821,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 25.0,
-            "y": 57.0,
+            "x": 25,
+            "y": 57,
             "color": "#123733",
             "kind": "spot",
             "label": "3  裕昌樓",
@@ -1535,8 +1831,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 21.0,
-            "y": 62.0,
+            "x": 21,
+            "y": 62,
             "color": "#123733",
             "kind": "spot",
             "label": "4  塔下村／團餐",
@@ -1545,8 +1841,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "5",
-            "x": 28.0,
-            "y": 62.0,
+            "x": 28,
+            "y": 62,
             "color": "#255B82",
             "kind": "didi",
             "label": "5  景區換乘｜團方指定",
@@ -1572,12 +1868,12 @@ window.TRIP_DATA = {
     {
       "day": 6,
       "date": "3/1（一）",
-      "shortTitle": "植物園、索道與海上日落",
+      "shortTitle": "八市尋寶、植物園索道、日落＆沙坡尾夜逛",
       "schedule": {
         "slide": 19,
-        "title": "植物園、索道與海上日落",
-        "budget": "全日滴滴估 ¥45–85／車；索道預留 ¥80／人",
-        "note": "16:40 索道須先核對末班。日落約 18:09–18:10，安排在演武大橋看；下雨改依現場營運。",
+        "title": "八市早市、植物園索道、海上日落 ＆ 沙坡尾夜逛",
+        "budget": "滴滴約 ¥55–90｜植物園＋景交車＋鐘鼓索道｜大中沙茶麵＋沙坡尾晚餐約 ¥260–400",
+        "note": "演武大橋日落結束後，步行 5 分鐘就是超有氛圍的【沙坡尾藝術西區】！全新加入晚間避風塢夜景、大學路文創小店與晚餐攻略，讓 Day 6 晚上超級精彩！",
         "stops": [
           {
             "num": 1,
@@ -1590,7 +1886,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E9%98%BF%E5%90%89%E4%BB%94%20%E5%A4%A7%E5%85%83%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "阿吉仔 大元路店",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d1_bashi.webp",
+            "tags": [
+              "必吃早市",
+              "在地排隊店"
+            ],
+            "eat": "大元路＆八市早點四大必吃：阿吉仔現烤馬蹄酥＆椰子餅、阿杰五香條（現炸 ¥5）、鍾麗君滿煎糕、惠源麵包店炸麵包！",
+            "explore": "早上九點八市最熱鬧！看生猛海鮮攤販叫賣，順便幫家人挑點剛出爐的盒裝傳統閩南糕餅。"
           },
           {
             "num": 2,
@@ -1603,7 +1906,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%A4%A7%E4%B8%AD%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E4%B8%AD%E5%B1%B1%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "大中沙茶面 中山路店",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "中山路老店",
+              "午餐"
+            ],
+            "eat": "藏在中山路對面小巷的「大中沙茶麵」，湯頭帶微微甜辣超濃香，推薦加海蠣、肉筋、豆干配老城冰豆漿！",
+            "explore": "吃飽若還有 20 分空檔，可順路看一眼附近的中山公園或直接在路邊叫車前往植物園西門。"
           },
           {
             "num": 3,
@@ -1622,7 +1931,11 @@ window.TRIP_DATA = {
                 "url": "https://www.xiamenbg.cn/Dp/gpzn",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "入園省力秘訣"
+            ],
+            "explore": "務必定位「西門（虎園路 25 號）」！進門直接買園區「景交觀光車票（¥10/人通票）」，直達雨林與多肉區超省力！"
           },
           {
             "num": 4,
@@ -1635,7 +1948,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E9%9B%A8%E6%9E%97%E4%B8%96%E7%95%8C&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门园林植物园 雨林世界",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d6_cactus.webp",
+            "tags": [
+              "巨型仙人掌",
+              "霧森丁達爾光"
+            ],
+            "eat": "多肉植物區外有仙人掌文創雪糕與冷飲亭，拍完沙漠大片吃支雪糕超消暑！",
+            "explore": "黃金順序：先搭景交車去「雨林世界」看整點噴霧耶穌光（霧森時間通常為 14:30–16:30）→ 再轉「多肉植物區」拍三層樓巨型仙人掌與白拱門！"
           },
           {
             "num": 5,
@@ -1654,7 +1974,12 @@ window.TRIP_DATA = {
                 "url": "https://you.ctrip.com/sight/xiamen21/145125.html",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "步行 4 分",
+              "高空景觀"
+            ],
+            "explore": "從植物園西門出來右轉步行 3–5 分鐘即達鐘鼓索道下站，建議先看現場排隊人潮並確認末班檢票時間。"
           },
           {
             "num": 6,
@@ -1667,7 +1992,12 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%92%9F%E9%BC%93%E7%B4%A2%E9%81%93&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门钟鼓索道",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "俯瞰全城",
+              "高空夕照"
+            ],
+            "explore": "全程往返約 40 分鐘（半開放式纜車超有飛翔感！），腳下是萬石山翠綠森林、眼前是鼓浪嶼、南普陀與跨海海景！"
           },
           {
             "num": 7,
@@ -1680,7 +2010,40 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E6%BC%94%E6%AD%A6%E5%A4%A7%E6%A1%A5%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "演武大桥观景平台 西入口",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d6_yanwu_sunset.webp",
+            "tags": [
+              "18:09 海上日落",
+              "免費無敵海景"
+            ],
+            "explore": "下索道叫車 10 分鐘到世茂雙子塔旁「演武大橋觀景平台西入口」，看橘紅夕陽沉入海面與雙子塔剪影！"
+          },
+          {
+            "num": 8,
+            "time": "18:35–20:30",
+            "title": "沙坡尾藝術西區・避風塢夜景＆晚餐",
+            "detail": "從演武大橋觀景平台步行僅 5–8 分鐘即達！廈門最潮老漁港文創區，看藍調漁船與雙子塔倒影、逛大學路小店、吃晚餐！",
+            "cost": "園區免費；晚餐四人約 ¥180–320",
+            "photo": "assets/img/real_d6_shapowei.webp",
+            "arts": [
+              "assets/img/real_d6_shapowei.webp"
+            ],
+            "tags": [
+              "✨ 新加入夜遊",
+              "文青漁港",
+              "雙子塔倒影"
+            ],
+            "eat": "沙坡尾必吃推薦：吃堡（超人氣手工漢堡，小孩超愛）、芋包嫂閩南古早味、烏堂／沙坡尾薑母鴨、或人氣 Gelato 義式冰淇淋＆網美甜品店！（若 Day 2 沒吃醉壹號，今晚也可打車 10 分直衝醉壹號！）",
+            "explore": "沿「避風塢」老漁港木棧道拍老漁船＋雙子塔同框藍調夜景，逛藝術西區週末市集、設計選物店、插畫明信片與大學路潮店！",
+            "amapUrl": "https://uri.amap.com/search?keyword=%E6%B2%99%E5%9D%A1%E5%B0%BE%E8%89%BA%E6%9C%AF%E8%A5%BF%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+            "didiQuery": "沙坡尾艺术西区 大学路 厦门",
+            "extraLinks": [
+              {
+                "label": "演武→沙坡尾步行",
+                "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%8E%A6%E9%97%A8%20%E6%BC%94%E6%AD%A6%E5%A4%A7%E6%A1%A5%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0&to%5Bname%5D=%E5%8E%A6%E9%97%A8%20%E6%B2%99%E5%9D%A1%E5%B0%BE%E8%89%BA%E6%9C%AF%E8%A5%BF%E5%8C%BA&type=walk",
+                "kind": "amap"
+              }
+            ]
           }
         ]
       },
@@ -1695,8 +2058,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 40.0,
-            "y": 77.0,
+            "x": 40,
+            "y": 77,
             "color": "#9E4A31",
             "kind": "food",
             "label": "1  大中沙茶麵",
@@ -1705,8 +2068,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 51.0,
-            "y": 78.0,
+            "x": 51,
+            "y": 78,
             "color": "#255B82",
             "kind": "didi",
             "label": "2  植物園西門｜下車",
@@ -1715,8 +2078,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 54.0,
-            "y": 84.0,
+            "x": 54,
+            "y": 84,
             "color": "#123733",
             "kind": "spot",
             "label": "3  植物園雨林、多肉區",
@@ -1725,8 +2088,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 49.0,
-            "y": 81.0,
+            "x": 49,
+            "y": 81,
             "color": "#123733",
             "kind": "spot",
             "label": "4  鐘鼓索道下站",
@@ -1735,8 +2098,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "5",
-            "x": 44.0,
-            "y": 95.0,
+            "x": 44,
+            "y": 95,
             "color": "#123733",
             "kind": "spot",
             "label": "5  演武大橋觀景平台",
@@ -1745,8 +2108,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "6",
-            "x": 41.0,
-            "y": 90.0,
+            "x": 41,
+            "y": 90,
             "color": "#255B82",
             "kind": "didi",
             "label": "6  演武｜西入口外圍",
@@ -1777,7 +2140,7 @@ window.TRIP_DATA = {
         "slide": 22,
         "title": "八市早餐、集美與伴手禮",
         "budget": "滴滴估 ¥90–140／車；泡泡瑪特＆Olé 自由選購，晚餐鯨宴另列",
-        "note": "集美五個點的街道底圖與滴滴點保留在後頁。15:50 集美叫滴滴直達萬象城，依序逛 B2 泡泡瑪特（B204 鋪）→ 上 B1 逛 Olé（B125 鋪）→ 走 2F 空中連廊到二期 4 樓吃 18:00 鯨宴，順路不繞路！",
+        "note": "最後一個完整玩樂日！上午「八市老城早點 → 集美學村海上列車＋嘉庚建築＋石鼓路美食街」，下午無縫接軌「萬象城 B2 泡泡瑪特 → B1 Olé 伴手禮 → 二期 4F 鯨宴海鮮自助」華麗收官！",
         "stops": [
           {
             "num": 1,
@@ -1796,7 +2159,13 @@ window.TRIP_DATA = {
                 "url": "https://www.amap.com/place/B02500QSXL",
                 "kind": "amap"
               }
-            ]
+            ],
+            "tags": [
+              "在地早餐三寶",
+              "八市最後巡禮"
+            ],
+            "eat": "浮嶼大同鴨肉粥（必加鴨胗＋海蠣＋油條泡粥！）→ 步行吃賴厝埕扁食＋花生醬拌麵，道地廈門早晨天花板！",
+            "explore": "順路可最後補買一點八市新鮮水果或阿吉仔當日現烤糕點（記得肉類製品不可帶回臺灣）。"
           },
           {
             "num": 2,
@@ -1816,7 +2185,13 @@ window.TRIP_DATA = {
                 "url": "https://uri.amap.com/search?keyword=%E9%9B%86%E7%BE%8E%E5%8D%97%E8%96%B0%E6%A5%BC&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
                 "kind": "amap"
               }
-            ]
+            ],
+            "photo": "assets/img/real_d7_nanxun.webp",
+            "tags": [
+              "嘉庚建築",
+              "海上列車"
+            ],
+            "explore": "先去「十里長堤」拍地鐵 1 號線開進大海的《神隱少女》海上列車，再繞龍舟池北岸拍紅磚綠瓦「南薰樓」水面完美倒影！"
           },
           {
             "num": 3,
@@ -1829,7 +2204,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://www.amap.com/place/B0FFIRDH6U",
             "didiQuery": "陳先森沙茶麵",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "集美午餐",
+              "高CP值"
+            ],
+            "eat": "嘉庚路人氣名店「陳先森沙茶麵」，海鮮料給得大方又實惠，也可順便逛旁邊大社文創老街！",
+            "explore": "藏在集美老漁村裡的「大社村」有許多紅磚古厝咖啡館與文青塗鴉牆，超適合飯後散步 15 分鐘。"
           },
           {
             "num": 4,
@@ -1842,7 +2223,12 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E9%9B%86%E7%BE%8E%E5%98%89%E5%BA%9A%E5%85%AC%E5%9B%AD%20%E9%B3%8C%E5%9B%AD&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "集美嘉庚公园 鳌园",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "海濱石雕園",
+              "免費入園"
+            ],
+            "explore": "欣賞陳嘉庚先生紀念碑與精細閩南青石浮雕長廊，三面環海吹風散步超愜意（依長輩體力走精華外圈 60 分即可）。"
           },
           {
             "num": 5,
@@ -1855,7 +2241,14 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E7%B2%92%E7%B2%92%E9%A6%99%E8%82%89%E7%87%95%E7%9A%AE%E6%89%81%E9%A3%9F%E5%BA%97%20%E9%9B%86%E7%BE%8E%20%E7%9F%B3%E9%BC%93%E8%B7%AF116%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "粒粒香肉燕皮扁食店 集美 石鼓路116号",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d7_shigu_food.webp",
+            "tags": [
+              "學生美食街",
+              "銅板小吃"
+            ],
+            "eat": "石鼓路超好逛！除了「粒粒香肉燕皮扁食」，還推「奔水冬粉鴨」、現煎烤冷麵、手工車輪餅、章魚燒，四人分食超快樂！",
+            "explore": "集美大學生最愛的平價逛街夜市感街道，文具、潮襪、小飾品通通銅板價。"
           },
           {
             "num": 6,
@@ -1874,7 +2267,13 @@ window.TRIP_DATA = {
                 "url": "https://www.meituan.com/",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "必喝福建茶",
+              "石鼓路 60-1"
+            ],
+            "eat": "必點招牌「茉莉青烏龍（清爽茶香）」＋「鮮打芭樂冰茶（果香濃郁）」兩杯分喝剛剛好，喝完 15:50 叫車回島內萬象城！",
+            "explore": "逛街充電站，準備迎接晚上的萬象城盲盒＆海鮮自助大餐。"
           },
           {
             "num": 7,
@@ -1887,7 +2286,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%20%E5%8E%A6%E9%97%A8%E4%B8%87%E8%B1%A1%E5%9F%8EB2%E5%B1%82%20%E6%B9%96%E6%BB%A8%E4%B8%9C%E8%B7%AF99%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "泡泡玛特 厦门万象城B2层B204 湖滨东路99号",
-            "extraLinks": []
+            "extraLinks": [],
+            "photo": "assets/img/real_d7_popmart_real.webp",
+            "tags": [
+              "🎁 新加入必逛",
+              "盲盒潮玩"
+            ],
+            "explore": "萬象城一期 B2 層 B204 鋪！逛超齊全 LABUBU、MOLLY、DIMOO、SKULLPANDA 盲盒牆，與門口巨型公仔合照！"
           },
           {
             "num": 8,
@@ -1900,7 +2305,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://map.gaode.com/place/B0FFHKDAAG",
             "didiQuery": "Olé・萬象城 B1",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "伴手禮一站購",
+              "可帶回臺灣"
+            ],
+            "eat": "精選可帶回臺伴手禮：日光岩綠豆餡餅、白鷺花生酥、海苔脆片、福建名茶禮盒（全程避開含肉鬆/肉乾品項）。",
+            "explore": "從 B2 泡泡瑪特搭手扶梯直上 B1（B125 鋪）即達，一站式買齊給親友的高顏值伴手禮！"
           },
           {
             "num": 9,
@@ -1919,7 +2330,13 @@ window.TRIP_DATA = {
                 "url": "tel:+865925812118",
                 "kind": "phone"
               }
-            ]
+            ],
+            "tags": [
+              "壓軸海鮮大餐",
+              "吃到飽 120 分"
+            ],
+            "eat": "不限量現點現做：小青龍／藍龍蝦、鮮活生蠔、鐵板香煎鵝肝、牡丹蝦刺身、佛跳牆、哈根達斯＆精釀飲品！",
+            "explore": "記得 17:50 從一期 2F 走「漂浮的轉角」94.4m 網紅空中透明連廊直通二期 4 樓，吃飽滿載而歸！"
           }
         ]
       },
@@ -1934,8 +2351,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 38.0,
-            "y": 16.0,
+            "x": 38,
+            "y": 16,
             "color": "#9E4A31",
             "kind": "food",
             "label": "1  浮嶼大同鴨肉粥",
@@ -1944,8 +2361,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 15.0,
-            "y": 26.0,
+            "x": 15,
+            "y": 26,
             "color": "#9E4A31",
             "kind": "food",
             "label": "2  賴厝埕扁食",
@@ -1954,8 +2371,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 10.0,
-            "y": 16.0,
+            "x": 10,
+            "y": 16,
             "color": "#123733",
             "kind": "spot",
             "label": "3  八市／開元路",
@@ -1964,8 +2381,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 6.0,
-            "y": 12.0,
+            "x": 6,
+            "y": 12,
             "color": "#9E4A31",
             "kind": "food",
             "label": "4  糖巢零食",
@@ -1974,8 +2391,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "5",
-            "x": 28.0,
-            "y": 12.0,
+            "x": 28,
+            "y": 12,
             "color": "#255B82",
             "kind": "didi",
             "label": "5  上車往集美｜廈禾路・開禾路口外圍",
@@ -1985,15 +2402,15 @@ window.TRIP_DATA = {
         ],
         "routeDots": [
           {
-            "x": 32.0,
-            "y": 16.0
+            "x": 32,
+            "y": 16
           },
           {
-            "x": 18.0,
-            "y": 16.0
+            "x": 18,
+            "y": 16
           },
           {
-            "x": 10.0,
+            "x": 10,
             "y": 19.5
           },
           {
@@ -2001,24 +2418,24 @@ window.TRIP_DATA = {
             "y": 24.5
           },
           {
-            "x": 14.0,
-            "y": 23.0
+            "x": 14,
+            "y": 23
           },
           {
             "x": 9.5,
-            "y": 16.0
+            "y": 16
           },
           {
-            "x": 8.0,
+            "x": 8,
             "y": 13.5
           },
           {
-            "x": 15.0,
+            "x": 15,
             "y": 13.5
           },
           {
-            "x": 24.0,
-            "y": 12.0
+            "x": 24,
+            "y": 12
           }
         ],
         "extraLegend": [],
@@ -2061,8 +2478,8 @@ window.TRIP_DATA = {
           "pins": [
             {
               "num": "1",
-              "x": 22.0,
-              "y": 68.0,
+              "x": 22,
+              "y": 68,
               "color": "#123733",
               "kind": "spot",
               "label": "1",
@@ -2071,8 +2488,8 @@ window.TRIP_DATA = {
             },
             {
               "num": "2",
-              "x": 44.0,
-              "y": 65.0,
+              "x": 44,
+              "y": 65,
               "color": "#123733",
               "kind": "spot",
               "label": "2",
@@ -2081,8 +2498,8 @@ window.TRIP_DATA = {
             },
             {
               "num": "3",
-              "x": 57.0,
-              "y": 53.0,
+              "x": 57,
+              "y": 53,
               "color": "#123733",
               "kind": "spot",
               "label": "3",
@@ -2091,8 +2508,8 @@ window.TRIP_DATA = {
             },
             {
               "num": "4",
-              "x": 22.0,
-              "y": 25.0,
+              "x": 22,
+              "y": 25,
               "color": "#123733",
               "kind": "spot",
               "label": "4",
@@ -2101,8 +2518,8 @@ window.TRIP_DATA = {
             },
             {
               "num": "5",
-              "x": 20.0,
-              "y": 41.0,
+              "x": 20,
+              "y": 41,
               "color": "#123733",
               "kind": "spot",
               "label": "5",
@@ -2111,8 +2528,8 @@ window.TRIP_DATA = {
             },
             {
               "num": "上",
-              "x": 21.0,
-              "y": 46.0,
+              "x": 21,
+              "y": 46,
               "color": "#123733",
               "kind": "spot",
               "label": "上",
@@ -2122,7 +2539,7 @@ window.TRIP_DATA = {
             {
               "num": "下",
               "x": 12.5,
-              "y": 65.0,
+              "y": 65,
               "color": "#123733",
               "kind": "spot",
               "label": "下",
@@ -2257,7 +2674,7 @@ window.TRIP_DATA = {
         "slide": 26,
         "title": "五通搭船，金門飛回臺中",
         "budget": "廈門滴滴估 ¥45–80／車；金門計程車預留 NT$300／車",
-        "note": "回程 15:20 從金門起飛。目標 13:00 前到金門機場、14:00 前完成報到；船班以正式公告為準。",
+        "note": "返程別忘了海關檢疫規定：肉乾、肉鬆、肉粽、含肉糕餅一律不可帶回臺灣！金門水頭到尚義機場空檔剛好順吃金門廣東粥＋買貢糖伴手禮完美收尾！",
         "stops": [
           {
             "num": 1,
@@ -2270,7 +2687,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=1980%E7%83%A7%E8%82%89%E7%B2%BD%20%E4%B8%AD%E5%B1%B1%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "1980烧肉粽 中山路店",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "退房核對證件",
+              "最後早點"
+            ],
+            "eat": "早上退房前可於旅宿周邊買份熱花生湯＋油條、鮮肉包或瑞幸/霸王茶姬外帶咖啡暖暖胃！",
+            "explore": "再次逐一核對 4 人台胞證、身分證／健保卡（金門飛臺中用）、行動電源隨身不託運。"
           },
           {
             "num": 2,
@@ -2283,7 +2706,11 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%BA%94%E9%80%9A%E5%AE%A2%E8%BF%90%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "厦门五通客运码头",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "提早叫車"
+            ],
+            "explore": "週二早上略遇上班車潮，08:15 準時上車最安心，預留 30–50 分鐘抵達五通碼頭。"
           },
           {
             "num": 3,
@@ -2302,7 +2729,14 @@ window.TRIP_DATA = {
                 "url": "https://ticket.wujiangferry.com.tw/zh-TW/Home/",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "photo": "assets/img/real_d8_kinmen_ferry.webp",
+            "tags": [
+              "取票出境",
+              "碼頭免稅"
+            ],
+            "eat": "五通客運碼頭候船廳內有便利商店與伴手禮店（素餅、茶葉、鳳梨酥），最後補貨一次搞定。",
+            "explore": "提前 75 分到場取紙本船票、託運行李並通關，輕鬆候船不慌張。"
           },
           {
             "num": 4,
@@ -2315,7 +2749,12 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E9%87%91%E9%97%A8%E6%B8%AF%E6%97%85%E8%BF%90%E4%B8%AD%E5%BF%83&city=%E9%87%91%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "金门港旅运中心",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "小三通客輪",
+              "30 分航程"
+            ],
+            "explore": "30 分鐘平穩跨海回金門水頭碼頭，靠窗可再回望一眼廈門環島路天際線！"
           },
           {
             "num": 5,
@@ -2334,7 +2773,12 @@ window.TRIP_DATA = {
                 "url": "https://www.allen319.url.tw/custom_93940.html",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "入境檢疫",
+              "金門接駁"
+            ],
+            "explore": "過海關時再次確認無違禁農畜肉製品；出關後搭計程車赴金城鎮／尚義機場（約 15–25 分）。"
           },
           {
             "num": 6,
@@ -2347,7 +2791,13 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E9%87%91%E9%97%A8%E5%B0%9A%E4%B9%89%E6%9C%BA%E5%9C%BA&city=%E9%87%91%E9%97%A8&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "金门尚义机场",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "金門美食收尾",
+              "機場伴手禮"
+            ],
+            "eat": "11:30–13:30 充裕空檔！推薦順路吃碗金門招牌「廣東粥配油條」或「金門牛肉麵」，超滿足！",
+            "explore": "尚義機場航廈內可一站買齊：聖祖／陳金福金門貢糖、金門一條根貼布、金門高粱酒伴手禮！"
           },
           {
             "num": 7,
@@ -2366,7 +2816,11 @@ window.TRIP_DATA = {
                 "url": "https://www.mandarin-airlines.com/b2c/BookingNPurchase",
                 "kind": "ticket"
               }
-            ]
+            ],
+            "tags": [
+              "國內線報到"
+            ],
+            "explore": "華信航空起飛前 40–60 分完成報到與託運，確認登機口後在候機室整理八天滿滿美照！"
           },
           {
             "num": 8,
@@ -2379,7 +2833,11 @@ window.TRIP_DATA = {
             ],
             "amapUrl": "https://uri.amap.com/search?keyword=%E5%8F%B0%E4%B8%AD%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA&city=%E5%8F%B0%E4%B8%AD&view=map&src=minnan-travel&callnative=1",
             "didiQuery": "台中国际机场",
-            "extraLinks": []
+            "extraLinks": [],
+            "tags": [
+              "平安返抵臺中"
+            ],
+            "explore": "16:20 準時降落臺中清泉崗機場，圓滿結束豐富精彩的閩南八天七夜全家旅行！"
           }
         ]
       },
@@ -2394,8 +2852,8 @@ window.TRIP_DATA = {
         "pins": [
           {
             "num": "1",
-            "x": 69.0,
-            "y": 65.0,
+            "x": 69,
+            "y": 65,
             "color": "#255B82",
             "kind": "didi",
             "label": "1  鳥島旅宿｜上車",
@@ -2404,8 +2862,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "2",
-            "x": 79.0,
-            "y": 54.0,
+            "x": 79,
+            "y": 54,
             "color": "#255B82",
             "kind": "didi",
             "label": "2  五通客運碼頭｜下車",
@@ -2414,8 +2872,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "3",
-            "x": 84.0,
-            "y": 72.0,
+            "x": 84,
+            "y": 72,
             "color": "#255B82",
             "kind": "didi",
             "label": "3  金門水頭｜計程車",
@@ -2424,8 +2882,8 @@ window.TRIP_DATA = {
           },
           {
             "num": "4",
-            "x": 93.0,
-            "y": 66.0,
+            "x": 93,
+            "y": 66,
             "color": "#255B82",
             "kind": "didi",
             "label": "4  金門尚義｜機場下車",
@@ -2677,6 +3135,34 @@ window.TRIP_DATA = {
         "desc": "大元路 37 號（近八市與中山路）；廈門在地人最愛排隊糕餅伴手禮",
         "didiQuery": "阿吉仔吉治百货 大元路37号 厦门",
         "amapUrl": "https://uri.amap.com/search?keyword=%E9%98%BF%E5%90%89%E4%BB%94%20%E5%A4%A7%E5%85%83%E8%B7%AF37%E5%8F%B7%20%E5%8E%A6%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+      },
+      {
+        "tag": "必吃正餐＆大排檔",
+        "title": "2/25 晚餐・醉壹號海鮮大排檔（思北店）",
+        "desc": "思明北路第四市場 1-3 號，距蔦島僅 5 分車程！必點廈門煎蟹、蛋黃焗海蝦、沙茶海鮮鍋、烤鰻魚。",
+        "amapUrl": "https://uri.amap.com/search?keyword=%E9%86%89%E5%A3%B9%E5%8F%B7%E6%B5%B7%E9%B2%9C%E5%A4%A7%E6%8E%92%E6%A1%A3%20%E6%80%9D%E6%98%8E%E5%8C%97%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+        "didiQuery": "醉壹号海鲜大排档 思明北路第四市场店 厦门"
+      },
+      {
+        "tag": "Day 4 環島路＆夜遊",
+        "title": "環島路・音樂廣場（鵝卵石海灘）",
+        "desc": "曾厝垵西側車程 5 分／步行 12 分，椰林長椅吹海風聽街頭彈唱，可在此叫車回蔦島。",
+        "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%9F%B3%E4%B9%90%E5%B9%BF%E5%9C%BA%20%E7%8E%AF%E5%B2%9B%E5%8D%97%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+        "didiQuery": "厦门音乐广场 环岛南路"
+      },
+      {
+        "tag": "Day 6 植物園＆沙坡尾",
+        "title": "3/1 晚間・沙坡尾藝術西區（避風塢夜景）",
+        "desc": "演武大橋日落後步行 5 分即達，拍老漁船與雙子塔夜景、逛大學路文創店與吃晚餐。",
+        "amapUrl": "https://uri.amap.com/search?keyword=%E6%B2%99%E5%9D%A1%E5%B0%BE%E8%89%BA%E6%9C%AF%E8%A5%BF%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+        "didiQuery": "沙坡尾艺术西区 大学路 厦门"
+      },
+      {
+        "tag": "Day 2 南普陀＆貓街",
+        "title": "2/25 備選・頂澳仔貓街（南普陀步行 5 分）",
+        "desc": "若未約到廈大思明校區，步行 5 分即達超萌貓咪彩繪街與文青小店！",
+        "amapUrl": "https://uri.amap.com/search?keyword=%E9%A1%B6%E6%BE%B3%E4%BB%94%E7%8C%AB%E8%A1%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+        "didiQuery": "顶澳仔猫街 厦门"
       }
     ],
     "qrSlides": [
@@ -3023,7 +3509,7 @@ window.TRIP_DATA = {
           "x": 0.332,
           "y": 0.2153,
           "w": 0.4688,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#9F6B57",
           "url": "",
@@ -3034,7 +3520,7 @@ window.TRIP_DATA = {
           "x": 0.1688,
           "y": 0.7694,
           "w": 0.2188,
-          "sz": 18.0,
+          "sz": 18,
           "bold": false,
           "color": "#6D6B52",
           "url": "",
@@ -3045,7 +3531,7 @@ window.TRIP_DATA = {
           "x": 0.4547,
           "y": 0.7694,
           "w": 0.1836,
-          "sz": 18.0,
+          "sz": 18,
           "bold": false,
           "color": "#6D6B52",
           "url": "",
@@ -3056,7 +3542,7 @@ window.TRIP_DATA = {
           "x": 0.7516,
           "y": 0.7694,
           "w": 0.1781,
-          "sz": 18.0,
+          "sz": 18,
           "bold": false,
           "color": "#6D6B52",
           "url": "",
@@ -3067,7 +3553,7 @@ window.TRIP_DATA = {
           "x": 0.3445,
           "y": 0.9028,
           "w": 0.5,
-          "sz": 18.0,
+          "sz": 18,
           "bold": false,
           "color": "#9F6B57",
           "url": "",
@@ -3189,7 +3675,7 @@ window.TRIP_DATA = {
           "x": 0.3469,
           "y": 0.2819,
           "w": 0.6062,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -3244,7 +3730,7 @@ window.TRIP_DATA = {
           "x": 0.3469,
           "y": 0.4347,
           "w": 0.6062,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -3299,7 +3785,7 @@ window.TRIP_DATA = {
           "x": 0.3469,
           "y": 0.5875,
           "w": 0.6062,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -3321,7 +3807,7 @@ window.TRIP_DATA = {
           "x": 0.1281,
           "y": 0.6972,
           "w": 0.132,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3332,7 +3818,7 @@ window.TRIP_DATA = {
           "x": 0.1281,
           "y": 0.7847,
           "w": 0.132,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3354,7 +3840,7 @@ window.TRIP_DATA = {
           "x": 0.0453,
           "y": 0.8917,
           "w": 0.9062,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -3451,7 +3937,7 @@ window.TRIP_DATA = {
           "x": 0.1484,
           "y": 0.2264,
           "w": 0.3359,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -3462,7 +3948,7 @@ window.TRIP_DATA = {
           "x": 0.6234,
           "y": 0.2264,
           "w": 0.3281,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -3550,7 +4036,7 @@ window.TRIP_DATA = {
           "x": 0.3484,
           "y": 0.4722,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -3561,7 +4047,7 @@ window.TRIP_DATA = {
           "x": 0.5383,
           "y": 0.4722,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -3572,7 +4058,7 @@ window.TRIP_DATA = {
           "x": 0.7445,
           "y": 0.4722,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -3594,7 +4080,7 @@ window.TRIP_DATA = {
           "x": 0.3484,
           "y": 0.55,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -3605,7 +4091,7 @@ window.TRIP_DATA = {
           "x": 0.5383,
           "y": 0.55,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -3616,7 +4102,7 @@ window.TRIP_DATA = {
           "x": 0.7445,
           "y": 0.55,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -3638,7 +4124,7 @@ window.TRIP_DATA = {
           "x": 0.3484,
           "y": 0.6278,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -3649,7 +4135,7 @@ window.TRIP_DATA = {
           "x": 0.5383,
           "y": 0.6278,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -3660,7 +4146,7 @@ window.TRIP_DATA = {
           "x": 0.7445,
           "y": 0.6278,
           "w": 0.168,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -3768,7 +4254,7 @@ window.TRIP_DATA = {
           "x": 0.0445,
           "y": 0.1972,
           "w": 0.2055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3779,7 +4265,7 @@ window.TRIP_DATA = {
           "x": 0.7641,
           "y": 0.2028,
           "w": 0.2055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3790,7 +4276,7 @@ window.TRIP_DATA = {
           "x": 0.2844,
           "y": 0.2056,
           "w": 0.2055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3889,7 +4375,7 @@ window.TRIP_DATA = {
           "x": 0.2844,
           "y": 0.5583,
           "w": 0.2055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3900,7 +4386,7 @@ window.TRIP_DATA = {
           "x": 0.0445,
           "y": 0.5722,
           "w": 0.2055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3911,7 +4397,7 @@ window.TRIP_DATA = {
           "x": 0.5242,
           "y": 0.5736,
           "w": 0.2055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -3922,7 +4408,7 @@ window.TRIP_DATA = {
           "x": 0.7641,
           "y": 0.5667,
           "w": 0.2055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -4139,7 +4625,7 @@ window.TRIP_DATA = {
           "x": 0.3002,
           "y": 0.3223,
           "w": 0.1367,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -4161,7 +4647,7 @@ window.TRIP_DATA = {
           "x": 0.0912,
           "y": 0.4377,
           "w": 0.1367,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -4172,7 +4658,7 @@ window.TRIP_DATA = {
           "x": 0.2961,
           "y": 0.5686,
           "w": 0.1367,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -4459,7 +4945,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4470,7 +4956,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4481,7 +4967,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4492,7 +4978,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4503,7 +4989,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4514,7 +5000,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4525,7 +5011,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4536,7 +5022,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4657,7 +5143,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.7833,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4668,7 +5154,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4679,7 +5165,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4690,7 +5176,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -4701,7 +5187,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.8347,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4712,7 +5198,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4723,7 +5209,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4734,7 +5220,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#AB6756",
           "url": "",
@@ -4756,7 +5242,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -4913,7 +5399,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -4924,7 +5410,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E9%97%A8%E9%B9%AD%E6%B1%9F%E9%81%93%20%E4%B8%AD%E5%B1%B1%E8%B7%AF%E5%8F%A3&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&type=walk",
@@ -4946,7 +5432,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E6%9C%B1%E5%AF%8C%E8%B4%B5%E7%81%AB%E9%94%85%20%E8%80%81%E8%99%8E%E5%9F%8E%E5%BA%97&type=walk",
@@ -4957,7 +5443,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%B9%AD%E6%B1%9F%E9%81%93%20%E4%B8%AD%E5%B1%B1%E8%B7%AF%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -5001,7 +5487,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E9%97%A8%E9%B9%AD%E6%B1%9F%E9%81%93%20%E4%B8%AD%E5%B1%B1%E8%B7%AF%E5%8F%A3&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&type=walk",
@@ -5012,7 +5498,7 @@ window.TRIP_DATA = {
           "x": 0.3531,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E6%9C%B1%E5%AF%8C%E8%B4%B5%E7%81%AB%E9%94%85%20%E8%80%81%E8%99%8E%E5%9F%8E%E5%BA%97&type=walk",
@@ -5023,7 +5509,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -5282,7 +5768,7 @@ window.TRIP_DATA = {
           "x": 0.0453,
           "y": 0.8917,
           "w": 0.9047,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -5434,7 +5920,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -5445,7 +5931,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -5456,7 +5942,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -5467,7 +5953,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -5478,7 +5964,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#99824D",
           "url": "",
@@ -5489,7 +5975,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#99824D",
           "url": "",
@@ -5500,7 +5986,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#99824D",
           "url": "",
@@ -5511,7 +5997,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#99824D",
           "url": "",
@@ -5610,7 +6096,7 @@ window.TRIP_DATA = {
           "x": 0.3969,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -5621,7 +6107,7 @@ window.TRIP_DATA = {
           "x": 0.0453,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -5632,7 +6118,7 @@ window.TRIP_DATA = {
           "x": 0.7484,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -5643,7 +6129,7 @@ window.TRIP_DATA = {
           "x": 0.3969,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#99824D",
           "url": "",
@@ -5654,7 +6140,7 @@ window.TRIP_DATA = {
           "x": 0.0453,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#99824D",
           "url": "",
@@ -5665,7 +6151,7 @@ window.TRIP_DATA = {
           "x": 0.7484,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#99824D",
           "url": "",
@@ -5687,7 +6173,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -5823,7 +6309,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -5834,7 +6320,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6%E8%AE%BF%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E6%80%9D%E6%98%8E%E6%A0%A1%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -5845,7 +6331,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E5%9B%9B%E9%87%8C%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E6%B9%96%E6%BB%A8%E5%9B%9B%E9%87%8C%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -5856,7 +6342,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E5%B1%BF%E8%A7%81%E9%97%BD%E5%8D%97%20%E6%97%B6%E5%85%89%E5%B9%BB%E5%A2%83%20%E4%B8%9C%E6%B8%A1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -5878,7 +6364,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.4486,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%B1%BF%E8%A7%81%E9%97%BD%E5%8D%97%20%E6%97%B6%E5%85%89%E5%B9%BB%E5%A2%83%20%E4%B8%9C%E6%B8%A1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -5933,7 +6419,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7931,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -5944,7 +6430,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -6146,7 +6632,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6157,7 +6643,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6168,7 +6654,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6179,7 +6665,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6190,7 +6676,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6201,7 +6687,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6212,7 +6698,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6223,7 +6709,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6322,7 +6808,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.7833,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6333,7 +6819,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6344,7 +6830,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6355,7 +6841,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -6366,7 +6852,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.8347,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6377,7 +6863,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6388,7 +6874,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6399,7 +6885,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#7B6982",
           "url": "",
@@ -6443,7 +6929,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -6606,7 +7092,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%20%E6%96%B0%E5%8D%8E%E5%8C%97%E8%B7%AF&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -6617,7 +7103,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%20%E6%96%B0%E5%8D%8E%E5%8C%97%E8%B7%AF&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E5%A4%A7%E5%BC%80%E5%85%83%E5%AF%BA&type=walk",
@@ -6650,7 +7136,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E5%A4%A7%E5%BC%80%E5%85%83%E5%AF%BA&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83&type=walk",
@@ -6716,7 +7202,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E6%B3%89%E5%BA%9C%E5%B0%8F%E8%A5%BF%E5%9F%95&type=walk",
@@ -6749,7 +7235,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.4486,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E5%85%AB%E8%8A%B3%E6%9E%97%E6%B3%89%E5%B7%9E%E8%8F%9C%E9%A6%86%20%E8%A5%BF%E8%A1%97%E5%BA%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -6760,7 +7246,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.5083,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E5%90%B4%E6%B0%8F%E6%89%8B%E5%B7%A5%E9%BA%BB%E7%B3%8D%20%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -6771,7 +7257,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.5681,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E8%B0%A2%E8%AE%B0%E8%80%81%E5%91%B3%E9%81%93%E5%9B%9B%E6%9E%9C%E5%86%B0%20%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -6782,7 +7268,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.6278,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E6%B3%89%E5%BA%9C%E5%B0%8F%E8%A5%BF%E5%9F%95&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E9%92%9F%E6%A5%BC&type=walk",
@@ -6793,7 +7279,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.6875,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E9%92%9F%E6%A5%BC&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E4%B8%9C%E8%A1%97%20%E4%BE%AF%E9%98%BF%E5%A9%86%E7%83%A7%E8%82%89%E7%B2%BD&type=walk",
@@ -6804,7 +7290,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%20%E6%96%B0%E5%8D%8E%E5%8C%97%E8%B7%AF&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E5%A4%A7%E5%BC%80%E5%85%83%E5%AF%BA&type=walk",
@@ -6815,7 +7301,7 @@ window.TRIP_DATA = {
           "x": 0.3531,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E5%A4%A7%E5%BC%80%E5%85%83%E5%AF%BA&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83&type=walk",
@@ -6826,7 +7312,7 @@ window.TRIP_DATA = {
           "x": 0.6656,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E8%A5%BF%E8%A1%97%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E6%B3%89%E5%BA%9C%E5%B0%8F%E8%A5%BF%E5%9F%95&type=walk",
@@ -6837,7 +7323,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8222,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E6%B3%89%E5%BA%9C%E5%B0%8F%E8%A5%BF%E5%9F%95&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E9%92%9F%E6%A5%BC&type=walk",
@@ -6848,7 +7334,7 @@ window.TRIP_DATA = {
           "x": 0.3531,
           "y": 0.8222,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E9%92%9F%E6%A5%BC&to%5Bname%5D=%E6%B3%89%E5%B7%9E%20%E6%B3%89%E5%B7%9E%E4%B8%9C%E8%A1%97%20%E4%BE%AF%E9%98%BF%E5%A9%86%E7%83%A7%E8%82%89%E7%B2%BD&type=walk",
@@ -6859,7 +7345,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -7050,7 +7536,7 @@ window.TRIP_DATA = {
           "x": 0.1694,
           "y": 0.2663,
           "w": 0.1055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E5%A4%A7%E5%BC%80%E5%85%83%E5%AF%BA&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -7138,7 +7624,7 @@ window.TRIP_DATA = {
           "x": 0.4085,
           "y": 0.6216,
           "w": 0.0898,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E9%92%9F%E6%A5%BC&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -7392,7 +7878,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7403,7 +7889,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7414,7 +7900,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7425,7 +7911,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7436,7 +7922,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7447,7 +7933,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7458,7 +7944,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7469,7 +7955,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7579,7 +8065,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.7833,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7590,7 +8076,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7601,7 +8087,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7612,7 +8098,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -7623,7 +8109,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.8347,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7634,7 +8120,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7645,7 +8131,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7656,7 +8142,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#5D9694",
           "url": "",
@@ -7678,7 +8164,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -7835,7 +8321,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%BB%84%E5%8E%9D%E6%B5%B7%E6%BB%A9%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -7846,7 +8332,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%BB%84%E5%8E%9D%E6%B5%B7%E6%BB%A9&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -7857,7 +8343,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E6%BA%AA%E5%A4%B4%E4%B8%8B&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -7868,7 +8354,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E6%9B%BE%E5%8E%9D%E5%9E%B5&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -7879,7 +8365,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.4486,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E4%BA%9A%E5%BF%A0%E5%B0%8F%E5%90%83%20%E6%9B%BE%E5%8E%9D%E5%9E%B5&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -7890,7 +8376,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.5083,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E6%9B%BE%E5%8E%9D%E5%9E%B5%E5%85%AC%E4%BA%A4%E7%AB%99&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -7967,7 +8453,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7931,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -7978,7 +8464,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -8113,7 +8599,7 @@ window.TRIP_DATA = {
           "x": 0.1039,
           "y": 0.2403,
           "w": 0.2969,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -8146,7 +8632,7 @@ window.TRIP_DATA = {
           "x": 0.1039,
           "y": 0.3597,
           "w": 0.2969,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -8179,7 +8665,7 @@ window.TRIP_DATA = {
           "x": 0.1039,
           "y": 0.4792,
           "w": 0.2969,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -8212,7 +8698,7 @@ window.TRIP_DATA = {
           "x": 0.1039,
           "y": 0.5986,
           "w": 0.2969,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -8245,7 +8731,7 @@ window.TRIP_DATA = {
           "x": 0.1039,
           "y": 0.7181,
           "w": 0.2969,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -8278,7 +8764,7 @@ window.TRIP_DATA = {
           "x": 0.0469,
           "y": 0.8625,
           "w": 0.8984,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -8420,7 +8906,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8431,7 +8917,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8442,7 +8928,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8453,7 +8939,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8464,7 +8950,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8475,7 +8961,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8486,7 +8972,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8497,7 +8983,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8607,7 +9093,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.7833,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8618,7 +9104,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8629,7 +9115,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8640,7 +9126,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -8651,7 +9137,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.8347,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8662,7 +9148,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8673,7 +9159,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8684,7 +9170,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A78052",
           "url": "",
@@ -8695,7 +9181,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -8840,7 +9326,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E8%8C%91%E5%B2%9B%E6%B5%B7%E6%99%AF%E6%BD%AE%E5%AE%BF%20%E9%B9%AD%E6%B1%9F%E9%81%9352-1%E5%8F%B7&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -8851,7 +9337,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4%20%E4%B8%8A%E8%A7%82%E6%99%AF%E5%8F%B0&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -8862,7 +9348,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8D%97%E9%9D%96%E8%A3%95%E6%98%8C%E6%A5%BC&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -8873,7 +9359,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8D%97%E9%9D%96%E5%A1%94%E4%B8%8B%E6%9D%91&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -8884,7 +9370,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.4486,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1",
@@ -8950,7 +9436,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7931,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -8961,7 +9447,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -9169,7 +9655,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -9180,7 +9666,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -9191,7 +9677,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -9202,7 +9688,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -9213,7 +9699,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#77915D",
           "url": "",
@@ -9224,7 +9710,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#77915D",
           "url": "",
@@ -9235,7 +9721,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#77915D",
           "url": "",
@@ -9246,7 +9732,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#77915D",
           "url": "",
@@ -9334,7 +9820,7 @@ window.TRIP_DATA = {
           "x": 0.3969,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -9345,7 +9831,7 @@ window.TRIP_DATA = {
           "x": 0.0453,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -9356,7 +9842,7 @@ window.TRIP_DATA = {
           "x": 0.7484,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -9367,7 +9853,7 @@ window.TRIP_DATA = {
           "x": 0.3969,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#77915D",
           "url": "",
@@ -9378,7 +9864,7 @@ window.TRIP_DATA = {
           "x": 0.0453,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#77915D",
           "url": "",
@@ -9389,7 +9875,7 @@ window.TRIP_DATA = {
           "x": 0.7484,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#77915D",
           "url": "",
@@ -9411,7 +9897,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -9553,7 +10039,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E5%A4%A7%E4%B8%AD%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -9564,7 +10050,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%E8%A5%BF%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -9575,7 +10061,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E5%A4%9A%E8%82%89%E6%A4%8D%E7%89%A9%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -9586,7 +10072,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%92%9F%E9%BC%93%E7%B4%A2%E9%81%93%E5%94%AE%E7%A5%A8%E5%A4%84&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -9597,7 +10083,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.4486,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E6%BC%94%E6%AD%A6%E5%A4%A7%E6%A1%A5%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -9608,7 +10094,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.5083,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E4%B8%96%E8%8C%82%E6%B5%B7%E5%B3%A1%E5%A4%A7%E5%8E%A6%20%E6%BC%94%E6%AD%A6%E8%A5%BF%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -9685,7 +10171,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7931,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -9696,7 +10182,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -10075,7 +10561,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10086,7 +10572,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10097,7 +10583,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10108,7 +10594,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10119,7 +10605,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10130,7 +10616,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10141,7 +10627,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10152,7 +10638,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10273,7 +10759,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.7833,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10284,7 +10770,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10295,7 +10781,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10306,7 +10792,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -10317,7 +10803,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.8347,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10328,7 +10814,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10339,7 +10825,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10350,7 +10836,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#A87850",
           "url": "",
@@ -10383,7 +10869,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -11197,7 +11683,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E6%B5%AE%E5%B1%BF%E5%A4%A7%E5%90%8C%E9%B8%AD%E8%82%89%E7%B2%A5%20%E5%8E%A6%E7%A6%BE%E8%B7%AF174%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -11230,7 +11716,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E9%97%A8%E7%AC%AC%E5%85%AB%E5%B8%82%E5%9C%BA%20%E5%BC%80%E5%85%83%E8%B7%AF&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E8%B3%B4%E5%8E%9D%E5%9F%95%E6%89%81%E9%A3%9F&type=walk",
@@ -11274,7 +11760,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E6%B5%AE%E5%B1%BF%E5%A4%A7%E5%90%8C%E9%B8%AD%E8%82%89%E7%B2%A5%20%E5%8E%A6%E7%A6%BE%E8%B7%AF174%E5%8F%B7&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E9%97%A8%E7%AC%AC%E5%85%AB%E5%B8%82%E5%9C%BA%20%E5%BC%80%E5%85%83%E8%B7%AF&type=walk",
@@ -11285,7 +11771,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E8%B3%B4%E5%8E%9D%E5%9F%95%E6%89%81%E9%A3%9F&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&type=walk",
@@ -11296,7 +11782,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.4486,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E7%A6%BE%E8%B7%AF%20%E5%BC%80%E7%A6%BE%E8%B7%AF%E5%8F%A3%20%E5%8E%A6%E9%97%A8&type=walk",
@@ -11307,7 +11793,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E6%B5%AE%E5%B1%BF%E5%A4%A7%E5%90%8C%E9%B8%AD%E8%82%89%E7%B2%A5%20%E5%8E%A6%E7%A6%BE%E8%B7%AF174%E5%8F%B7&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E9%97%A8%E7%AC%AC%E5%85%AB%E5%B8%82%E5%9C%BA%20%E5%BC%80%E5%85%83%E8%B7%AF&type=walk",
@@ -11318,7 +11804,7 @@ window.TRIP_DATA = {
           "x": 0.3531,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E9%97%A8%E7%AC%AC%E5%85%AB%E5%B8%82%E5%9C%BA%20%E5%BC%80%E5%85%83%E8%B7%AF&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E8%B3%B4%E5%8E%9D%E5%9F%95%E6%89%81%E9%A3%9F&type=walk",
@@ -11329,7 +11815,7 @@ window.TRIP_DATA = {
           "x": 0.6656,
           "y": 0.7861,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E8%B3%B4%E5%8E%9D%E5%9F%95%E6%89%81%E9%A3%9F&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&type=walk",
@@ -11340,7 +11826,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8222,
           "w": 0.3086,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/dir?from%5Bname%5D=%E5%BB%88%E9%96%80%20%E7%B3%96%E5%B7%A2%E9%9B%B6%E9%A3%9F%20%E5%85%AB%E5%B8%82%E5%BA%97%20%E5%BC%80%E5%85%83%E8%B7%AF145%E5%8F%B7&to%5Bname%5D=%E5%BB%88%E9%96%80%20%E5%8E%A6%E7%A6%BE%E8%B7%AF%20%E5%BC%80%E7%A6%BE%E8%B7%AF%E5%8F%A3%20%E5%8E%A6%E9%97%A8&type=walk",
@@ -11351,7 +11837,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -11559,7 +12045,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4111,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11570,7 +12056,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4056,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11581,7 +12067,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4208,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11592,7 +12078,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4278,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11603,7 +12089,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.4625,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11614,7 +12100,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.4569,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11625,7 +12111,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.4722,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11636,7 +12122,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.4792,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11746,7 +12232,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.7833,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11757,7 +12243,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.775,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11768,7 +12254,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.7931,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11779,7 +12265,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.7903,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5C6256",
           "url": "",
@@ -11790,7 +12276,7 @@ window.TRIP_DATA = {
           "x": 0.0266,
           "y": 0.8347,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11801,7 +12287,7 @@ window.TRIP_DATA = {
           "x": 0.5156,
           "y": 0.8264,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11812,7 +12298,7 @@ window.TRIP_DATA = {
           "x": 0.2711,
           "y": 0.8444,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11823,7 +12309,7 @@ window.TRIP_DATA = {
           "x": 0.7602,
           "y": 0.8417,
           "w": 0.2062,
-          "sz": 12.0,
+          "sz": 12,
           "bold": true,
           "color": "#688C9F",
           "url": "",
@@ -11856,7 +12342,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.9403,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#6E6556",
           "url": "",
@@ -12001,7 +12487,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2097,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E8%8C%91%E5%B2%9B%E6%B5%B7%E6%99%AF%E6%BD%AE%E5%AE%BF%20%E9%B9%AD%E6%B1%9F%E9%81%9352-1%E5%8F%B7&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -12012,7 +12498,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.2694,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%BA%94%E9%80%9A%E5%AE%A2%E8%BF%90%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -12023,7 +12509,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3292,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E9%87%91%E9%97%A8%E6%B0%B4%E5%A4%B4%E7%A0%81%E5%A4%B4&city=%E9%87%91%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -12034,7 +12520,7 @@ window.TRIP_DATA = {
           "x": 0.6406,
           "y": 0.3889,
           "w": 0.3164,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#255B82",
           "url": "https://uri.amap.com/search?keyword=%E9%87%91%E9%97%A8%E5%B0%9A%E4%B9%89%E6%9C%BA%E5%9C%BA&city=%E9%87%91%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -12089,7 +12575,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.7931,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -12100,7 +12586,7 @@ window.TRIP_DATA = {
           "x": 0.0406,
           "y": 0.8597,
           "w": 0.9141,
-          "sz": 12.0,
+          "sz": 12,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -12334,7 +12820,7 @@ window.TRIP_DATA = {
           "x": 0.0484,
           "y": 0.2722,
           "w": 0.4414,
-          "sz": 27.0,
+          "sz": 27,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -12345,7 +12831,7 @@ window.TRIP_DATA = {
           "x": 0.0492,
           "y": 0.3653,
           "w": 0.8828,
-          "sz": 18.0,
+          "sz": 18,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -12356,7 +12842,7 @@ window.TRIP_DATA = {
           "x": 0.0484,
           "y": 0.4681,
           "w": 0.5859,
-          "sz": 27.0,
+          "sz": 27,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -12411,7 +12897,7 @@ window.TRIP_DATA = {
           "x": 0.0484,
           "y": 0.7194,
           "w": 0.2852,
-          "sz": 27.0,
+          "sz": 27,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -12422,7 +12908,7 @@ window.TRIP_DATA = {
           "x": 0.3594,
           "y": 0.7194,
           "w": 0.2852,
-          "sz": 27.0,
+          "sz": 27,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -12433,7 +12919,7 @@ window.TRIP_DATA = {
           "x": 0.6703,
           "y": 0.7194,
           "w": 0.2852,
-          "sz": 27.0,
+          "sz": 27,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -12467,7 +12953,7 @@ window.TRIP_DATA = {
           "x": 0.0977,
           "y": 0.2625,
           "w": 0.5555,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -12489,7 +12975,7 @@ window.TRIP_DATA = {
           "x": 0.0977,
           "y": 0.3875,
           "w": 0.5555,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -12511,7 +12997,7 @@ window.TRIP_DATA = {
           "x": 0.0977,
           "y": 0.5125,
           "w": 0.5555,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -12555,7 +13041,7 @@ window.TRIP_DATA = {
           "x": 0.2023,
           "y": 0.6958,
           "w": 0.3336,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E4%B9%8C%E7%B3%96%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E6%B0%91%E6%97%8F%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -12566,7 +13052,7 @@ window.TRIP_DATA = {
           "x": 0.543,
           "y": 0.6958,
           "w": 0.3898,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%AE%B6%E9%97%BD%E5%8D%97%E8%8F%9C%20%E7%8E%AF%E5%B2%9B%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -12588,7 +13074,7 @@ window.TRIP_DATA = {
           "x": 0.0484,
           "y": 0.8694,
           "w": 0.9055,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13256,7 +13742,7 @@ window.TRIP_DATA = {
           "x": 0.268,
           "y": 0.3514,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13267,7 +13753,7 @@ window.TRIP_DATA = {
           "x": 0.4422,
           "y": 0.3514,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13278,7 +13764,7 @@ window.TRIP_DATA = {
           "x": 0.6117,
           "y": 0.3514,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13289,7 +13775,7 @@ window.TRIP_DATA = {
           "x": 0.7969,
           "y": 0.3514,
           "w": 0.1555,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13311,7 +13797,7 @@ window.TRIP_DATA = {
           "x": 0.268,
           "y": 0.4319,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13322,7 +13808,7 @@ window.TRIP_DATA = {
           "x": 0.4422,
           "y": 0.4319,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13333,7 +13819,7 @@ window.TRIP_DATA = {
           "x": 0.6117,
           "y": 0.4319,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13344,7 +13830,7 @@ window.TRIP_DATA = {
           "x": 0.7969,
           "y": 0.4319,
           "w": 0.1555,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13366,7 +13852,7 @@ window.TRIP_DATA = {
           "x": 0.268,
           "y": 0.5125,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13377,7 +13863,7 @@ window.TRIP_DATA = {
           "x": 0.4422,
           "y": 0.5125,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13388,7 +13874,7 @@ window.TRIP_DATA = {
           "x": 0.6117,
           "y": 0.5125,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": false,
           "color": "#563C34",
           "url": "",
@@ -13399,7 +13885,7 @@ window.TRIP_DATA = {
           "x": 0.7969,
           "y": 0.5125,
           "w": 0.1555,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13421,7 +13907,7 @@ window.TRIP_DATA = {
           "x": 0.268,
           "y": 0.5931,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13432,7 +13918,7 @@ window.TRIP_DATA = {
           "x": 0.4422,
           "y": 0.5931,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13443,7 +13929,7 @@ window.TRIP_DATA = {
           "x": 0.6117,
           "y": 0.5931,
           "w": 0.1664,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13454,7 +13940,7 @@ window.TRIP_DATA = {
           "x": 0.7969,
           "y": 0.5931,
           "w": 0.1555,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13465,7 +13951,7 @@ window.TRIP_DATA = {
           "x": 0.0555,
           "y": 0.7111,
           "w": 0.8797,
-          "sz": 24.0,
+          "sz": 24,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13476,7 +13962,7 @@ window.TRIP_DATA = {
           "x": 0.0477,
           "y": 0.8097,
           "w": 0.8984,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -13547,7 +14033,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.2306,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13580,7 +14066,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.2958,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13613,7 +14099,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.3611,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13635,7 +14121,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.4264,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13668,7 +14154,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.4917,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13701,7 +14187,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.5569,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13734,7 +14220,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.6222,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13767,7 +14253,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.6875,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -13789,7 +14275,7 @@ window.TRIP_DATA = {
           "x": 0.0844,
           "y": 0.7528,
           "w": 0.2664,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -14528,7 +15014,7 @@ window.TRIP_DATA = {
           "x": 0.043,
           "y": 0.225,
           "w": 0.9141,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "https://huodong.ctrip.com/ottd-activity/dest/t56857059.html",
@@ -14539,7 +15025,7 @@ window.TRIP_DATA = {
           "x": 0.043,
           "y": 0.2889,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#5B6558",
           "url": "https://huodong.ctrip.com/ottd-activity/dest/t48781966.html",
@@ -14594,7 +15080,7 @@ window.TRIP_DATA = {
           "x": 0.043,
           "y": 0.6472,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -14605,7 +15091,7 @@ window.TRIP_DATA = {
           "x": 0.043,
           "y": 0.7375,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -14854,7 +15340,7 @@ window.TRIP_DATA = {
           "x": 0.0539,
           "y": 0.2333,
           "w": 0.193,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -14865,7 +15351,7 @@ window.TRIP_DATA = {
           "x": 0.2461,
           "y": 0.2278,
           "w": 0.4641,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -14876,7 +15362,7 @@ window.TRIP_DATA = {
           "x": 0.7211,
           "y": 0.2333,
           "w": 0.0711,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/place/B025003Z7S",
@@ -14887,7 +15373,7 @@ window.TRIP_DATA = {
           "x": 0.8094,
           "y": 0.2333,
           "w": 0.1344,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://meishi.meituan.com/i/",
@@ -14920,7 +15406,7 @@ window.TRIP_DATA = {
           "x": 0.0539,
           "y": 0.3528,
           "w": 0.193,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -14931,7 +15417,7 @@ window.TRIP_DATA = {
           "x": 0.2461,
           "y": 0.3472,
           "w": 0.4641,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -14942,7 +15428,7 @@ window.TRIP_DATA = {
           "x": 0.7211,
           "y": 0.3528,
           "w": 0.0711,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E8%80%81%E5%A1%9E%E5%92%96%E5%95%A1%20%E4%B8%AD%E5%8D%8E%E5%9F%8E%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -14953,7 +15439,7 @@ window.TRIP_DATA = {
           "x": 0.8094,
           "y": 0.3528,
           "w": 0.1344,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://meishi.meituan.com/i/",
@@ -14986,7 +15472,7 @@ window.TRIP_DATA = {
           "x": 0.0539,
           "y": 0.4722,
           "w": 0.193,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -14997,7 +15483,7 @@ window.TRIP_DATA = {
           "x": 0.2461,
           "y": 0.4667,
           "w": 0.4641,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -15008,7 +15494,7 @@ window.TRIP_DATA = {
           "x": 0.7211,
           "y": 0.4722,
           "w": 0.0711,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E5%85%AB%E5%A9%86%E5%A9%86%E7%83%A7%E4%BB%99%E8%8D%89%20%E6%9B%BE%E5%8E%9D%E5%9E%B5%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -15019,7 +15505,7 @@ window.TRIP_DATA = {
           "x": 0.8094,
           "y": 0.4722,
           "w": 0.1344,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://meishi.meituan.com/i/",
@@ -15052,7 +15538,7 @@ window.TRIP_DATA = {
           "x": 0.0539,
           "y": 0.5917,
           "w": 0.193,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -15063,7 +15549,7 @@ window.TRIP_DATA = {
           "x": 0.2461,
           "y": 0.5861,
           "w": 0.4641,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -15074,7 +15560,7 @@ window.TRIP_DATA = {
           "x": 0.7211,
           "y": 0.5917,
           "w": 0.0711,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://www.amap.com/place/B0FFH0HF4Q",
@@ -15085,7 +15571,7 @@ window.TRIP_DATA = {
           "x": 0.8094,
           "y": 0.5917,
           "w": 0.1344,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://meishi.meituan.com/i/",
@@ -15118,7 +15604,7 @@ window.TRIP_DATA = {
           "x": 0.0539,
           "y": 0.7111,
           "w": 0.193,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "",
@@ -15129,7 +15615,7 @@ window.TRIP_DATA = {
           "x": 0.2461,
           "y": 0.7056,
           "w": 0.4641,
-          "sz": 18.0,
+          "sz": 18,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -15140,7 +15626,7 @@ window.TRIP_DATA = {
           "x": 0.7211,
           "y": 0.7111,
           "w": 0.0711,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "https://uri.amap.com/search?keyword=%E4%B8%80%E6%A0%91%E4%B8%80%E5%8F%B6%20%E7%A6%8F%E5%BB%BA%E8%8C%B6%E6%A1%A3%20%E9%9B%86%E7%BE%8E%20%E7%9F%B3%E9%BC%93%E8%B7%AF60-1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
@@ -15151,7 +15637,7 @@ window.TRIP_DATA = {
           "x": 0.8094,
           "y": 0.7111,
           "w": 0.1344,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#A46450",
           "url": "https://meishi.meituan.com/i/",
@@ -15184,7 +15670,7 @@ window.TRIP_DATA = {
           "x": 0.0445,
           "y": 0.8444,
           "w": 0.9062,
-          "sz": 15.0,
+          "sz": 15,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -15310,7 +15796,7 @@ window.TRIP_DATA = {
           "x": 0.043,
           "y": 0.6542,
           "w": 0.9141,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -15368,7 +15854,7 @@ window.TRIP_DATA = {
           "x": 0.0453,
           "y": 0.5431,
           "w": 0.4633,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -15807,7 +16293,7 @@ window.TRIP_DATA = {
           "x": 0.1664,
           "y": 0.2514,
           "w": 0.7734,
-          "sz": 21.0,
+          "sz": 21,
           "bold": true,
           "color": "#563C34",
           "url": "",
@@ -16001,7 +16487,7 @@ window.TRIP_DATA = {
           "x": 0.4203,
           "y": 0.2347,
           "w": 0.5312,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -16023,7 +16509,7 @@ window.TRIP_DATA = {
           "x": 0.4203,
           "y": 0.3403,
           "w": 0.5312,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -16045,7 +16531,7 @@ window.TRIP_DATA = {
           "x": 0.4203,
           "y": 0.4458,
           "w": 0.5312,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -16067,7 +16553,7 @@ window.TRIP_DATA = {
           "x": 0.4203,
           "y": 0.5514,
           "w": 0.5312,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -16089,7 +16575,7 @@ window.TRIP_DATA = {
           "x": 0.4203,
           "y": 0.6569,
           "w": 0.5312,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -16111,7 +16597,7 @@ window.TRIP_DATA = {
           "x": 0.4203,
           "y": 0.7625,
           "w": 0.5312,
-          "sz": 15.0,
+          "sz": 15,
           "bold": false,
           "color": "#5B6558",
           "url": "",
@@ -16254,7 +16740,19 @@ window.TRIP_DATA = {
     "photoNanputuo": "assets/img/photo_nanputuo_twintowers.webp",
     "photoHuandaoDoor": "assets/img/photo_huandao_bluedoor.webp",
     "photoBotanical": "assets/img/photo_botanical_cactus_mist.webp",
-    "photoJimeiTrain": "assets/img/photo_jimei_seatrain.webp"
+    "photoJimeiTrain": "assets/img/photo_jimei_seatrain.webp",
+    "zuiyihaoSeafood": "assets/img/real_zuiyihao_seafood.webp",
+    "d2ShachaNoodle": "assets/img/real_d2_shacha_noodle.webp",
+    "d3QuanzhouFood": "assets/img/real_d3_quanzhou_food.webp",
+    "d4Yefengzhai": "assets/img/real_d4_yefengzhai.webp",
+    "d4BlueDoor": "assets/img/real_d4_coast_beach.webp",
+    "d4MusicSquare": "assets/img/real_d4_music_square.webp",
+    "d4Zengcuoan": "assets/img/real_d4_zengcuoan.webp",
+    "d5HakkaTulou": "assets/img/real_d5_hakka_tulou.webp",
+    "d6Shapowei": "assets/img/real_d6_shapowei.webp",
+    "d6ShapoweiArt": "assets/img/art_d6_shapowei.webp",
+    "d7ShiguFood": "assets/img/real_d7_shigu_food.webp",
+    "d8KinmenFerry": "assets/img/real_d8_kinmen_ferry.webp"
   },
   "malls": {
     "clarification": "💡 行程小提醒：「朱富貴海鮮火鍋」在 Day 1（2/24）老虎城 B1 層，「鯨宴海鮮自助」在 Day 7（3/2）廈門萬象城二期 4 樓，兩間在不同商場！底下幫大家整理三大商場樓層攻略、必逛必吃與相對步行地圖，保證吃飽前後都能逛得盡興。",
@@ -16696,6 +17194,22 @@ window.TRIP_DATA = {
       "artImg": "assets/img/img_15d22a310f.webp"
     },
     {
+      "id": "d2_zuiyihao_seafood",
+      "day": 2,
+      "date": "2/25（四）",
+      "area": "思明北路第四市場",
+      "badge": "🦀 必吃海鮮排檔",
+      "title": "醉壹號海鮮大排檔・紅燈籠熱炒與金黃煎蟹盛宴",
+      "img": "assets/img/real_zuiyihao_seafood.webp",
+      "realImg": "assets/img/real_zuiyihao_seafood.webp",
+      "artImg": "assets/img/scene_minnan_feast.webp",
+      "location": "思明區思明北路第四市場 1-3 號（距蔦島海景潮宿車程 5 分／步行 12 分）",
+      "bestTime": "19:00–20:30（建議 18:00 前先線上取號，避開尖峰長龍）",
+      "angleTip": "趁熱拍砂鍋裡蟹膏滿滿的廈門煎蟹、金沙蛋黃焗海蝦與背後紅燈籠煙火氣，開啟人像模式景深效果超誘人！",
+      "didiQuery": "醉壹号海鲜大排档 思明北路第四市场店 厦门",
+      "amapUrl": "https://uri.amap.com/search?keyword=%E9%86%89%E5%A3%B9%E5%8F%B7%E6%B5%B7%E9%B2%9C%E5%A4%A7%E6%8E%92%E6%A1%A3%20%E6%80%9D%E6%98%8E%E5%8C%97%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+    },
+    {
       "id": "d3_quanzhou_rooftop",
       "day": 3,
       "date": "2/26（五）",
@@ -16792,6 +17306,38 @@ window.TRIP_DATA = {
       "artImg": "assets/img/scene_lujiang_night.webp"
     },
     {
+      "id": "d4_zengcuoan_alley",
+      "day": 4,
+      "date": "2/27（六）",
+      "area": "曾厝垵文藝漁村",
+      "badge": "🏮 文藝漁村小吃",
+      "title": "曾厝垵・紅磚古厝燈籠巷弄與道地閩南小吃街",
+      "img": "assets/img/real_d4_zengcuoan.webp",
+      "realImg": "assets/img/real_d4_zengcuoan.webp",
+      "artImg": "assets/img/img_665c70ff43.webp",
+      "location": "思明區環島南路曾厝垵文創村（國辦街、文青街紅磚燕尾脊老巷）",
+      "bestTime": "12:45–14:20（正午進巷弄遮蔭避暑吃午餐最舒服）",
+      "angleTip": "低角度仰拍紅磚屋頂、懸掛燈籠與三角梅花藤，手持八婆婆燒仙草或熱海蠣煎當前景超有煙火氛圍！",
+      "didiQuery": "曾厝垵主入口 厦门",
+      "amapUrl": "https://uri.amap.com/search?keyword=%E6%9B%BE%E5%8E%9D%E5%9E%B5%E6%96%87%E5%88%9B%E6%9D%91&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+    },
+    {
+      "id": "d4_music_square",
+      "day": 4,
+      "date": "2/27（六）",
+      "area": "環島南路・音樂廣場",
+      "badge": "🌊 鵝卵石海灘",
+      "title": "環島路音樂廣場・椰林木棧道、長椅與溫潤鵝卵石海灘",
+      "img": "assets/img/real_d4_music_square.webp",
+      "realImg": "assets/img/real_d4_music_square.webp",
+      "artImg": "assets/img/scene_huandao_coast.webp",
+      "location": "思明區環島南路音樂廣場（曾厝垵往西車程 5 分／木棧道步行 12 分）",
+      "bestTime": "14:30–15:30（午後斜陽照在海面波光粼粼、海風最舒爽）",
+      "angleTip": "坐在椰樹下的木長椅拍海天背影，或下到鵝卵石海灘低角度拍海浪拍打卵石與遠方白帆！",
+      "didiQuery": "厦门音乐广场 环岛南路",
+      "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%9F%B3%E4%B9%90%E5%B9%BF%E5%9C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+    },
+    {
       "id": "d5_tianluokeng_viewpoint",
       "day": 5,
       "date": "2/28（日）",
@@ -16872,6 +17418,22 @@ window.TRIP_DATA = {
       "artImg": "assets/img/img_1889da74e1.webp"
     },
     {
+      "id": "d6_shapowei_harbor",
+      "day": 6,
+      "date": "3/1（一）",
+      "area": "沙坡尾藝術西區",
+      "badge": "🌆 藍調漁港夜景",
+      "title": "沙坡尾避風塢・百年老漁船與雙子塔藍調夜景同框",
+      "img": "assets/img/real_d6_shapowei.webp",
+      "realImg": "assets/img/real_d6_shapowei.webp",
+      "artImg": "assets/img/art_d6_shapowei.webp",
+      "location": "思明區大學路沙坡尾藝術西區避風塢沿岸（演武大橋觀景平台步行 5–8 分即達）",
+      "bestTime": "18:35–19:30（日落後藍調時刻天空深藍＋漁港燈火初亮最夢幻）",
+      "angleTip": "站在藝術西區木棧道斜對角，讓前景停泊的古樸木漁船與水面燈火倒影，對應後方高聳發光的雙子塔，張力滿分！",
+      "didiQuery": "沙坡尾艺术西区 大学路 厦门",
+      "amapUrl": "https://uri.amap.com/search?keyword=%E6%B2%99%E5%9D%A1%E5%B0%BE%E8%89%BA%E6%9C%AF%E8%A5%BF%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+    },
+    {
       "id": "d7_jimei_seatrain",
       "day": 7,
       "date": "3/2（二）",
@@ -16919,5 +17481,558 @@ window.TRIP_DATA = {
       "realImg": "assets/img/real_d7_popmart_real.webp",
       "artImg": "assets/img/scene_popmart.webp"
     }
-  ]
+  ],
+  "zuiyihao": {
+    "name": "醉壹號海鮮大排檔（壹號海鮮大排檔・思北店）",
+    "shortName": "醉壹號海鮮大排檔",
+    "day": 2,
+    "date": "2/25（四）19:00–20:45",
+    "altDayNote": "首選排在 Day 2（2/25）從嶼見閩南回蔦島辦完入住後享用，距離旅宿僅車程 5 分／步行 12 分！若當晚體力較累，也可彈性對調至 Day 3 泉州返程晚餐或 Day 6 演武日落後。",
+    "address": "廈門市思明區思明北路第四市場 1-3 號（近思北路口、中山路步行街旁）",
+    "didiQuery": "醉壹号海鲜大排档 思明北路第四市场店 厦门",
+    "amapUrl": "https://uri.amap.com/search?keyword=%E9%86%89%E5%A3%B9%E5%8F%B7%E6%B5%B7%E9%B2%9C%E5%A4%A7%E6%8E%92%E6%A1%A3%20%E6%80%9D%E6%98%8E%E5%8C%97%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1",
+    "hours": "11:00–14:00、17:00–22:30（熱門排隊名店，強烈建議提早取號）",
+    "budget": "四人預留 ¥380–520（人均約 ¥100–130，現撈海鮮明碼標價）",
+    "photo": "assets/img/real_zuiyihao_seafood.webp",
+    "art": "assets/img/scene_minnan_feast.webp",
+    "queueTips": [
+      "排隊秘訣：17:30 後就會開始排長龍！建議 17:45 在「嶼見閩南」散場或搭車回蔦島前，先打開微信／大眾點評搜「醉壹號海鮮大排檔（思明北路店）」線上取號，或直接 18:45–19:00 先派一人到現場拿號。",
+      "點餐透明：門口設有超大活鮮海鮮池，採「現撈現秤、現場報價確認再下鍋」，不怕被坑；不吃辣記得提前告知「微辣或不辣」（帶 6 歲小孩與長輩超友善）。",
+      "交通超省力：距離蔦島海景潮宿（鷺江道 52-1 號）僅約 1 公里，打滴滴 5 分鐘（約 ¥10–13），吃飽沿中山路／大同路散步回飯店也只要 12–15 分鐘。"
+    ],
+    "mustOrder": [
+      {
+        "name": "廈門煎蟹（招牌必點）",
+        "price": "時價約 ¥128–168",
+        "desc": "選用膏滿肉肥的硬殼母蟹，以黑麻油＋老薑片慢煎至蟹膏金黃焦香，香氣逼人！"
+      },
+      {
+        "name": "蛋黃焗海蝦／焗龍蝦",
+        "price": "約 ¥78–98",
+        "desc": "外層裹滿沙沙鹹蛋黃，鹹香酥脆、蝦肉 Q 彈，小朋友與長輩最愛第一名！"
+      },
+      {
+        "name": "沙茶海鮮鍋／沙茶龍蝦",
+        "price": "約 ¥88–158",
+        "desc": "濃郁花生香氣的廈門靈魂沙茶湯底，搭鮮蝦、花蛤、魷魚，拌油條或鹼水麵超絕。"
+      },
+      {
+        "name": "醉壹號烤鰻魚",
+        "price": "約 ¥78",
+        "desc": "外皮炭烤微酥、內裡魚肉細嫩無腥，刷上甜鹹秘製醬汁，白飯殺手！"
+      },
+      {
+        "name": "芋絲炸醋肉",
+        "price": "約 ¥48",
+        "desc": "閩南古早味升級版！酥脆芋頭絲配酸甜開胃的現炸醋肉，一口接一口停不下來。"
+      },
+      {
+        "name": "醬油水雜魚／花蛤",
+        "price": "約 ¥42–68",
+        "desc": "最考驗廈門大排檔功力的道地做法，清鮮不油膩、最顯現撈海產的甜味。"
+      }
+    ]
+  },
+  "huandaoGuide": {
+    "title": "環島路怎麼逛最順？東 → 西 海岸黃金攻略",
+    "subtitle": "全長 40+ 公里，精華全集中在「椰風寨 → 黃厝 → 溪頭下 → 曾厝垵 → 音樂廣場」約 9 公里！我們幫四人親子長輩團量身重排：早上逆熱拍大片、正午進書店與巷弄吹冷氣、下午鵝卵石灘放空聽海，完全不鐵腿！",
+    "routeSegments": [
+      {
+        "step": "01",
+        "time": "09:40–10:25",
+        "name": "椰風寨・OFF WORK",
+        "dist": "最東起點",
+        "shade": "☀️ 早上柔光",
+        "mode": "拍照＋椰林",
+        "photo": "assets/img/real_d4_yefengzhai.webp",
+        "note": "復古海邊巴士、一國兩制椰林大道、海濱木棧道"
+      },
+      {
+        "step": "02",
+        "time": "10:35–11:30",
+        "name": "黃厝海灘・玩月坡",
+        "dist": "車程 8 分",
+        "shade": "🌴 樹陰＋咖啡",
+        "mode": "散步＋踩沙",
+        "photo": "assets/img/scene_huandao_coast.webp",
+        "note": "環島路最細白沙灘、看海綠草坡、孤獨的樹、海景咖啡"
+      },
+      {
+        "step": "03",
+        "time": "11:40–12:35",
+        "name": "溪頭下・不在書店",
+        "dist": "車程 8 分",
+        "shade": "❄️ 書店避暑",
+        "mode": "打卡＋吹冷氣",
+        "photo": "assets/img/real_d4_coast_beach.webp",
+        "note": "爆紅藍白海景窄門、中國國家地理不在書店喝冰飲避烈日"
+      },
+      {
+        "step": "04",
+        "time": "12:45–14:20",
+        "name": "曾厝垵文藝漁村",
+        "dist": "車程 10 分",
+        "shade": "🏮 巷弄遮蔭",
+        "mode": "午餐＋逛小店",
+        "photo": "assets/img/real_d4_zengcuoan.webp",
+        "note": "亞忠小吃／臨家閩南菜、八婆婆燒仙草、海蠣煎、文創小街"
+      },
+      {
+        "step": "05",
+        "time": "14:30–15:25",
+        "name": "音樂＆書法廣場",
+        "dist": "車程 5 分／步行 12 分",
+        "shade": "🌴 椰樹長椅",
+        "mode": "放空＋聽海",
+        "photo": "assets/img/real_d4_music_square.webp",
+        "note": "鵝卵石灘撿貝殼、鋼琴雕塑、街頭藝人彈唱，超愜意收尾"
+      }
+    ],
+    "playModes": [
+      {
+        "id": "family",
+        "label": "👨‍👩‍👧‍👦 親子長輩省力版（首推）",
+        "badge": "最推薦・不暴曬不鐵腿",
+        "summary": "四大段直接叫滴滴（每趟僅 ¥10–15，四人分攤比公車還划算！），把體力留在「黃厝木棧道漫步」與「音樂廣場踩沙聽歌」，正午 12:00–14:00 躲進不在書店與曾厝垵陰涼巷弄吃午餐。",
+        "steps": [
+          "09:00 蔦島直接叫車衝最東端「椰風寨」，一路向西往飯店方向玩回來，下午回蔦島只要 25 分鐘！",
+          "每站之間滴滴 5–10 分鐘直達門口，65 歲長輩與 6 歲孩子完全不必頂著海風大太陽走 8 公里。",
+          "黃厝玩月坡＆音樂廣場都有樹陰座椅與平整木棧道，隨時能坐下吹海風、喝椰子水。"
+        ]
+      },
+      {
+        "id": "cycling",
+        "label": "🚲 精華海濱騎行／散步版",
+        "badge": "只騎最美 3 公里精華段",
+        "summary": "想體驗「中國最美海濱單車道」，不需要從頭騎到尾！建議把騎行或慢步留在下午 14:30 後的「曾厝垵 → 音樂廣場 → 白城沙灘」這 3 公里平緩路段，海風最涼、夕陽斜照最美。",
+        "steps": [
+          "用支付寶／微信掃「哈囉／美團共享單車」即可隨借隨還（務必先完成實名認證）。",
+          "避坑提醒：千萬別租景點門口高價笨重的多人觀光協力車（按時計費容易踩雷，上坡非常難踩）。",
+          "安全提醒：嚴禁把共享單車騎進沙灘，輪胎陷沙超難推！請停在路旁單車白線區再走下沙灘。"
+        ]
+      },
+      {
+        "id": "coffee",
+        "label": "☕ 拍照控＆海景咖啡避暑版",
+        "badge": "拍 20 分＋吹冷氣 20 分",
+        "summary": "海邊紫外線比市區強 2 倍！把環島路改成「網美咖啡跳島＋海景大片」模式，隨手拍都是雜誌封面又不中暑。",
+        "steps": [
+          "第一杯：椰風寨 OFF WORK 復古巴士旁拍美照、點杯冰美式／椰青。",
+          "第二站：溪頭下「不在書店」拍完九重葛藍門與紅門，直接坐進書店看海吹冷氣躲正午烈日。",
+          "穿搭與防曬：全家穿「白色、米色、淺藍」最襯藍海與紅磚；必帶太陽眼鏡、防曬乳、摺疊遮陽傘與小孩替換拖鞋。"
+        ]
+      }
+    ]
+  },
+  "dayCurated": {
+    "1": {
+      "subtitle": "初抵廈門就把老城騎樓的煙火氣、局口街銅板小吃與商場古蹟夜景一次收集！",
+      "photo": "assets/img/real_d1_zhongshan.webp",
+      "eatList": [
+        {
+          "name": "黃則和花生湯（中山路總店）",
+          "badge": "百年老字號",
+          "price": "約 ¥10–15",
+          "tip": "招牌甜花生湯熬到入口即化，推薦加顆蛋花配酥脆油條或韭菜盒，下午走累超補元氣！",
+          "didiQuery": "黄则和花生汤 中山路店 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%88%99%E5%92%8C%E8%8A%B1%E7%94%9F%E6%B1%A4%20%E4%B8%AD%E5%B1%B1%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "局口街：蓮歡海蠣煎＆局口拌麵",
+          "badge": "老虎城後巷",
+          "price": "約 ¥20–35",
+          "tip": "就在老虎城步行 2 分鐘的小巷裡！現煎海蠣煎沾廈門甜辣醬超涮嘴，吃完朱富貴若還有胃口可分食一份。",
+          "didiQuery": "莲欢海蛎煎 局口街 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E8%8E%B2%E6%AC%A2%E6%B5%B7%E8%9B%8E%E7%85%8E%20%E5%B1%80%E5%8F%A3%E8%A1%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "葉氏麻糍（中山路推車名攤）",
+          "badge": "現包銅板點心",
+          "price": "約 ¥10／盒",
+          "tip": "軟 Q 糯米皮包進酥脆花生糖粉與黑芝麻，逛中山路邊走邊吃剛剛好！",
+          "didiQuery": "叶氏麻糍 中山路 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8F%B6%E6%B0%8F%E9%BA%BB%E7%B3%8D%20%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "中山路南洋粉紅騎樓（西段）",
+          "badge": "必拍街景",
+          "tip": "17:30 傍晚點燈後最夢幻，逛完騎樓可抬頭欣賞巴洛克雕花立面與閩南紅磚元素。",
+          "didiQuery": "厦门中山路步行街 西入口",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "中華城南區 2F 泡泡瑪特＆北區古教堂",
+          "badge": "潮玩＋古蹟",
+          "tip": "買完盒馬直接上 2F 先逛泡泡瑪特，再去北區中庭拍被現代玻璃商場包圍的「中華第一聖堂」夜景！",
+          "didiQuery": "中华城 中华第一圣堂 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%8D%8E%E7%AC%AC%E4%B8%80%E5%9C%A3%E5%A0%82%20%E4%B8%AD%E5%8D%8E%E5%9F%8E&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "開元路八市外圍初探",
+          "badge": "在地煙火",
+          "tip": "去糖巢買零食時順道拐進八市口看看滿街活海鮮與老牌糕餅店，為 Day 6／Day 7 探路。",
+          "didiQuery": "厦门第八市场 开禾路",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E7%AC%AC%E5%85%AB%E5%B8%82%E5%9C%BA%20%E5%BC%80%E7%A6%BE%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    },
+    "2": {
+      "subtitle": "上午古寺與沙茶麵、下午沉浸式閩南大秀，晚上直衝超人氣【醉壹號海鮮大排檔】大快朵頤！",
+      "photo": "assets/img/real_zuiyihao_seafood.webp",
+      "eatList": [
+        {
+          "name": "醉壹號海鮮大排檔（思北店）",
+          "badge": "🔥 本日壓軸必吃",
+          "price": "四人 ¥380–520",
+          "tip": "招牌廈門煎蟹、蛋黃焗海蝦、沙茶海鮮鍋、烤鰻魚、芋絲炸醋肉必點！建議 18:00 前先線上取號。",
+          "didiQuery": "醉壹号海鲜大排档 思明北路第四市场店 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%86%89%E5%A3%B9%E5%8F%B7%E6%B5%B7%E9%B2%9C%E5%A4%A7%E6%8E%92%E6%A1%A3%20%E6%80%9D%E6%98%8E%E5%8C%97%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "四里沙茶麵（湖濱四里老店）",
+          "badge": "午餐必吃",
+          "price": "約 ¥20–35／碗",
+          "tip": "必加組合：大蝦＋魷魚＋豆腐泡＋瘦肉，再單點一條現炸五香條配著吃最內行！",
+          "didiQuery": "四里沙茶面 湖滨四里14之3 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%9B%9B%E9%87%8C%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E6%B9%96%E6%BB%A8%E5%9B%9B%E9%87%8C&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "南普陀素餅（寺內官方店）",
+          "badge": "純素伴手禮",
+          "price": "約 ¥18–25／盒",
+          "tip": "綠豆與南瓜口味最受歡迎，外酥內綿不甜膩，純素可安心帶回臺灣！",
+          "didiQuery": "南普陀寺 素饼店 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA%20%E5%8E%A6%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "頂澳仔貓街（廈大未約到首選備案）",
+          "badge": "文青親子必逛",
+          "tip": "就在南普陀步行 5 分鐘！整條街畫滿可愛貓咪塗鴉與雕塑，還有貓咪博物館與特色飲料店，小朋友超愛！",
+          "didiQuery": "顶澳仔猫街 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%A1%B6%E6%BE%B3%E4%BB%94%E7%8C%AB%E8%A1%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "南普陀寺放生池＆五老峰涼亭",
+          "badge": "古今同框",
+          "tip": "放生池拍古寺配世茂雙子塔；體力許可多爬 10 分鐘上兜率陀院旁涼亭俯瞰海景。",
+          "didiQuery": "南普陀寺 思明南路515号",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "嶼見閩南・千燈巷＆非遺互動街",
+          "badge": "全室內大秀",
+          "tip": "除了兩場大型主秀，別錯過街頭的提線木偶戲、南音表演與百盞紅燈籠古風長巷拍照！",
+          "didiQuery": "屿见闽南 时光幻境 东渡 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%B1%BF%E8%A7%81%E9%97%BD%E5%8D%97%20%E6%97%B6%E5%85%89%E5%B9%BB%E5%A2%83&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    },
+    "3": {
+      "subtitle": "「半城煙火半城仙」的泉州古城！把東西塔天台、金魚巷文青店與七大泉州道地古早味一次收齊！",
+      "photo": "assets/img/real_d3_quanzhou_food.webp",
+      "eatList": [
+        {
+          "name": "水門國仔麵線糊（中山南路／西街周邊）",
+          "badge": "泉州靈魂早餐點心",
+          "price": "約 ¥12–20",
+          "tip": "滑順鮮甜的細麵線糊，必配油條、醋肉、滷大腸，灑點白胡椒粉香氣爆棚！",
+          "didiQuery": "水门国仔面线糊 泉州",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%B0%B4%E9%97%A8%E5%9B%BD%E4%BB%94%E9%9D%A2%E7%BA%BF%E7%B3%8A&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "吳氏手工麻糍 ＋ 謝記四果冰",
+          "badge": "西街必吃甜品",
+          "price": "約 ¥10–18",
+          "tip": "麻糍外軟內脆超香；四果冰必加阿達子（芋圓）、石花膏、綠豆、西瓜與蜜紅豆，逛累來一碗超爽！",
+          "didiQuery": "吴氏手工麻糍 泉州西街",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%90%B4%E6%B0%8F%E6%89%8B%E5%B7%A5%E9%BA%BB%E7%B3%8D%20%E8%A5%BF%E8%A1%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "侯阿婆燒肉粽 ＆ 亞佛潤餅皮",
+          "badge": "非遺老字號",
+          "price": "約 ¥12–25",
+          "tip": "侯阿婆肉粽一定要淋滿特製花生醬＋甜辣醬＋蒜蓉！亞佛潤餅現擦餅皮包滿胡蘿蔔海蠣餡超飽足。",
+          "didiQuery": "侯阿婆烧肉粽 泉州东街",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E4%BE%AF%E9%98%BF%E5%A9%86%E7%83%A7%E8%82%89%E7%B2%BD%20%E4%B8%9C%E8%A1%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "有鯉／莓超瘋天台咖啡（西街）",
+          "badge": "🔥 爆紅機位",
+          "tip": "點杯美式就能登上老街天台，無死角俯拍紅磚燕尾脊屋頂與千年開元寺東西塔同框！",
+          "didiQuery": "有鲤天台咖啡馆 泉州西街",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%9C%89%E9%B2%A4%E5%A4%A9%E5%8F%B0%E5%92%96%E5%95%A1%E9%A6%86%20%E8%A5%BF%E8%A1%97&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "金魚巷＆象峰巷（西街旁）",
+          "badge": "慢步古巷",
+          "tip": "比西街主幹道更安靜好拍！藏著獨立書店、閩南花磚文創、茶館與古早味石花膏小攤。",
+          "didiQuery": "金鱼巷 泉州鲤城区",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%87%91%E9%B1%BC%E5%B7%B7&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "泉州鐘樓＆通淮關岳廟（選逛）",
+          "badge": "古城地標",
+          "tip": "鐘樓是拍中山路騎樓的最佳視角；若還有時間，可順訪香火鼎盛、屋頂剪瓷雕超華麗的關岳廟！",
+          "didiQuery": "泉州钟楼 中山中路",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%B7%9E%E9%92%9F%E6%A5%BC&city=%E6%B3%89%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    },
+    "4": {
+      "subtitle": "海風、咖啡巴士、細白沙灘、文藝漁村小吃與壓軸鼓浪嶼夜景，這一天既有鬆弛感又拍滿大片！",
+      "photo": "assets/img/real_d4_zengcuoan.webp",
+      "eatList": [
+        {
+          "name": "曾厝垵：亞忠小吃／臨家閩南菜（環島路店）",
+          "badge": "午餐雙選擇",
+          "price": "¥35–95／人",
+          "tip": "想吃平價快餐選亞忠小吃；想坐大圓桌吹冷氣吃正宗茶油薑母鴨、海蠣煎、閩南炸醋肉，強烈推薦「臨家閩南菜」！",
+          "didiQuery": "临家闽南菜 环岛路店 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%AE%B6%E9%97%BD%E5%8D%97%E8%8F%9C%20%E7%8E%AF%E5%B2%9B%E8%B7%AF%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "八婆婆燒仙草 ＋ 阿信厚吐司（曾厝垵）",
+          "badge": "散步甜點雙霸",
+          "price": "約 ¥12–22",
+          "tip": "八婆婆蜂蜜／奶茶底料超滿（兩人分一碗剛好）；阿信厚吐司現烤外酥內軟，小朋友最愛！",
+          "didiQuery": "八婆婆烧仙草 曾厝垵店",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%85%AB%E5%A9%86%E5%A9%86%E7%83%A7%E4%BB%99%E8%8D%89%20%E6%9B%BE%E5%8E%9D%E5%9E%B5%E5%BA%97&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "OFF WORK 巴士咖啡 ＆ 不在書店冰飲",
+          "badge": "海景咖啡歇腳",
+          "price": "約 ¥25–38",
+          "tip": "在環島路最曬的時段把咖啡店當「冷氣補給站」，邊看海邊喝椰青美式超有度假感！",
+          "didiQuery": "不在书店 溪头下 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%8D%E5%9C%A8%E4%B9%A6%E5%BA%97%20%E6%BA%AA%E5%A4%B4%E4%B8%8B&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "黃厝玩月坡＆孤獨的樹木棧道",
+          "badge": "最細沙灘",
+          "tip": "比白城沙灘清幽十倍！綠草斜坡配蔚藍大海，小朋友在細沙踩浪、大人在木棧道拍日系海景照。",
+          "didiQuery": "黄厝海滩 玩月坡入口",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%BB%84%E5%8E%9D%E6%B5%B7%E6%BB%A9%20%E7%8E%A9%E6%9C%88%E5%9D%A1&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "音樂廣場＆書法廣場鵝卵石灘",
+          "badge": "下午放空首選",
+          "tip": "溫潤鵝卵石灘不黏腳！椰樹樹陰下常有街頭歌手彈唱，是全家最放鬆的午後時光。",
+          "didiQuery": "厦门音乐广场 环岛南路",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E9%9F%B3%E4%B9%90%E5%B9%BF%E5%9C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "和平碼頭・鷺江夜遊（上層甲板）",
+          "badge": "壓軸夜景",
+          "tip": "登船後直奔頂層露天甲板佔靠右舷位置，一次把鼓浪嶼鄭成功像、八卦樓、演武大橋與雙子塔夜景拍個夠！",
+          "didiQuery": "厦门和平码头 鹭江道",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%92%8C%E5%B9%B3%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    },
+    "5": {
+      "subtitle": "走進千年世界文化遺產客家土樓山村！看壯觀四菜一湯、吃道地客家菜，回廈門再享八市宵夜！",
+      "photo": "assets/img/real_d5_hakka_tulou.webp",
+      "eatList": [
+        {
+          "name": "南靖客家四寶（溪魚湯・釀豆腐・鹽雞・筍乾燒肉）",
+          "badge": "土樓必吃午餐",
+          "price": "人均 ¥45–65",
+          "tip": "高山溪水「光魚湯」鮮甜無刺、客家釀豆腐嫩滑多汁、炭烤鹽雞鹹香下飯，比一般團餐更有靈魂！",
+          "didiQuery": "南靖云水谣古镇 客家菜",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E4%BA%91%E6%B0%B4%E8%B0%A3%E5%8F%A4%E9%95%87&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "雲水謠古道：手工熱糍粑＆現切百香果",
+          "badge": "散步小點",
+          "price": "約 ¥10–15",
+          "tip": "古道溪畔阿婆現捏的溫熱糯米糍粑裹花生芝麻粉，配一顆酸甜現開山區百香果超解膩！",
+          "didiQuery": "南靖云水谣古镇",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E4%BA%91%E6%B0%B4%E8%B0%A3%E5%8F%A4%E9%95%87&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "晚間返廈門宵夜：八市阿杰五香／朱記手撕雞",
+          "badge": "回城慰勞",
+          "price": "約 ¥30–60",
+          "tip": "晚上 20:00 回到廈門若不想走遠，可外帶八市手撕雞、現炸五香條回蔦島配冰飲料吹海風！",
+          "didiQuery": "朱记手撕鸡 厦门八市",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%9C%B1%E8%AE%B0%E6%89%8B%E6%92%95%E9%B8%A1%20%E5%85%AB%E5%B8%82&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "雲水謠大榕樹・水車＆碇步橋",
+          "badge": "電影取景地",
+          "tip": "走上溪中石頭跳橋（碇步橋）拍倒影，小心抓緊長輩與孩子的手；懷遠樓的雕花木窗細節超值得細看。",
+          "didiQuery": "怀远楼 南靖云水谣",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%80%80%E8%BF%9C%E6%A5%BC%20%E5%8D%97%E9%9D%96&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "田螺坑上下雙觀景台",
+          "badge": "🔥 世遺名片",
+          "tip": "上觀景台拍「四菜一湯」全景、下觀景台拍層疊土樓仰視角，兩個角度都別錯過！",
+          "didiQuery": "田螺坑土楼群 上观景台",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E7%94%B0%E8%9E%BA%E5%9D%91%E5%9C%9F%E6%A5%BC%E7%BE%A4&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "塔下村太極水鄉＆德遠堂",
+          "badge": "最美客家村",
+          "tip": "溪水呈 S 形繞村流過，德遠堂前 24 根明清功名石龍旗杆非常有氣勢，村裡買茶量力而為即可。",
+          "didiQuery": "塔下村 德远堂 南靖",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%A1%94%E4%B8%8B%E6%9D%91%20%E5%BE%B7%E8%BF%9C%E5%A0%82&city=%E6%BC%B3%E5%B7%9E&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    },
+    "6": {
+      "subtitle": "早市吃遍八市人氣老攤、下午沙漠仙人掌＋雨林霧森＋高空索道，傍晚看海上日落再順逛超潮沙坡尾！",
+      "photo": "assets/img/real_d6_shapowei.webp",
+      "eatList": [
+        {
+          "name": "八市早點三寶：阿吉仔＋阿杰五香＋鍾麗君滿煎糕",
+          "badge": "上午必吃",
+          "price": "約 ¥5–25／份",
+          "tip": "阿吉仔現烤馬蹄酥＆椰子餅熱騰騰超香、阿杰五香條外酥裡嫩、滿煎糕花生芝麻爆餡！還有惠源炸麵包必買！",
+          "didiQuery": "阿杰五香 厦门八市 开禾路",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%98%BF%E6%9D%B0%E4%BA%94%E9%A6%99%20%E5%BC%80%E7%A6%BE%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "大中沙茶麵（中山路老巷）",
+          "badge": "老字號午餐",
+          "price": "約 ¥20–35",
+          "tip": "藏在中山路對面小巷的在地人氣店，湯頭偏濃甜微辣，加海蠣、油條與豆干超滿足。",
+          "didiQuery": "大中沙茶面 中山路 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%A4%A7%E4%B8%AD%E6%B2%99%E8%8C%B6%E9%9D%A2%20%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "沙坡尾晚餐：吃堡／芋包嫂／薑母鴨＆Gelato",
+          "badge": "✨ 晚間新加",
+          "price": "人均 ¥50–85",
+          "tip": "看完演武日落走路 5 分進沙坡尾！想換口味吃爆汁手工漢堡「吃堡」，或吃閩南芋包、薑母鴨配海港微風超讚！",
+          "didiQuery": "沙坡尾艺术西区 大学路 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%B2%99%E5%9D%A1%E5%B0%BE%E8%89%BA%E6%9C%AF%E8%A5%BF%E5%8C%BA&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "植物園景交車省力玩法（雨林→多肉）",
+          "badge": "必買園內車",
+          "tip": "西門進來務必買 ¥10 景交車！雨林世界抓 14:30–16:30 噴霧時段拍耶穌光，多肉區穿白/卡其色拍仙人掌最出片！",
+          "didiQuery": "厦门园林植物园 西门 虎园路25号",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E8%A5%BF%E9%97%A8&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "鐘鼓索道＋演武大橋西入口日落",
+          "badge": "山海雙景",
+          "tip": "16:40 搭索道看高空金光，17:45 到演武大橋觀景平台迎接 18:09 海上日落，無縫銜接超神！",
+          "didiQuery": "厦门演武大桥观景平台 西入口",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%BC%94%E6%AD%A6%E5%A4%A7%E6%A1%A5%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0%20%E8%A5%BF%E5%85%A5%E5%8F%A3&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "沙坡尾藝術西區避風塢＆大學路夜逛",
+          "badge": "✨ 新加亮點",
+          "tip": "老漁船靜泊在避風塢裡、背景是發光的雙子塔，超魔幻的古今同框！周邊文創選物店與市集好買又好拍。",
+          "didiQuery": "沙坡尾避风坞 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%B2%99%E5%9D%A1%E5%B0%BE%E9%81%BF%E9%A3%8E%E5%9D%9E&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    },
+    "7": {
+      "subtitle": "上午「八市老早點＋集美學村海上列車＆石鼓路美食」，下午直奔萬象城「泡泡瑪特＋Olé＋鯨宴海鮮自助」！",
+      "photo": "assets/img/real_d7_shigu_food.webp",
+      "eatList": [
+        {
+          "name": "浮嶼大同鴨肉粥 ＋ 賴厝埕扁食",
+          "badge": "老城神級早餐",
+          "price": "約 ¥18–30／人",
+          "tip": "鴨肉粥一定要加滷大腸／鴨胗／海蠣再配根油條沾著吃；旁邊賴厝埕扁食加拌麵一試成主顧！",
+          "didiQuery": "浮屿大同鸭肉粥 小学路 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%B5%AE%E5%B1%BF%E5%A4%A7%E5%90%8C%E9%B8%AD%E8%82%89%E7%B2%A5&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "集美石鼓路：粒粒香肉燕＋奔水冬粉鴨＋一樹一葉",
+          "badge": "學生街狂吃",
+          "price": "約 ¥15–35",
+          "tip": "除了粒粒香肉燕扁食，推薦順嚐「奔水冬粉鴨」煙燻鴨肉冬粉，最後買杯「一樹一葉」茉莉青烏龍＆芭樂冰茶！",
+          "didiQuery": "一树一叶 福建茶档 集美石鼓路60-1号",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E4%B8%80%E6%A0%91%E4%B8%80%E5%8F%B6%20%E9%9B%86%E7%BE%8E%20%E7%9F%B3%E9%BC%93%E8%B7%AF&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "萬象城二期 4F・鯨宴海鮮自助",
+          "badge": "🔥 旅程壓軸大餐",
+          "price": "約 ¥248–258／成人",
+          "tip": "藍龍蝦、鮮活生蠔、鐵板鵝肝、牡丹蝦、榴槤烤串不限量 120 分鐘！提前電話確認 6 歲兒童身高收費。",
+          "didiQuery": "鲸宴海鲜自助 厦门万象城二期",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%B2%B8%E5%AE%B4%E6%B5%B7%E9%B2%9C%E8%87%AA%E5%8A%A9%20%E4%B8%87%E8%B1%A1%E5%9F%8E%E4%BA%8C%E6%9C%9F&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "十里長堤＆地鐵 1 號線海上列車",
+          "badge": "千與千尋視角",
+          "tip": "高崎站—集美學村站跨海段約每 5–7 分鐘就有一班列車駛過海面，十里長堤草坡輕鬆拍到滿分大片！",
+          "didiQuery": "集美十里长堤 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%9B%86%E7%BE%8E%E5%8D%81%E9%87%8C%E9%95%BF%E5%A0%A4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "龍舟池南薰樓＆大社文創老街",
+          "badge": "嘉庚美學",
+          "tip": "繞龍舟池北岸拍紅磚綠瓦水中倒影，順道走進一旁的「大社老街」看百年紅磚宗祠與隱藏手沖咖啡館。",
+          "didiQuery": "集美龙舟池 南薰楼 厦门",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%9B%86%E7%BE%8E%E9%BE%99%E8%88%9F%E6%B1%A0&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "萬象城 B2 泡泡瑪特 → B1 Olé → 2F 空中連廊",
+          "badge": "室內完美動線",
+          "tip": "下雨日曬都不怕！先抽盲盒拍巨型公仔 → 上一層買日光岩餡餅＆花生酥伴手禮 → 走透明連廊吃鯨宴！",
+          "didiQuery": "泡泡玛特 厦门万象城B2层 湖滨东路99号",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%20%E5%8E%A6%E9%97%A8%E4%B8%87%E8%B1%A1%E5%9F%8E&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    },
+    "8": {
+      "subtitle": "優雅收尾不匆忙！從廈門最後一頓早點出發，搭小三通海景快船回金門，再順吃金門廣東粥、買貢糖回家！",
+      "photo": "assets/img/real_d8_kinmen_ferry.webp",
+      "eatList": [
+        {
+          "name": "廈門最後晨間早點（輪渡／中山路外帶）",
+          "badge": "退房前暖胃",
+          "price": "約 ¥15–25",
+          "tip": "退房前最後喝一杯熱花生湯配油條，或點杯瑞幸生椰拿鐵／霸王茶姬伯牙絕弦在去碼頭路上喝！",
+          "didiQuery": "厦门中山路 轮渡码头",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E8%BD%AE%E6%B8%A1%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "金門水頭 → 尚義機場空檔：金門廣東粥／牛肉麵",
+          "badge": "✨ 金門彩蛋午餐",
+          "price": "約 NT$100–180",
+          "tip": "11:00 抵金門、15:20 才起飛！有整整 2 小時空檔，順路吃碗無米粥底的道地金門廣東粥配油條超幸福！",
+          "didiQuery": "金門尚義機場",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%87%91%E9%97%A8%E5%B0%9A%E4%B9%89%E6%9C%BA%E5%9C%BA&city=%E9%87%91%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ],
+      "exploreList": [
+        {
+          "name": "五通客運碼頭候船免稅與檢疫總檢查",
+          "badge": "出境必看",
+          "tip": "再次檢查行李：所有肉乾、肉鬆、肉粽、含肉糕餅絕對不可帶回臺灣！純素餡餅、花生酥、茶葉、泡泡瑪特皆可安心帶。",
+          "didiQuery": "厦门五通客运码头",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E5%8E%A6%E9%97%A8%E4%BA%94%E9%80%9A%E5%AE%A2%E8%BF%90%E7%A0%81%E5%A4%B4&city=%E5%8E%A6%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        },
+        {
+          "name": "金門尚義機場伴手禮最後採買",
+          "badge": "完美收官",
+          "tip": "登機前在尚義機場可一次買齊：聖祖／陳金福金門貢糖、金門一條根貼布、金門麵線與高粱酒，送親友超體面！",
+          "didiQuery": "金門尚義機場",
+          "amapUrl": "https://uri.amap.com/search?keyword=%E9%87%91%E9%97%A8%E5%B0%9A%E4%B9%89%E6%9C%BA%E5%9C%BA&city=%E9%87%91%E9%97%A8&view=map&src=minnan-travel&callnative=1"
+        }
+      ]
+    }
+  }
 };

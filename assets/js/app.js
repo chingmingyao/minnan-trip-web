@@ -21,6 +21,7 @@
     photoFilter: 'all',
     photoMode: 'real', // 'real' (實景照片) | 'art' (繪本插圖)
     photoOverrides: {}, // per-card toggle overrides { id: 'real' | 'art' }
+    huandaoMode: 'family', // 'family' | 'cycling' | 'coffee'
     mapPref: loadMapPref(),
     largeText: loadLargeText(),
     checklist: loadChecklist(),
@@ -98,10 +99,17 @@
 
   function getStopCategoryClass(st) {
     const t = `${st.title || ''} ${st.detail || ''}`;
-    if (/鷺江夜遊/.test(t)) return 'cat-night';
-    if (/立榮|華信|小三通|滴滴|團車|碼頭|機場|返程|報到|出發|退房/.test(t)) return 'cat-transport';
-    if (/麵|菜|火鍋|鯨宴|小吃|麻糍|四果冰|仙草|早餐|午餐|晚餐|茶檔|一樹一葉|盒馬|糖巢|Olé|阿吉仔/.test(t)) return 'cat-food';
+    if (/鷺江夜遊|沙坡尾/.test(t)) return 'cat-night';
+    if (/立榮|華信|小三通|滴滴|團車|碼頭|機場|返程|報到|出發|退房|入住/.test(t)) return 'cat-transport';
+    if (/醉壹號|大排檔|海鮮|麵|菜|火鍋|鯨宴|小吃|麻糍|四果冰|仙草|早餐|午餐|晚餐|茶檔|一樹一葉|盒馬|糖巢|Olé|阿吉仔|鴨肉粥/.test(t)) return 'cat-food';
     return 'cat-spot';
+  }
+
+  function getStopCategoryLabel(catClass) {
+    if (catClass === 'cat-food') return '🍽️ 美食・採買';
+    if (catClass === 'cat-night') return '🌙 夜景・夜遊';
+    if (catClass === 'cat-transport') return '🚕 交通・入住';
+    return '📍 景點・散步';
   }
 
   function loadChecklist() {
@@ -428,19 +436,68 @@
 
       <div class="overview-grid">
         ${DATA.overviewDays.map((d) => `
-          <div class="overview-day-card" data-nav="day-${d.day}" role="button" tabindex="0">
-            <span class="overview-day-date">DAY 0${d.day}｜${esc(d.date)}</span>
-            <img src="${esc(d.img)}" alt="${esc(d.title)}" width="96" height="96" loading="lazy" />
-            <h3 class="overview-day-title">${esc(d.title)}</h3>
-            <p class="overview-day-sub">${esc(d.sub)}</p>
+          <div class="overview-day-card has-photo" data-nav="day-${d.day}" role="button" tabindex="0">
+            ${d.coverPhoto ? `
+              <div class="overview-day-cover">
+                <img src="${esc(d.coverPhoto)}" alt="${esc(d.title)}" loading="lazy" />
+                <span class="overview-day-date">DAY 0${d.day}｜${esc(d.date)}</span>
+                ${d.highlight ? `<span class="overview-day-highlight">${esc(d.highlight)}</span>` : ''}
+              </div>
+            ` : `
+              <span class="overview-day-date">DAY 0${d.day}｜${esc(d.date)}</span>
+              <img src="${esc(d.img)}" alt="${esc(d.title)}" width="96" height="96" loading="lazy" />
+            `}
+            <div class="overview-day-body">
+              <h3 class="overview-day-title">${esc(d.title)}</h3>
+              <p class="overview-day-sub">${esc(d.sub)}</p>
+              <span class="overview-day-cta">看當日逛吃攻略 →</span>
+            </div>
           </div>
         `).join('')}
       </div>
 
-      <div class="minnan-divider">❖ 行程亮點風景畫廊 ❖</div>
-      <div class="card-grid-2" style="margin-bottom:24px;">
-        ${scenes.quanzhouStreet ? renderSceneCard(scenes.quanzhouStreet, 'Day 3｜2/26 泉州西街與開元寺東西塔', '千年古塔與紅磚花燈老街，返程不趕船') : ''}
-        ${scenes.lujiangNight ? renderSceneCard(scenes.lujiangNight, 'Day 4｜2/27 環島路看海＋鷺江夜遊', '已移至 2/27 晚間，從容賞鼓浪嶼與雙子塔夜景') : ''}
+      <div class="minnan-divider">❖ 旅程精選實景亮點畫廊（點擊直達該日）❖</div>
+      <div class="highlight-gallery-grid" style="margin-bottom:26px;">
+        <article class="highlight-gallery-card" data-nav="day-2" role="button" tabindex="0">
+          <div class="hg-img-wrap">
+            <img src="assets/img/real_zuiyihao_seafood.webp" alt="醉壹號海鮮大排檔" loading="lazy" />
+            <span class="hg-pill">🦀 Day 2 新加入</span>
+          </div>
+          <div class="hg-body">
+            <h4>醉壹號海鮮大排檔（思北店）</h4>
+            <p>現撈明碼標價！必點廈門煎蟹、蛋黃焗海蝦、沙茶海鮮鍋與烤鰻魚</p>
+          </div>
+        </article>
+        <article class="highlight-gallery-card" data-nav="day-4" role="button" tabindex="0">
+          <div class="hg-img-wrap">
+            <img src="assets/img/real_d4_yefengzhai.webp" alt="環島路海岸慢遊" loading="lazy" />
+            <span class="hg-pill">🌊 Day 4 重排優化</span>
+          </div>
+          <div class="hg-body">
+            <h4>環島路東→西黃金慢遊＋鷺江夜遊</h4>
+            <p>椰風寨巴士→黃厝玩月坡→溪頭下藍門避暑→曾厝垵→音樂廣場→夜遊</p>
+          </div>
+        </article>
+        <article class="highlight-gallery-card" data-nav="day-6" role="button" tabindex="0">
+          <div class="hg-img-wrap">
+            <img src="assets/img/real_d6_shapowei.webp" alt="沙坡尾藝術西區夜景" loading="lazy" />
+            <span class="hg-pill">🌆 Day 6 新加入夜遊</span>
+          </div>
+          <div class="hg-body">
+            <h4>沙坡尾藝術西區・避風塢雙子塔夜景</h4>
+            <p>演武大橋日落步行 5 分直達！拍老漁船與雙子塔倒影、逛大學路吃晚餐</p>
+          </div>
+        </article>
+        <article class="highlight-gallery-card" data-nav="day-3" role="button" tabindex="0">
+          <div class="hg-img-wrap">
+            <img src="assets/img/real_d3_quanzhou_food.webp" alt="泉州古城美食慢遊" loading="lazy" />
+            <span class="hg-pill">🏮 Day 3 世遺古城</span>
+          </div>
+          <div class="hg-body">
+            <h4>泉州西街天台・四果冰與千年東西塔</h4>
+            <p>開元寺、有鯉天台、金魚巷、八芳林、吳氏麻糍與麵線糊一次吃透</p>
+          </div>
+        </article>
       </div>
 
       <div class="minnan-divider">❖ 三地相對位置地圖 ❖</div>
@@ -741,6 +798,180 @@
   }
 
   // =========================================================================
+  // NEW FEATURE RENDERERS: Zuiyihao Seafood, Huandao Guide, Day Curated Hub
+  // =========================================================================
+  function renderZuiyihaoCard(compact = false) {
+    const z = DATA.zuiyihao;
+    if (!z) return '';
+    return `
+      <section class="zuiyihao-feature-card" id="zuiyihao-guide">
+        <div class="zuiyihao-head">
+          <div>
+            <span class="new-badge" style="margin-bottom:6px;">🦀 新加入必吃・廈門排隊海鮮大排檔</span>
+            <h3 class="info-card-title" style="margin:0; font-size:20px;">${esc(z.name)}</h3>
+            <p class="info-card-sub" style="margin:4px 0 0;">📅 建議時段：${esc(z.date)} ｜ 💰 ${esc(z.budget)}</p>
+          </div>
+          ${!compact ? `<button type="button" class="pill-btn" data-nav="food">🍜 看全部美食圖鑑 →</button>` : `<button type="button" class="pill-btn brick" data-nav="day-2">📅 跳至 Day 2 行程 →</button>`}
+        </div>
+
+        <div class="zuiyihao-hero-split">
+          <div class="zuiyihao-photo-wrap" data-zoom-img="${esc(z.photo)}" data-zoom-title="${esc(z.name)}（實景參考照）" data-zoom-url="${esc(z.amapUrl)}" data-zoom-didi="${esc(z.didiQuery)}">
+            <img src="${esc(z.photo)}" alt="${esc(z.name)}" loading="lazy" />
+            <span class="photo-mode-tag">📷 實景參考照・點圖放大</span>
+          </div>
+          <div class="zuiyihao-meta">
+            <div class="mall-addr-box" style="margin:0 0 10px;">
+              <div><strong>📍 店舖地址：</strong>${esc(z.address)}</div>
+              <div><strong>🕒 營業時間：</strong>${esc(z.hours)}</div>
+              <div><strong>💡 彈性排程：</strong>${esc(z.altDayNote)}</div>
+            </div>
+            <ul class="info-list">
+              ${(z.queueTips || []).map((t) => `<li>${esc(t)}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+
+        <div class="zuiyihao-menu-title">🌟 四人老饕必點六大招牌菜</div>
+        <div class="zuiyihao-menu-grid">
+          ${(z.mustOrder || []).map((m) => `
+            <div class="zuiyihao-dish-card">
+              <div class="zuiyihao-dish-head">
+                <strong>${esc(m.name)}</strong>
+                <span class="product-price">${esc(m.price)}</span>
+              </div>
+              <p>${esc(m.desc)}</p>
+            </div>
+          `).join('')}
+        </div>
+
+        ${renderActionButtons({
+          amapUrl: z.amapUrl,
+          didiQuery: z.didiQuery,
+          showDidiLabel: '複製醉壹號滴滴地址',
+          extraLinks: [
+            { label: '大眾點評／線上取號', url: 'https://m.dianping.com/mylist/xiamen', kind: 'ticket' },
+            { label: '美團查券', url: 'https://meishi.meituan.com/i/', kind: 'ticket' },
+          ]
+        })}
+      </section>
+    `;
+  }
+
+  function renderHuandaoMasterGuide() {
+    const g = DATA.huandaoGuide;
+    if (!g) return '';
+    const activeMode = (g.playModes || []).find((m) => m.id === state.huandaoMode) || g.playModes[0];
+    return `
+      <section class="huandao-guide-card" id="huandao-guide">
+        <div class="huandao-guide-head">
+          <span class="new-badge" style="background:var(--harbor); margin-bottom:6px;">🌊 重新優化・環島路怎麼逛最順</span>
+          <h3 class="info-card-title" style="margin:0; font-size:20px;">🚲 ${esc(g.title)}</h3>
+          <p class="info-card-sub" style="margin:5px 0 0; color:var(--ink-soft);">${esc(g.subtitle)}</p>
+        </div>
+
+        <div class="huandao-stepper-grid">
+          ${(g.routeSegments || []).map((seg) => `
+            <article class="huandao-step-card">
+              <div class="huandao-step-img" data-zoom-img="${esc(seg.photo)}" data-zoom-title="環島路第 ${seg.step} 站｜${esc(seg.name)}">
+                <img src="${esc(seg.photo)}" alt="${esc(seg.name)}" loading="lazy" />
+                <span class="huandao-step-num">${esc(seg.step)}</span>
+                <span class="huandao-step-shade">${esc(seg.shade)}</span>
+              </div>
+              <div class="huandao-step-body">
+                <div class="huandao-step-time">${esc(seg.time)}・${esc(seg.dist)}</div>
+                <h4 class="huandao-step-title">${esc(seg.name)}</h4>
+                <div class="huandao-step-mode">${esc(seg.mode)}</div>
+                <p class="huandao-step-note">${esc(seg.note)}</p>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+
+        <div class="huandao-mode-switcher">
+          <div class="huandao-mode-label">🎯 切換三種環島路玩法攻略（點擊查看）：</div>
+          <div class="huandao-mode-tabs" role="tablist">
+            ${(g.playModes || []).map((m) => `
+              <button type="button" class="huandao-mode-tab ${m.id === activeMode.id ? 'active' : ''}" data-huandao-mode="${esc(m.id)}" role="tab" aria-selected="${m.id === activeMode.id}">
+                ${esc(m.label)}
+              </button>
+            `).join('')}
+          </div>
+          ${activeMode ? `
+            <div class="huandao-mode-panel">
+              <div class="huandao-mode-panel-head">
+                <strong>${esc(activeMode.label)}</strong>
+                <span class="snack-store-pill">${esc(activeMode.badge)}</span>
+              </div>
+              <p class="huandao-mode-summary">${esc(activeMode.summary)}</p>
+              <ul class="info-list">
+                ${(activeMode.steps || []).map((st) => `<li>${esc(st)}</li>`).join('')}
+              </ul>
+            </div>
+          ` : ''}
+        </div>
+      </section>
+    `;
+  }
+
+  function renderDayCuratedSection(dayNum) {
+    const c = (DATA.dayCurated || {})[dayNum];
+    if (!c) return '';
+    return `
+      <div class="minnan-divider" id="day-curated">❖ Day ${dayNum} 推薦必吃 ＆ 順逛亮點指南 ❖</div>
+      <section class="curated-day-card">
+        <div class="curated-day-hero">
+          <div class="curated-day-hero-text">
+            <span class="curated-kicker">EAT &amp; EXPLORE GUIDE</span>
+            <h3 class="info-card-title" style="margin:0; font-size:19px;">🍜 Day ${dayNum} 這樣吃、這樣逛更精彩！</h3>
+            <p class="info-card-sub" style="margin:5px 0 0; color:var(--ink-soft);">${esc(c.subtitle)}</p>
+          </div>
+          ${c.photo ? `
+            <div class="curated-day-thumb" data-zoom-img="${esc(c.photo)}" data-zoom-title="Day ${dayNum} 精選實景參考照">
+              <img src="${esc(c.photo)}" alt="Day ${dayNum} 逛吃亮點實景照" loading="lazy" />
+              <span>📷 點圖放大</span>
+            </div>
+          ` : ''}
+        </div>
+
+        <div class="curated-cols">
+          <div class="curated-col is-eat">
+            <div class="curated-col-head">🍜 本日推薦必吃美食</div>
+            <div class="curated-item-list">
+              ${(c.eatList || []).map((it) => `
+                <article class="curated-item">
+                  <div class="curated-item-top">
+                    <h4 class="curated-item-title">${esc(it.name)}</h4>
+                    <span class="curated-badge eat">${esc(it.badge)}</span>
+                  </div>
+                  ${it.price ? `<div class="curated-price">💵 ${esc(it.price)}</div>` : ''}
+                  <p class="curated-item-tip">${esc(it.tip)}</p>
+                  ${renderActionButtons({ amapUrl: it.amapUrl, didiQuery: it.didiQuery, showDidiLabel: '複製店名' })}
+                </article>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="curated-col is-explore">
+            <div class="curated-col-head">🛍️ 本日推薦順逛與玩法亮點</div>
+            <div class="curated-item-list">
+              ${(c.exploreList || []).map((it) => `
+                <article class="curated-item">
+                  <div class="curated-item-top">
+                    <h4 class="curated-item-title">${esc(it.name)}</h4>
+                    <span class="curated-badge explore">${esc(it.badge)}</span>
+                  </div>
+                  <p class="curated-item-tip">${esc(it.tip)}</p>
+                  ${renderActionButtons({ amapUrl: it.amapUrl, didiQuery: it.didiQuery, showDidiLabel: '複製定位' })}
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  // =========================================================================
   // VIEW 3: Day 1 .. Day 8 (Schedule + Map + Day-specific Guides + QR)
   // =========================================================================
   function renderDayGuides(dayNum) {
@@ -802,8 +1033,10 @@
     }
 
     if (dayNum === 2) {
-      // Slide 46 Yujian Route + Slide 32 Shows + Slide 33 Tickets
+      // Zuiyihao Seafood Feature + Slide 46 Yujian Route + Slide 32 Shows + Slide 33 Tickets
       return `
+        ${renderZuiyihaoCard(false)}
+
         <div class="info-card" style="margin-bottom:22px;">
           <h3 class="info-card-title" style="margin-bottom:6px;">🎭 2/25・嶼見閩南觀演路線與必看主秀（Slide 32 & 46）</h3>
           <p class="info-card-sub" style="margin-bottom:14px;">以下為遊玩預留時段，2027/2/25 開演時間入園後請先至服務台拿官方節目表調整，兩場主秀建議提前 15–20 分候場。</p>
@@ -873,8 +1106,10 @@
         { num: '05', name: '曾厝垵與音樂廣場', drop: '曾厝垵主入口', tip: '午餐後到海濱平台，想縮短步行就分段叫車。備選打卡：環島南路 2696-3「HI 廈門」牆。' },
       ];
       return `
+        ${renderHuandaoMasterGuide()}
+
         <div class="info-card" style="margin-bottom:22px;">
-          <h3 class="info-card-title" style="margin-bottom:6px;">📸 環島路拍照點與滴滴下車定位（Slide 16）</h3>
+          <h3 class="info-card-title" style="margin-bottom:6px;">📍 環島路五站精準滴滴下車點速查</h3>
           <p class="info-card-sub" style="margin-bottom:12px;">先到東側椰風寨，再沿海岸往曾厝垵走。點按鈕開高德／Google 地圖或複製給滴滴司機！</p>
           <div class="card-grid-2" style="margin-bottom:0;">
             ${spots16.map((sp) => `
@@ -1118,7 +1353,7 @@
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
             ${renderPhotoModeSwitch()}
-            <button type="button" class="pill-btn" data-nav="photos">📸 全行程 20 點 →</button>
+            <button type="button" class="pill-btn" data-nav="photos">📸 全行程 ${(DATA.photoSpots || []).length} 點 →</button>
           </div>
         </div>
         <div class="photo-spot-grid" style="margin-bottom:0;">
@@ -1134,22 +1369,25 @@
       return renderSceneCard(scenes.photoZhongshan, 'Day 1｜中山路南洋騎樓夜市 ＆ 中華城百年古教堂', '傍晚點燈後的粉紅騎樓拱廊，與現代商場包圍的「中華第一聖堂」古今同框打卡！');
     }
     if (dayNum === 2 && scenes.photoNanputuo) {
-      return renderSceneCard(scenes.photoNanputuo, 'Day 2｜南普陀寺放生池・古寺飛簷與雙子塔同框', '上午在放生池與五老峰拍古今大片，下午轉赴全室內古風秘境「嶼見閩南」');
+      return renderSceneCard(scenes.photoNanputuo, 'Day 2｜南普陀古寺、嶼見閩南 ＆ 醉壹號海鮮大排檔', '上午拍古寺雙子塔＆吃四里沙茶麵，下午全室內看大秀，晚上吃爆紅「醉壹號海鮮大排檔」！');
     }
     if (dayNum === 3 && scenes.quanzhouStreet) {
-      return renderSceneCard(scenes.quanzhouStreet, '泉州西街・開元寺東西塔水彩繪本', '千年古塔、天台紅磚屋脊、小西埕網紅牆與泉州美食，傍晚輕鬆返廈門免趕船');
+      return renderSceneCard(scenes.quanzhouStreet, '泉州西街・開元寺東西塔水彩繪本', '千年古塔、天台紅磚屋脊、小西埕網紅牆、金魚巷與四果冰，傍晚輕鬆返廈門免趕船');
     }
     if (dayNum === 4 && scenes.huandaoCoast) {
-      return renderSceneCard(scenes.huandaoCoast, '環島路陽光海岸・復古巴士、藍色窄門與鷺江夜遊', '椰風寨 → 黃厝玩月坡 → 溪頭下藍門 → 曾厝垵，晚間接續鷺江夜遊！');
+      return renderSceneCard(scenes.huandaoCoast, 'Day 4｜環島路東→西黃金慢遊 ＆ 鷺江夜遊', '椰風寨巴士 → 黃厝玩月坡 → 溪頭下藍門避暑 → 曾厝垵 → 音樂廣場，晚間和平碼頭鷺江夜遊！');
     }
     if (dayNum === 5 && scenes.tulouValley) {
-      return renderSceneCard(scenes.tulouValley, '南靖土樓山村・雲水謠古道與田螺坑四菜一湯', '百年大榕樹、古溪水車與翠綠梯田環抱的客家土樓群');
+      return renderSceneCard(scenes.tulouValley, '南靖土樓山村・雲水謠古道與田螺坑四菜一湯', '百年大榕樹、古溪水車、客家風味餐與翠綠梯田環抱的客家土樓群');
     }
     if (dayNum === 6 && scenes.photoBotanical) {
-      return renderSceneCard(scenes.photoBotanical, 'Day 6｜植物園巨型仙人掌、雨林霧森與鐘鼓索道', '多肉植物區仰拍沙漠大片 ＋ 雨林世界丁達爾光霧森 ＋ 高空索道與演武海上日落！');
+      return renderSceneCard(scenes.photoBotanical, 'Day 6｜植物園巨型仙人掌、雨林霧森、演武日落＆沙坡尾夜逛', '多肉沙漠大片 ＋ 霧森丁達爾光 ＋ 高空索道 ＋ 演武海上日落 ＋ 步行 5 分直逛沙坡尾避風塢夜景！');
     }
     if (dayNum === 7 && scenes.photoJimeiTrain) {
-      return renderSceneCard(scenes.photoJimeiTrain, 'Day 7｜集美學村龍舟池、南薰樓、鰲園與萬象城泡泡瑪特', '十里長堤海上列車 → 龍舟池嘉庚建築倒影 → 下午萬象城 B2 泡泡瑪特＆Olé＆鯨宴！');
+      return renderSceneCard(scenes.photoJimeiTrain, 'Day 7｜集美學村龍舟池、石鼓路美食 ＆ 萬象城泡泡瑪特・鯨宴', '十里長堤海上列車 → 龍舟池倒影 → 石鼓路狂吃 → 下午萬象城 B2 泡泡瑪特＆Olé＆鯨宴！');
+    }
+    if (dayNum === 8 && scenes.d8KinmenFerry) {
+      return renderSceneCard(scenes.d8KinmenFerry, 'Day 8｜金廈小三通海景快船 ＆ 金門廣東粥・貢糖收尾', '上午五通客運碼頭搭船返金門，空檔順吃金門廣東粥與採買貢糖伴手禮，平安飛回臺中！');
     }
     // Rich illustrated watercolor highlight strip for Days 1, 2, 6, 7, 8
     const uniqueArts = [];
@@ -1196,6 +1434,9 @@
       <div class="sub-nav-pills">
         ${prevDay ? `<button class="sub-pill" data-nav="day-${prevDay}">← Day ${prevDay}</button>` : ''}
         <a class="sub-pill" href="#day-stops">🕒 行程卡片 (${sched.stops.length} 站)</a>
+        ${(DATA.dayCurated || {})[dayNum] ? `<a class="sub-pill" href="#day-curated">🍜 推薦必吃＆順逛</a>` : ''}
+        ${dayNum === 2 ? `<a class="sub-pill" href="#zuiyihao-guide">🦀 醉壹號大排檔</a>` : ''}
+        ${dayNum === 4 ? `<a class="sub-pill" href="#huandao-guide">🚲 環島路怎麼逛</a>` : ''}
         ${(DATA.photoSpots || []).some((p) => p.day === dayNum) ? `<a class="sub-pill" href="#day-photos">📸 必拍打卡 (${(DATA.photoSpots || []).filter((p) => p.day === dayNum).length} 點)</a>` : ''}
         ${d.map ? `<a class="sub-pill" href="#map-day${d.day}-main">🗺️ 當日互動地圖</a>` : ''}
         <button class="sub-pill" data-nav="didi">🚕 全部滴滴點</button>
@@ -1208,37 +1449,63 @@
       </div>
 
       <div class="stops-grid">
-        ${sched.stops.map((st) => `
-          <article class="stop-card ${getStopCategoryClass(st)}">
-            <div class="stop-card-top">
-              <span class="stop-num">${st.num}</span>
-              <span class="stop-time">${esc(st.time)}</span>
+        ${sched.stops.map((st) => {
+          const catClass = getStopCategoryClass(st);
+          const catLabel = getStopCategoryLabel(catClass);
+          const hasHeroPhoto = !!st.photo;
+          const isSpecialNew = st.title.includes('醉壹號') || st.title.includes('沙坡尾') || st.title.includes('泡泡瑪特') || st.title.includes('鷺江夜遊');
+          return `
+          <article class="stop-card ${catClass} ${hasHeroPhoto ? 'has-hero-photo' : ''}">
+            ${hasHeroPhoto ? `
+              <div class="stop-photo-hero" data-zoom-img="${esc(st.photo)}" data-zoom-title="${esc(st.title)}" data-zoom-url="${esc(st.amapUrl || '')}" data-zoom-didi="${esc(st.didiQuery || '')}">
+                <img src="${esc(st.photo)}" alt="${esc(st.title)}" loading="lazy" />
+                <div class="stop-photo-overlay">
+                  <span class="stop-num">${st.num}</span>
+                  <span class="stop-time">${esc(st.time)}</span>
+                </div>
+                <span class="stop-photo-zoom-hint">📷 實景照・放大</span>
+              </div>
+            ` : `
+              <div class="stop-card-top">
+                <span class="stop-num">${st.num}</span>
+                <span class="stop-time">${esc(st.time)}</span>
+              </div>
+              <div class="stop-art-wrap">
+                ${(st.arts || []).map((a) => {
+                  const isPhoto = a.includes('scene_') || a.includes('snack_') || a.includes('real_');
+                  return `<img class="stop-art ${isPhoto ? 'is-photo' : ''}" src="${esc(a)}" alt="${esc(st.title)}" width="${isPhoto ? 190 : 86}" height="${isPhoto ? 104 : 86}" loading="lazy" ${isPhoto ? `data-zoom-img="${esc(a)}" data-zoom-title="${esc(st.title)}"` : ''} />`;
+                }).join('')}
+              </div>
+            `}
+            <div class="stop-card-body">
+              <div class="stop-tags-row">
+                <span class="stop-cat-pill ${catClass}">${catLabel}</span>
+                ${(st.tags || []).map((tg) => `<span class="stop-tag-chip">${esc(tg)}</span>`).join('')}
+              </div>
+              <h3 class="stop-title">${esc(st.title)} ${st.title.includes('醉壹號') ? '<span class="new-badge">🦀 新加入大排檔</span>' : ''}${st.title.includes('沙坡尾') ? '<span class="new-badge">🌆 新加入夜逛</span>' : ''}${st.title.includes('鷺江夜遊') ? '<span class="new-badge">✨ 2/27 晚新排程</span>' : ''}${st.title.includes('泡泡瑪特') ? '<span class="new-badge">🎁 新加入行程</span>' : ''}</h3>
+              <p class="stop-detail">${esc(st.detail)}</p>
+              ${st.eat ? `<div class="stop-tip-box is-eat"><strong>🍜 建議必吃：</strong>${esc(st.eat)}</div>` : ''}
+              ${st.explore ? `<div class="stop-tip-box is-explore"><strong>🛍️ 怎麼逛／亮點：</strong>${esc(st.explore)}</div>` : ''}
+              ${st.cost ? `<div class="stop-cost">💵 ${esc(st.cost)}</div>` : ''}
+              ${renderActionButtons({
+                amapUrl: st.amapUrl,
+                didiQuery: st.didiQuery,
+                extraLinks: st.extraLinks,
+                showDidiLabel: '複製滴滴'
+              })}
             </div>
-            <div class="stop-art-wrap">
-              ${(st.arts || []).map((a) => {
-                const isPhoto = a.includes('scene_') || a.includes('snack_');
-                return `<img class="stop-art ${isPhoto ? 'is-photo' : ''}" src="${esc(a)}" alt="${esc(st.title)}" width="${isPhoto ? 190 : 92}" height="${isPhoto ? 104 : 92}" loading="lazy" ${isPhoto ? `data-zoom-img="${esc(a)}" data-zoom-title="${esc(st.title)}"` : ''} />`;
-              }).join('')}
-            </div>
-            <h3 class="stop-title">${esc(st.title)} ${st.title.includes('鷺江夜遊') ? '<span class="new-badge">✨ 2/27 晚新排程</span>' : ''}${st.title.includes('泡泡瑪特') ? '<span class="new-badge">🎁 新加入行程</span>' : ''}</h3>
-            <p class="stop-detail">${esc(st.detail)}</p>
-            ${st.cost ? `<div class="stop-cost">💵 ${esc(st.cost)}</div>` : ''}
-            ${renderActionButtons({
-              amapUrl: st.amapUrl,
-              didiQuery: st.didiQuery,
-              extraLinks: st.extraLinks,
-              showDidiLabel: '複製滴滴'
-            })}
           </article>
-        `).join('')}
+        `;
+        }).join('')}
       </div>
 
       ${sched.note ? `<div class="day-note-box">📝 <strong>當日提醒：</strong>${esc(sched.note)}</div>` : ''}
 
+      ${renderDayCuratedSection(dayNum)}
+      ${renderDayGuides(dayNum)}
       ${d.map ? renderInteractiveMap(d.map, `day${d.day}-main`) : ''}
       ${(d.extraMaps || []).map((m, idx) => renderInteractiveMap(m, `day${d.day}-extra-${idx}`)).join('')}
       ${renderDayPhotoSpots(dayNum)}
-      ${renderDayGuides(dayNum)}
       ${(d.qrs || []).map((q) => renderQrSection(q)).join('')}
 
       <div style="display:flex; justify-content:space-between; gap:10px; margin-top:24px;">
@@ -1429,11 +1696,11 @@
       { id: 'all', label: `全部必拍 (${total})` },
       { id: 'todo', label: `尚未打卡 (${total - done})` },
       { id: '1', label: 'D1 中山路' },
-      { id: '2', label: 'D2 南普陀' },
+      { id: '2', label: 'D2 南普陀＆醉壹號' },
       { id: '3', label: 'D3 泉州' },
       { id: '4', label: 'D4 環島路' },
       { id: '5', label: 'D5 土樓' },
-      { id: '6', label: 'D6 植物園' },
+      { id: '6', label: 'D6 植物園＆沙坡尾' },
       { id: '7', label: 'D7 集美萬象城' },
     ];
 
@@ -1446,8 +1713,8 @@
     return `
       ${renderBanner({
         kicker: 'MUST-SHOOT VIRAL PHOTO SPOTS',
-        title: '網紅必拍打卡機位總覽（附插圖＆精準位置）',
-        desc: '彙整 Day 1 至 Day 7 共 20 個小紅書／IG 必拍爆紅機位、最佳光線與噴霧時間，每站可勾選打卡並一鍵導航，絕不錯過任何大片位置！',
+        title: `網紅必拍打卡機位總覽（${total} 個實景＋插圖機位）`,
+        desc: `彙整 Day 1 至 Day 7 共 ${total} 個小紅書／IG 必拍爆紅機位、美食大排檔與沙坡尾夜景、最佳光線與噴霧時間，每站可勾選打卡並一鍵導航！`,
         wash: 'assets/img/img_1da52d2978.webp',
         stamp: 'assets/img/img_a8355398a7.webp'
       })}
@@ -1546,17 +1813,20 @@
     const scenes = DATA.scenes || {};
     return `
       ${renderBanner({
-        kicker: 'FOOD, SNACKS & SOUVENIRS',
-        title: '美食訂位・零食圖鑑・伴手禮清單',
-        desc: '整合朱富貴與鯨宴攻略、美團領券、五站廈門茶飲，以及附商品照與入境檢疫標示的 10 大必買零食伴手禮！',
+        kicker: 'FOOD, DAPAIDANG & SOUVENIRS',
+        title: '三大必吃正餐・醉壹號大排檔・零食伴手禮圖鑑',
+        desc: '整合朱富貴火鍋、醉壹號海鮮大排檔與鯨宴自助攻略、美團領券、五站廈門茶飲，以及附商品照與入境檢疫標示的 10 大必買零食伴手禮！',
         wash: 'assets/img/img_62dd96ea1a.webp',
         stamp: 'assets/img/img_665c70ff43.webp'
       })}
 
       <div class="sub-nav-pills">
+        <a class="sub-pill" href="#zuiyihao-guide">🦀 醉壹號海鮮大排檔</a>
         <a class="sub-pill" href="#souvenirs-catalog">🎁 直跳零食＆伴手禮商品圖鑑 (10款)</a>
         <button type="button" class="sub-pill" data-nav="malls">🏬 三大商場逛街攻略＆地圖</button>
       </div>
+
+      ${renderZuiyihaoCard(true)}
 
       ${scenes.minnanFeast ? renderSceneCard(scenes.minnanFeast, '閩南美食與茶飲繪本盛宴', '沙茶麵、海鮮火鍋、熱花生湯、燒仙草、綠豆餡餅與福建果茶，花磚邊框手繪水彩') : ''}
 
@@ -1676,9 +1946,9 @@
           <div class="kpi-sub">全團建議備妥約 ¥ 20,000</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">🍲 朱富貴＋鯨宴兩大餐（四人）</div>
-          <div class="kpi-val">¥ 900–1,660</div>
-          <div class="kpi-sub">建議備 ¥ 1,700（已計入餐飲加碼）</div>
+          <div class="kpi-label">🦀 三大正餐（朱富貴＋醉壹號＋鯨宴）</div>
+          <div class="kpi-val">¥ 1,280–2,180</div>
+          <div class="kpi-sub">含新加入醉壹號大排檔 ¥380–520／四人</div>
         </div>
       </div>
 
@@ -1824,7 +2094,7 @@
     const stopHits = [];
     for (const d of DATA.days) {
       for (const st of d.schedule.stops) {
-        const hay = `${d.date} ${d.shortTitle} ${st.title} ${st.detail} ${st.cost} ${st.didiQuery}`.toLowerCase();
+        const hay = `${d.date} ${d.shortTitle} ${st.title} ${st.detail} ${st.eat || ''} ${st.explore || ''} ${(st.tags || []).join(' ')} ${st.cost} ${st.didiQuery}`.toLowerCase();
         if (hay.includes(kw)) {
           stopHits.push({ day: d.day, date: d.date, stop: st });
         }
@@ -1951,7 +2221,7 @@
     if (view === 'prep') return '行前清單・機票・換宿';
     if (view === 'didi') return '滴滴叫車＆雙地圖導航總表';
     if (view === 'malls') return '三大商場攻略・地圖・泡泡瑪特';
-    if (view === 'photos') return '網紅必拍打卡攻略（20個機位）';
+    if (view === 'photos') return `網紅必拍打卡攻略（${(DATA.photoSpots || []).length}個機位）`;
     if (view === 'food') return '美食・零食・伴手禮圖鑑';
     if (view === 'budget') return '四人預算總表';
     if (view === 'slides') return '原始 48 頁逐頁對照';
@@ -2096,6 +2366,15 @@
         item.classList.add('active');
         item.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
+      return;
+    }
+
+    const huandaoModeBtn = e.target.closest('[data-huandao-mode]');
+    if (huandaoModeBtn) {
+      state.huandaoMode = huandaoModeBtn.dataset.huandaoMode;
+      render();
+      const el = document.getElementById('huandao-guide');
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       return;
     }
 
